@@ -35,7 +35,7 @@ In **Settings → Functions → D1 database bindings**, configure:
 |---|---|
 | Variable name | `DB` |
 | D1 database | `dermatologue-tanger-cms` |
-| Database ID | `d75dbd55-5942-4fac-a77d-54d4e19da042` |
+| Database ID | `f66b8595-d025-44e5-bc89-a32f69909509` |
 
 This is the existing database configured in `wrangler.toml`. Preserve its ID and back it up before any schema migration. Do not create a second database.
 
@@ -69,7 +69,7 @@ Configure the Access application and its allow policies for the CMS routes as de
 
 ## 6. Database migrations
 
-The ZIP includes migrations `0001_cms.sql` and `0002_video_darija.sql`. Inspect the current remote D1 migration state and take a backup before applying any migration. Apply only migrations that are not already applied, in order. Do not blindly rerun migrations against a database containing live CMS data.
+The ZIP includes migrations `0001_cms.sql` and `0002_video_darija.sql`. Inspect the current remote D1 migration state and take a backup before applying any migration. The current Cloudflare dashboard screenshot showed this database with **0 tables**, which explains the live `/sitemap-cms.xml` response of HTTP 503: the binding exists, but the CMS schema is not installed. First confirm the migration list and take a D1 export backup. Then apply pending migrations in order with `npx wrangler@3.114.17 d1 migrations apply dermatologue-tanger-cms --remote`. This creates the CMS tables and adds the Darija video-language field. Do not rerun migrations already marked as applied.
 
 ## 7. Verify before production
 

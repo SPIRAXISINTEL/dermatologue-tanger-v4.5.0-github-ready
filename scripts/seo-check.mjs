@@ -53,6 +53,25 @@ if (!headers.includes("Cross-Origin-Opener-Policy:")) failures.push("_headers: m
 const adminHtml = readFileSync("admin/index.html", "utf8");
 if (/<style\b/i.test(adminHtml) || /<[^>]+\sstyle=["\']/i.test(adminHtml)) failures.push("admin/index.html: inline CSS must be externalized");
 if (!adminHtml.includes("/assets/css/admin.css")) failures.push("admin/index.html: admin.css is not linked");
+const homeHtml = readFileSync("index.html", "utf8");
+const websiteEntities = [...homeHtml.matchAll(/"@type"\s*:\s*"WebSite"/g)];
+if (websiteEntities.length !== 1) failures.push(`index.html: expected one WebSite entity, found ${websiteEntities.length}`);
+const arabicHome = readFileSync("ar/index.html", "utf8");
+if (!arabicHome.includes('"@type":"WebPage"') || !arabicHome.includes('"about":{"@id":"https://dermatologue-tanger.com/#cabinet"}')) failures.push("ar/index.html: expected a WebPage entity linked to the canonical clinic entity");
+for (const hub of ["articles/index.html", "videos/index.html"]) {
+  const html = readFileSync(hub, "utf8");
+  if (!html.includes('"@type":"CollectionPage"')) failures.push(`${hub}: missing CollectionPage structured data`);
+}
+for (const file of ["index.html", "dermatologie-medicale-tanger/index.html"]) {
+  const html = readFileSync(file, "utf8");
+  const headingCount = [...html.matchAll(/<h[1-6]\b/gi)].length;
+  if (headingCount > 20) failures.push(`${file}: excessive heading tags (${headingCount}); use semantic section headings and accessible non-heading labels for card titles`);
+}
+for (const file of htmlFiles) {
+  const html = readFileSync(file, "utf8");
+  if (/href=["']\/contact(?:[?#][^"']*)?["']/i.test(html)) failures.push(`${file}: internal contact link must use canonical /contact/ URL`);
+}
+
 const sitemap = readFileSync("sitemap.xml", "utf8");
 for (const path of ["/ar/", "/ar/dermatologie-medicale-tanger/", "/ar/medecine-esthetique-tanger/", "/ar/chirurgie-dermatologique-tanger/", "/ar/contact/"]) if (!sitemap.includes(`https://dermatologue-tanger.com${path}`)) failures.push(`sitemap.xml: missing ${path}`);
 
