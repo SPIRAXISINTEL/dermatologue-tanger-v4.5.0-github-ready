@@ -481,3 +481,6 @@ footer.site h3{color:#fff;font-family:var(--disp);font-size:1.05rem;margin-botto
 .hero-bento .card-heading{font-size:1.45rem}
 .steps .card-heading{font-size:1.18rem}
 .bento .card.blue .card-heading{color:#fff}
+
+/* Non-semantic visual emphasis for labels; keeps strong markup reserved for meaningful emphasis. */
+.text-emphasis{font-weight:700}

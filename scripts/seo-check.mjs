@@ -75,6 +75,36 @@ for (const file of htmlFiles) {
 const sitemap = readFileSync("sitemap.xml", "utf8");
 for (const path of ["/ar/", "/ar/dermatologie-medicale-tanger/", "/ar/medecine-esthetique-tanger/", "/ar/chirurgie-dermatologique-tanger/", "/ar/contact/"]) if (!sitemap.includes(`https://dermatologue-tanger.com${path}`)) failures.push(`sitemap.xml: missing ${path}`);
 
+
+// Deployment-level SEO consistency checks added for the V4.5.2 remediation.
+for (const file of htmlFiles) {
+  const html = readFileSync(file, "utf8");
+  const langSwitch = html.match(/<a\b(?=[^>]*\bclass=["'][^"']*\blang-switch\b[^"']*["'])[^>]*>/i);
+  if (langSwitch) {
+    const href = langSwitch[0].match(/\bhref=["']([^"']+)["']/i)?.[1];
+    if (!href?.startsWith("/")) failures.push(`${file}: language switch must use a root-relative internal URL`);
+    else {
+      const targetPath = href.split(/[?#]/, 1)[0];
+      const targetFile = targetPath === "/" ? "index.html" : `${targetPath.replace(/^\//, "").replace(/\/$/, "")}/index.html`;
+      try { readFileSync(targetFile, "utf8"); }
+      catch { failures.push(`${file}: language switch target does not exist (${href})`); }
+    }
+  }
+  for (const link of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+    const href = link[1];
+    const anchorText = link[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (href.startsWith("/conseils/") && anchorText.length > 110) failures.push(`${file}: overly long internal article anchor (${anchorText.slice(0, 60)}...)`);
+  }
+  if (/https:\/\/wa\.me\//i.test(html)) failures.push(`${file}: WhatsApp short-link redirect remains; use the direct official send URL`);
+}
+if (/https:\/\/wa\.me\//i.test(readFileSync("assets/js/main.js", "utf8"))) failures.push("assets/js/main.js: WhatsApp short-link redirect remains; use the direct official send URL");
+const redirects = readFileSync("_redirects", "utf8").split(/\r?\n/);
+for (const [i, line] of redirects.entries()) {
+  const trimmed = line.trim();
+  if (!trimmed || trimmed.startsWith("#")) continue;
+  if (trimmed.split(/\s+/).length < 3) failures.push(`_redirects:${i + 1}: incomplete redirect rule`);
+}
+
 if (failures.length) {
   console.error(failures.join("\n"));
   process.exitCode = 1;

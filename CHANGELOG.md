@@ -73,3 +73,11 @@
 - Expanded Arabic homepage and service-page patient information with original, non-promissory content.
 - Refreshed static sitemap `lastmod` values to the content revision date.
 - Added Windows local-preview and Wrangler Direct Upload scripts plus deployment guidance that explicitly protects Pages Functions and D1 CMS functionality.
+
+
+## V4.5.2 — Seobility audit remediation
+- Shortened homepage article-card anchors and made language-switch links page-specific.
+- Replaced WhatsApp short links with direct API send links.
+- Removed the incomplete contact redirect; `/contact/` remains canonical.
+- Reduced repeated article text and expanded short patient-resource pages with medically cautious practical guidance.
+- Added D1 table verification to the migration helper and documented the external WWW DNS/redirect action.

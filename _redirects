@@ -1,8 +1,6 @@
 # Redirections — Cloudflare Pages (_redirects)
 # Anciennes ancres / adresses de l'ancien site (une page) vers la nouvelle structure.
 /rendez-vous /contact/ 301
-/contact/ 301
-/faq /#faq 301
 /docteur.html /docteur/ 301
 /dermatologie.html /dermatologie-medicale-tanger/ 301
 /esthetique.html /medecine-esthetique-tanger/ 301

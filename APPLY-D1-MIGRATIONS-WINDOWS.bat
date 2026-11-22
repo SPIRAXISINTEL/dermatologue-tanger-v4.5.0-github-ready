@@ -36,6 +36,10 @@ echo Verifying migration state...
 npx --yes wrangler@3.114.17 d1 migrations list dermatologue-tanger-cms --remote
 if errorlevel 1 (echo WARNING: Migration command completed but verification failed.& pause & exit /b 1)
 echo.
-echo SUCCESS. Next verify https://dermatologue-tanger.com/sitemap-cms.xml returns HTTP 200 XML.
+echo Checking that the CMS tables exist...
+npx --yes wrangler@3.114.17 d1 execute dermatologue-tanger-cms --remote --command "SELECT name FROM sqlite_master WHERE type='table' AND name IN ('cms_articles','cms_videos','cms_audit_log') ORDER BY name;"
+if errorlevel 1 (echo ERROR: Could not verify CMS tables. Check migrations before deploying.& pause & exit /b 1)
+echo.
+echo SUCCESS. Confirm cms_articles, cms_videos and cms_audit_log appear above, then verify https://dermatologue-tanger.com/sitemap-cms.xml returns HTTP 200 XML.
 pause
 endlocal
