@@ -58,3 +58,14 @@ test('Windows deployment scripts use the existing Pages project and run tests fi
   const preview = readFileSync(join(root, 'START-LOCAL-PREVIEW.bat'), 'utf8');
   assert.match(preview, /http.server 8080/);
 });
+
+
+test('D1 migration helper validates the existing database and exports before migration', () => {
+  const bat = readFileSync(join(root, 'APPLY-D1-MIGRATIONS-WINDOWS.bat'), 'utf8');
+  assert.match(bat, /f66b8595-d025-44e5-bc89-a32f69909509/);
+  assert.ok(bat.indexOf('d1 export dermatologue-tanger-cms --remote') < bat.indexOf('d1 migrations apply dermatologue-tanger-cms --remote'));
+  assert.match(bat, /d1-backup-before-migrations\.sql/);
+  assert.match(bat, /cms_articles/);
+  assert.match(bat, /cms_videos/);
+  assert.match(bat, /cms_audit_log/);
+});

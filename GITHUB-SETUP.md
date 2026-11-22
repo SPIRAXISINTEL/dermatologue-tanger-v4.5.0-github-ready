@@ -95,3 +95,10 @@ A successful GitHub Actions check does not prove that Cloudflare environment var
 ## WWW custom domain
 
 A redirect rule alone is not sufficient if the `www` host is not active on Pages. In Cloudflare Pages → `dermtanger` → Custom domains, add `www.dermatologue-tanger.com` and wait until active. Use the DNS CNAME target Pages supplies (the production Pages host is `derma-a37.pages.dev`), keep it proxied, and retain the zone redirect to `https://dermatologue-tanger.com/${1}` with a 301 and query-string preservation. A live Seobility check on 2026-11-22 still could not fetch HTTPS `www`, so verify again after activation.
+
+
+## V4.5.4 final release sequence
+
+After extracting this release, run `APPLY-D1-MIGRATIONS-WINDOWS.bat` from the project root on your Windows computer. The script uses Wrangler to connect to the remote Cloudflare D1 database; it is not a local database operation. It verifies the expected database ID, exports a non-empty SQL backup, asks for the explicit confirmation phrase, applies only pending migrations, and checks the CMS tables. Keep the SQL backup private and outside Git.
+
+After migrations, push the project to the connected GitHub branch and allow the existing Cloudflare Pages project `dermtanger` to deploy. Verify `/sitemap-cms.xml` returns HTTP 200 with XML before resubmitting it in Search Console.

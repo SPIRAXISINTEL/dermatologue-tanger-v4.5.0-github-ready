@@ -1,6 +1,6 @@
 # Dr Yassir Chaibi — Dermatologue à Tanger
 
-Site vitrine et plateforme éditoriale personnalisée (CMS propriétaire) — version 4.5.3 pour **https://dermatologue-tanger.com/**. Le projet conserve le site statique SEO existant et ajoute une administration dédiée pour les articles médicaux et les vidéos YouTube.
+Site vitrine et plateforme éditoriale personnalisée (CMS propriétaire) — version 4.5.4 pour **https://dermatologue-tanger.com/**. Le projet conserve le site statique SEO existant et ajoute une administration dédiée pour les articles médicaux et les vidéos YouTube.
 
 ## Architecture V4.1
 
@@ -83,3 +83,10 @@ The public site now includes French and Arabic (RTL) landing pages for the clini
 This release responds to Seobility crawl #5: contextual article anchors, distinct language-switch labels, shorter homepage brand link text, separate keyword intent for `/conseils/` and `/articles/`, and additional page-specific information on the four pages below 500 words.
 
 The dynamic `/sitemap-cms.xml` route depends on the existing D1 binding `DB` and the `cms_articles` / `cms_videos` tables. Run `APPLY-D1-MIGRATIONS-WINDOWS.bat` from the repository root after verifying the target account and backing up the database. Then confirm the endpoint returns HTTP 200 with valid XML. XML being non-HTML is expected for a sitemap and is not itself an error.
+
+
+## V4.5.4 final Seobility cleanup
+
+This release is based on the supplied Seobility Full Export dated 22 November 2026 (crawl #6, 94% overall). It corrects the long appointment-card anchor, `/articles/` snippet/H1/content findings, and adds factual clinic geo markup. The updated D1 helper verifies the existing database ID, exports the remote database before changes, applies pending migrations, and verifies the CMS schema.
+
+**Important:** the dynamic `/sitemap-cms.xml` cannot return HTTP 200 until the existing remote D1 database contains the CMS migrations and the Pages Production binding `DB` points to that database. Do not replace the database.

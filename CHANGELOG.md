@@ -1,5 +1,13 @@
 # Changelog
 
+## V4.5.4 — Final Seobility cleanup (2026-11-22)
+- Fixed the overlong homepage anchor reported by Seobility: appointment information is no longer wrapped in one large link; only the concise appointment CTA is linked.
+- Refined `/articles/` meta description, H1/body keyword alignment and explanatory text; local main-content extraction now exceeds 500 words.
+- Added factual `GeoCoordinates` to the clinic's `MedicalClinic` JSON-LD using the coordinates already present in the Google Maps directions link; retained verified opening-hours markup.
+- Added regression tests for the latest Seobility report.
+- Hardened the Windows D1 migration helper with exact database-ID validation, remote SQL export verification, ordered pending migrations and schema checks.
+- Kept `/sitemap-cms.xml` fail-closed until the existing D1 binding and CMS migrations are operational; no synthetic empty sitemap is returned.
+
 ## V4.5.3 — Seobility follow-up remediation
 
 - Replaced generic repeated article-card links with distinct, descriptive topic anchors.
@@ -9,15 +17,11 @@
 - Added page-specific patient guidance to the four pages below Seobility’s 500-word heuristic.
 - Kept the CMS sitemap fail-closed: the endpoint returns an error until the existing D1 CMS schema is available; do not replace this with a fake empty success response.
 
-# Changelog
-
 ## 4.5.0 — Official-domain SEO release (2026-11-16)
 - Confirmed production SEO directives, canonicals, hreflang, robots.txt and sitemap target `https://dermatologue-tanger.com`.
 - Kept `*.pages.dev` preview environments `noindex, nofollow` at both HTML and HTTP-header levels.
 - Clarified Cloudflare production-domain launch and crawler verification steps.
 - Removed an invalid `/contact/` redirect entry; the canonical contact page remains directly accessible.
-
-# Changelog
 
 ## 4.4.0 — 2026-11-16
 - Added a verified local landmark context to the homepage access section (centre-ville / opposite Cinéma Goya), retaining the clinic-approved NAP.

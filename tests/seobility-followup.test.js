@@ -30,7 +30,7 @@ test('articles library has a distinct publication intent from the patient advice
   const articles = read('articles/index.html');
   const advice = read('conseils/index.html');
   assert.match(articles, /<title>Publications dermatologiques/);
-  assert.match(articles, /<h1>Bibliothèque des publications dermatologiques/);
+  assert.match(articles, /<h1>Publications dermatologiques : dossiers pour les patients/);
   assert.match(advice, /<title>Conseils dermatologiques à Tanger/);
   assert.match(advice, /<h1[^>]*>Conseils dermatologiques à Tanger/);
   assert.doesNotMatch(articles, /<h1>Articles dermatologiques à Tanger/);
@@ -44,3 +44,30 @@ test('four thin pages now include additional page-specific information', () => {
     ['ar/contact/index.html', 'معلومات مفيدة قبل الاتصال بالعيادة']
   ]) assert.match(read(path), new RegExp(phrase));
 });
+
+test('articles hub resolves the latest Seobility content and meta findings', () => {
+  const html = read('articles/index.html');
+  const description = html.match(/<meta\b(?=[^>]*\bname=["']description["'])(?=[^>]*\bcontent=["']([^"']+)["'])[^>]*>/i)?.[1] || '';
+  const h1 = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
+  const text = main.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+  assert.ok(description.length > 80 && description.length < 160, `Meta description should stay concise; got ${description.length} characters`);
+  assert.match(h1, /Publications dermatologiques/i);
+  assert.match(text, /publications dermatologiques/i, 'H1 phrase should appear naturally in body copy');
+  assert.ok(text.split(/\s+/).length >= 500, `Expected at least 500 main-content words; got ${text.split(/\s+/).length}`);
+});
+
+test('appointment card on the advice hub uses a concise link instead of a whole-card anchor', () => {
+  const html = read('conseils/index.html');
+  assert.match(html, /<article class="post"><div aria-hidden="true" class="thumb[^>]*>RDV<\/div>/);
+  assert.match(html, /<a class="read" href="\/#rendez-vous">Prendre rendez-vous au cabinet à Tanger →<\/a>/);
+  assert.doesNotMatch(html, /<a class="post" href="\/#rendez-vous">[\s\S]*?Demander un rendez-vous au cabinet/);
+});
+
+test('clinic structured data has factual opening hours and no invented ratings', () => {
+  const html = read('index.html');
+  assert.match(html, /"openingHoursSpecification"/);
+  assert.match(html, /"geo"/);
+  assert.doesNotMatch(html, /"aggregateRating"|"review"/);
+});
+

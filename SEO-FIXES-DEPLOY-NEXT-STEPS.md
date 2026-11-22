@@ -27,3 +27,13 @@ After migrations, verify:
 - Automated tests: passed (23/23)
 
 The 10 pages flagged by Seobility for fewer than 500 words have not been bulk-filled with generic or unreviewed medical text. Add substantial clinical content only after the doctor reviews and approves it. A fresh Seobility crawl is needed to confirm the new score and identify any remaining issues.
+
+
+## V4.5.4 final pass
+
+1. Run `npm test` and `npm run check` locally.
+2. Run `APPLY-D1-MIGRATIONS-WINDOWS.bat` on Windows from this repository root. Confirm the SQL backup succeeds before pending migrations are applied.
+3. Verify the existing D1 database ID remains `f66b8595-d025-44e5-bc89-a32f69909509`.
+4. Push the release to GitHub; Cloudflare Pages should deploy to the existing project `dermtanger`.
+5. Test `/sitemap-cms.xml` (200 + application/xml), `/api/public/articles`, `/api/public/videos`, CMS Access login and the appointment flow.
+6. Run a fresh Seobility crawl. The supplied 94% crawl #6 is a baseline, not a result for this unreleased package.
