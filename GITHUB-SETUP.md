@@ -90,3 +90,8 @@ See `DEPLOY.md`, `CLOUDFLARE-DEPLOY-SEO.md`, and `docs/RELEASE-CHECKLIST.md` for
 ## Important
 
 A successful GitHub Actions check does not prove that Cloudflare environment variables, Access policies, D1 bindings, DNS, or email delivery are configured. Verify those separately in Cloudflare before treating the site as production-ready.
+
+
+## WWW custom domain
+
+A redirect rule alone is not sufficient if the `www` host is not active on Pages. In Cloudflare Pages → `dermtanger` → Custom domains, add `www.dermatologue-tanger.com` and wait until active. Use the DNS CNAME target Pages supplies (the production Pages host is `derma-a37.pages.dev`), keep it proxied, and retain the zone redirect to `https://dermatologue-tanger.com/${1}` with a 301 and query-string preservation. A live Seobility check on 2026-11-22 still could not fetch HTTPS `www`, so verify again after activation.

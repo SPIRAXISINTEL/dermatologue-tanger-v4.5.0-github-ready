@@ -11,7 +11,8 @@ echo.
 echo IMPORTANT: Confirm that this is the intended production D1 database.
 echo The dashboard previously showed 0 tables. This script checks migration
  echo state and applies only pending migrations using Wrangler's migration system.
-echo Make a D1 export backup first if the database contains any data.
+echo The script creates a local SQL export before applying migrations.
+echo Keep that backup outside Git and do not share it publicly.
 echo.
 where node >nul 2>nul || (echo ERROR: Install Node.js LTS first.& pause & exit /b 1)
 where npx >nul 2>nul || (echo ERROR: npm/npx is missing.& pause & exit /b 1)
@@ -28,6 +29,11 @@ echo.
 set /p CONFIRM=Type APPLY-CMS-MIGRATIONS to apply pending migrations: 
 if not "%CONFIRM%"=="APPLY-CMS-MIGRATIONS" (echo Cancelled. No migrations applied.& pause & exit /b 0)
 echo.
+echo [BACKUP] Exporting current remote D1 database...
+npx --yes wrangler@3.114.17 d1 export dermatologue-tanger-cms --remote --output=d1-backup-before-migrations.sql
+if errorlevel 1 (echo ERROR: Backup export failed. No migrations were applied.& pause & exit /b 1)
+echo Backup created: d1-backup-before-migrations.sql
+echo.
 echo [3/3] Applying pending migrations in order...
 npx --yes wrangler@3.114.17 d1 migrations apply dermatologue-tanger-cms --remote
 if errorlevel 1 (echo ERROR: Migration failed. Do not deploy CMS changes until resolved.& pause & exit /b 1)
@@ -40,6 +46,8 @@ echo Checking that the CMS tables exist...
 npx --yes wrangler@3.114.17 d1 execute dermatologue-tanger-cms --remote --command "SELECT name FROM sqlite_master WHERE type='table' AND name IN ('cms_articles','cms_videos','cms_audit_log') ORDER BY name;"
 if errorlevel 1 (echo ERROR: Could not verify CMS tables. Check migrations before deploying.& pause & exit /b 1)
 echo.
-echo SUCCESS. Confirm cms_articles, cms_videos and cms_audit_log appear above, then verify https://dermatologue-tanger.com/sitemap-cms.xml returns HTTP 200 XML.
+echo SUCCESS. Confirm cms_articles, cms_videos and cms_audit_log appear above.
+echo Also confirm spoken_language exists in cms_videos using: PRAGMA table_info(cms_videos);
+echo Finally verify https://dermatologue-tanger.com/sitemap-cms.xml returns HTTP 200 with application/xml.
 pause
 endlocal

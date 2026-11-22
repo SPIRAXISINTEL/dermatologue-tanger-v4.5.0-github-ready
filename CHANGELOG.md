@@ -1,5 +1,16 @@
 # Changelog
 
+## V4.5.3 — Seobility follow-up remediation
+
+- Replaced generic repeated article-card links with distinct, descriptive topic anchors.
+- Gave Arabic-to-French language links page-specific labels.
+- Shortened the homepage brand link text without removing the visible clinic subtitle.
+- Differentiated the `/articles/` publication library from the `/conseils/` patient-information hub in title, description, H1, breadcrumb and section headings.
+- Added page-specific patient guidance to the four pages below Seobility’s 500-word heuristic.
+- Kept the CMS sitemap fail-closed: the endpoint returns an error until the existing D1 CMS schema is available; do not replace this with a fake empty success response.
+
+# Changelog
+
 ## 4.5.0 — Official-domain SEO release (2026-11-16)
 - Confirmed production SEO directives, canonicals, hreflang, robots.txt and sitemap target `https://dermatologue-tanger.com`.
 - Kept `*.pages.dev` preview environments `noindex, nofollow` at both HTML and HTTP-header levels.

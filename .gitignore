@@ -21,3 +21,7 @@ yarn-debug.log*
 pnpm-debug.log*
 *.log
 *.tmp
+
+# Local D1 exports/backups (never commit production data)
+d1-backup-before-migrations.sql
+*.d1-backup.sql
