@@ -1,27 +1,27 @@
-# Secrets and local environment
+node_modules/
+dist/
+.prerender/
+.wrangler/
 .dev.vars
-.dev.vars.*
-!.dev.vars.example
 .env
 .env.*
 !.env.example
-*.pem
-*.key
-
-# Local tooling and dependencies
-node_modules/
-.wrangler/
-.cache/
 .DS_Store
-Thumbs.db
 
-# Logs and temporary files
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
-*.log
-*.tmp
+.functions-check/
 
-# Local D1 exports/backups (never commit production data)
-d1-backup-before-migrations.sql
-*.d1-backup.sql
+.dev.vars.*
+!.dev.vars.example
+
+.worker-check/
+
+preview/
+
+backups/
+private-exports/
+*.sqlite
+*.sqlite3
+*.db
+
+/sauvegarde-privee-avant-v05.sql
+/sauvegarde-*.sql

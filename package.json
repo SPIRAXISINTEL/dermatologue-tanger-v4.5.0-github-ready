@@ -1,11 +1,41 @@
 {
-  "name": "dermatologue-tanger-site",
-  "version": "4.5.4",
+  "name": "cms-cms",
+  "version": "0.5.4",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/*.test.js",
-    "check": "node scripts/check.mjs && node scripts/seo-check.mjs",
-    "deploy": "npx wrangler pages deploy . --project-name=dermtanger"
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/build.mjs",
+    "preview": "wrangler dev --ip 0.0.0.0",
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "db:remote": "wrangler d1 migrations apply DB --remote",
+    "deploy": "wrangler deploy",
+    "test": "node --test tests/*.test.mjs",
+    "deploy:full": "npm run build && wrangler deploy",
+    "check:worker": "wrangler deploy --dry-run --outdir .worker-check",
+    "seo:check": "node scripts/seo-check.mjs",
+    "preview:html": "node scripts/export-preview.mjs",
+    "test:integration": "node tests/agenda-integration.mjs",
+    "test:clinical": "node tests/clinical-integration.mjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "jose": "^6.0.0",
+    "jsbarcode": "^3.12.3",
+    "lucide-react": "^0.468.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0",
+    "wrangler": "^4.170.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }

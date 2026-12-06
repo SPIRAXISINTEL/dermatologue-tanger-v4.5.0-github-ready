@@ -1,113 +1,54 @@
-import { readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
-
-const htmlFiles = [];
-function walk(dir) {
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name === ".git" || entry.name === "node_modules") continue;
-    const full = join(dir, entry.name);
-    if (entry.isDirectory()) walk(full);
-    else if (entry.isFile() && entry.name.endsWith(".html") && !full.startsWith("admin/")) htmlFiles.push(full);
+// Contrôle SEO du dossier dist/ après `npm run build`. Sortie en erreur (code 1) si un point bloquant est trouvé.
+// Usage : npm run seo:check   |   SEO_STRICT=1 npm run seo:check
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const dist = 'dist', strict = process.env.SEO_STRICT === '1';
+const errors = [], warnings = [];
+const walk = async d => (await Promise.all((await fs.readdir(d, {withFileTypes: true})).map(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
+const files = (await walk(dist)).filter(f => f.endsWith('.html'));
+const exists = async p => { for (const c of [p, p + '.html', path.join(p, 'index.html')]) try { if ((await fs.stat(path.join(dist, c))).isFile()) return true; } catch {} return false; };
+const pageUrl = f => '/' + path.relative(dist, f).replace(/index\.html$/, '').replace(/\.html$/, '');
+const attr = (h, re) => (h.match(re) || [])[1];
+const pages = {};
+for (const f of files) {
+  const url = pageUrl(f); if (/^\/(admin|404)/.test(url)) continue;
+  const h = await fs.readFile(f, 'utf8'); pages[url] = h;
+  const e = m => errors.push(`${url}: ${m}`), w = m => (strict ? errors : warnings).push(`${url}: ${m}`);
+  const title = attr(h, /<title>([^<]*)<\/title>/), desc = attr(h, /<meta name="description" content="([^"]*)"/);
+  if (!title) e('title manquant'); else if (title.length > 70) w(`title de ${title.length} caractères`);
+  if (!desc) e('meta description manquante'); else if (desc.length < 70 || desc.length > 160) w(`description de ${desc.length} caractères`);
+  const canon = attr(h, /<link rel="canonical" href="([^"]*)"/);
+  if (!canon) e('canonical manquant'); else if (!/^https:\/\/[^/]+/.test(canon)) e('canonical non absolu');
+  const noindex = /noindex/.test(h.match(/<meta name="robots"[^>]*>/)?.[0] || '');
+  const h1 = (h.match(/<h1[\s>]/g) || []).length; if (h1 !== 1) e(`${h1} balise(s) h1 (1 attendue)`);
+  if (!/<html[^>]*lang="(fr|ar)-MA"/.test(h)) e('attribut lang manquant');
+  for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch { e('JSON-LD invalide'); } }
+  if (!noindex && !/application\/ld\+json/.test(h)) w('aucune donnée structurée');
+  for (const m of h.matchAll(/<img\b[^>]*>/g)) if (!/\balt=/.test(m[0])) e('image sans alt');
+  if (!noindex) for (const m of h.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) { const t = m[1]; if (/^\/(assets|api|admin)/.test(t) || t === '/') continue; if (!(await exists(t))) e(`lien interne cassé : ${t}`); }
+}
+// hreflang réciproque : si A cite B, B doit citer A
+const alts = {};
+for (const [url, h] of Object.entries(pages)) { alts[url] = {}; for (const m of h.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)) alts[url][m[1]] = new URL(m[2]).pathname; }
+for (const [url, a] of Object.entries(alts)) for (const [lang, target] of Object.entries(a)) {
+  if (target === url || lang === 'x-default') continue;
+  const t = pages[target] ? alts[target] : pages[target.replace(/\/$/, '')] ? alts[target.replace(/\/$/, '')] : null;
+  if (!t) errors.push(`${url}: hreflang ${lang} vers ${target} introuvable dans dist`);
+  else if (!Object.values(t).includes(url)) errors.push(`${url}: hreflang sans retour depuis ${target}`);
+}
+// sitemap : chaque adresse du manifeste doit exister
+try {
+  const man = JSON.parse(await fs.readFile(path.join(dist, 'seo-manifest.json'), 'utf8'));
+  for (const p of man.pages) for (const loc of Object.values(p.paths)) {
+    if (!(await exists(loc))) errors.push(`sitemap: ${loc} n'existe pas dans dist`);
+    const target=pages[loc]||pages[loc.replace(/\/$/,'')];
+    if(target && /noindex/.test(target.match(/<meta name="robots"[^>]*>/)?.[0]||'')) errors.push(`sitemap: ${loc} est marqué noindex`);
   }
-}
-walk(".");
-const failures = [];
-for (const file of htmlFiles) {
-  const html = readFileSync(file, "utf8");
-  const title = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
-  const description = html.match(/<meta\b(?=[^>]*\bname=["']description["'])(?=[^>]*\bcontent=["'][^"']+["'])[^>]*>/i);
-  if (!title) failures.push(`${file}: missing title`);
-  if (!description) failures.push(`${file}: missing meta description`);
-
-  if (/<[^>]+\sstyle=["\']/i.test(html)) failures.push(`${file}: inline style attributes must be externalized`);
-
-  if (file !== "404.html") {
-    const linkTags = [...html.matchAll(/<link\b[^>]*>/gi)].map(m => m[0]);
-    const canonicalTags = linkTags.filter(tag => /\brel=["']canonical["']/i.test(tag));
-    const canonicalHref = canonicalTags[0]?.match(/\bhref=["']([^"']+)["']/i)?.[1];
-    if (canonicalTags.length !== 1) failures.push(`${file}: expected exactly one canonical, found ${canonicalTags.length}`);
-    else if (!canonicalHref?.startsWith("https://dermatologue-tanger.com/")) failures.push(`${file}: canonical is not production domain`);
-    const h1s = [...html.matchAll(/<h1\b/gi)];
-    if (h1s.length !== 1) failures.push(`${file}: expected exactly one H1, found ${h1s.length}`);
-  }
-
-  const headings = [...html.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ level: Number(m[1]), text: m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().toLocaleLowerCase("fr") }));
-  let previous = 0;
-  const seen = new Set();
-  for (const heading of headings) {
-    if (previous && heading.level > previous + 1) failures.push(`${file}: heading level jump H${previous} to H${heading.level} (${heading.text})`);
-    if (heading.text && seen.has(heading.text)) failures.push(`${file}: duplicate heading text "${heading.text}"`);
-    if (heading.text) seen.add(heading.text);
-    previous = heading.level;
-  }
-
-  for (const block of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
-    try { JSON.parse(block[1]); }
-    catch { failures.push(`${file}: invalid JSON-LD block`); }
-  }
-}
-
-const headers = readFileSync("_headers", "utf8");
-if (/style-src[^\n]*unsafe-inline/i.test(headers)) failures.push("_headers: CSP must not allow unsafe-inline styles");
-if (!headers.includes("Cross-Origin-Opener-Policy:")) failures.push("_headers: missing Cross-Origin-Opener-Policy");
-const adminHtml = readFileSync("admin/index.html", "utf8");
-if (/<style\b/i.test(adminHtml) || /<[^>]+\sstyle=["\']/i.test(adminHtml)) failures.push("admin/index.html: inline CSS must be externalized");
-if (!adminHtml.includes("/assets/css/admin.css")) failures.push("admin/index.html: admin.css is not linked");
-const homeHtml = readFileSync("index.html", "utf8");
-const websiteEntities = [...homeHtml.matchAll(/"@type"\s*:\s*"WebSite"/g)];
-if (websiteEntities.length !== 1) failures.push(`index.html: expected one WebSite entity, found ${websiteEntities.length}`);
-const arabicHome = readFileSync("ar/index.html", "utf8");
-if (!arabicHome.includes('"@type":"WebPage"') || !arabicHome.includes('"about":{"@id":"https://dermatologue-tanger.com/#cabinet"}')) failures.push("ar/index.html: expected a WebPage entity linked to the canonical clinic entity");
-for (const hub of ["articles/index.html", "videos/index.html"]) {
-  const html = readFileSync(hub, "utf8");
-  if (!html.includes('"@type":"CollectionPage"')) failures.push(`${hub}: missing CollectionPage structured data`);
-}
-for (const file of ["index.html", "dermatologie-medicale-tanger/index.html"]) {
-  const html = readFileSync(file, "utf8");
-  const headingCount = [...html.matchAll(/<h[1-6]\b/gi)].length;
-  if (headingCount > 20) failures.push(`${file}: excessive heading tags (${headingCount}); use semantic section headings and accessible non-heading labels for card titles`);
-}
-for (const file of htmlFiles) {
-  const html = readFileSync(file, "utf8");
-  if (/href=["']\/contact(?:[?#][^"']*)?["']/i.test(html)) failures.push(`${file}: internal contact link must use canonical /contact/ URL`);
-}
-
-const sitemap = readFileSync("sitemap.xml", "utf8");
-for (const path of ["/ar/", "/ar/dermatologie-medicale-tanger/", "/ar/medecine-esthetique-tanger/", "/ar/chirurgie-dermatologique-tanger/", "/ar/contact/"]) if (!sitemap.includes(`https://dermatologue-tanger.com${path}`)) failures.push(`sitemap.xml: missing ${path}`);
-
-
-// Deployment-level SEO consistency checks added for the V4.5.2 remediation.
-for (const file of htmlFiles) {
-  const html = readFileSync(file, "utf8");
-  const langSwitch = html.match(/<a\b(?=[^>]*\bclass=["'][^"']*\blang-switch\b[^"']*["'])[^>]*>/i);
-  if (langSwitch) {
-    const href = langSwitch[0].match(/\bhref=["']([^"']+)["']/i)?.[1];
-    if (!href?.startsWith("/")) failures.push(`${file}: language switch must use a root-relative internal URL`);
-    else {
-      const targetPath = href.split(/[?#]/, 1)[0];
-      const targetFile = targetPath === "/" ? "index.html" : `${targetPath.replace(/^\//, "").replace(/\/$/, "")}/index.html`;
-      try { readFileSync(targetFile, "utf8"); }
-      catch { failures.push(`${file}: language switch target does not exist (${href})`); }
-    }
-  }
-  for (const link of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
-    const href = link[1];
-    const anchorText = link[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-    if (href.startsWith("/conseils/") && anchorText.length > 110) failures.push(`${file}: overly long internal article anchor (${anchorText.slice(0, 60)}...)`);
-  }
-  if (/https:\/\/wa\.me\//i.test(html)) failures.push(`${file}: WhatsApp short-link redirect remains; use the direct official send URL`);
-}
-if (/https:\/\/wa\.me\//i.test(readFileSync("assets/js/main.js", "utf8"))) failures.push("assets/js/main.js: WhatsApp short-link redirect remains; use the direct official send URL");
-const redirects = readFileSync("_redirects", "utf8").split(/\r?\n/);
-for (const [i, line] of redirects.entries()) {
-  const trimmed = line.trim();
-  if (!trimmed || trimmed.startsWith("#")) continue;
-  if (trimmed.split(/\s+/).length < 3) failures.push(`_redirects:${i + 1}: incomplete redirect rule`);
-}
-
-if (failures.length) {
-  console.error(failures.join("\n"));
-  process.exitCode = 1;
-} else {
-  console.log(`SEO HTML checks passed: ${htmlFiles.length} HTML files, production canonicals, one H1, heading order, unique headings and valid JSON-LD.`);
-}
+  console.log(`Sitemap : ${man.pages.reduce((n, p) => n + Object.keys(p.paths).length, 0)} adresses (hors articles D1).`);
+} catch { errors.push('dist/seo-manifest.json manquant'); }
+const robots = await fs.readFile(path.join(dist, 'robots.txt'), 'utf8').catch(() => '');
+if (!/Sitemap: https:\/\//.test(robots)) errors.push('robots.txt : ligne Sitemap manquante');
+if (/Disallow:\s*\/\s*$/m.test(robots)) errors.push('robots.txt bloque tout le site');
+console.log(`${Object.keys(pages).length} pages contrôlées.`);
+warnings.forEach(x => console.log('⚠', x)); errors.forEach(x => console.log('✗', x));
+if (errors.length) { console.log(`\n${errors.length} erreur(s).`); process.exit(1); } else console.log('✓ Aucun problème bloquant.');
