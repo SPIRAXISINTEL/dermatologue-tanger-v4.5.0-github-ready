@@ -14,7 +14,7 @@ MISE À JOUR v0.5 : lire DÉMARRER-v05.md EN PREMIER. Les instructions ci-dessou
 
 Le serveur de test local fournit une identité fictive hors du Worker ; il n’est PAS inclus dans l’archive. Aucun compte de démonstration ni endpoint de bypass d’authentification livré.
 
-## Ce qui n’a pas été vérifié en production 
+## Ce qui n’a pas été vérifié en production
 - Sessions Access réelles médecin/secrétaire/modérateur sur le nouveau module.
 - Migration distante, sauvegarde/restauration réelle, reprise et limites de volume de D1.
 - Parcours intégral Turnstile réel → demande → confirmation → consultation → PDF sur votre compte.

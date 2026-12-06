@@ -25,7 +25,7 @@ export function entityNodes(origin, lang) {
   const L = lang === 'ar' ? 'ar' : 'fr', img = origin + '/img/doctor.webp';
   const cabinet = {
     '@type': 'Physician', '@id': origin + '/#cabinet', name: site.clinicName[L], url: origin + homePath(L), image: img,
-    telephone: site.phone, medicalSpecialty: 'https://schema.org/Dermatology',
+    telephone: site.phone, medicalSpecialty: 'https://schema.org/Dermatologic',
     address: {'@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, postalCode: site.address.postalCode, addressCountry: site.address.country},
     ...(site.geo ? {geo: {'@type': 'GeoCoordinates', latitude: site.geo.latitude, longitude: site.geo.longitude}} : {}), hasMap: site.mapUrl,
     openingHoursSpecification: site.hours.map(h => ({'@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes})),
@@ -78,10 +78,11 @@ function chrome({origin, lang, e, path, alt, title, description, jsonld, body, t
   const t = strings(lang), canonical = origin + path;
   const hreflang = alt ? `<link rel="alternate" hreflang="fr-MA" href="${esc(origin + alt.fr)}"><link rel="alternate" hreflang="ar-MA" href="${esc(origin + alt.ar)}"><link rel="alternate" hreflang="x-default" href="${esc(origin + alt.fr)}">` : '';
   const switchHref = alt ? (lang === 'ar' ? alt.fr : alt.ar) : (lang === 'ar' ? '/' : '/ar/');
+  const switchLabel = `${t.other} — ${e?.title || t.indexTitle}`;
   const og = origin + '/img/doctor.webp';
   const tel = site.phone;
   return `<!doctype html><html lang="${t.lang}" dir="${t.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#244d43"><link rel="canonical" href="${esc(canonical)}">${hreflang}<meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(site.name.fr)}"><meta property="og:locale" content="${t.ogLocale}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:image" content="${esc(og)}"><meta property="og:image:alt" content="${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}">${modified ? `<meta property="article:modified_time" content="${esc(modified)}">` : ''}<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${esc(og)}">${jsonld}<style>${CSS}</style></head><body>
-<header class="top"><a class="brand" href="${homePath(lang)}"><strong>${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}</strong><small>${esc(site.tagline[lang === 'ar' ? 'ar' : 'fr'])}</small></a><nav aria-label="${esc(t.menu)}"><a href="${homePath(lang)}">${t.home}</a><a href="${indexPath(lang)}">${t.advice}</a><a href="${esc(switchHref)}" hreflang="${lang === 'ar' ? 'fr-MA' : 'ar-MA'}" lang="${lang === 'ar' ? 'fr' : 'ar'}">${t.other}</a><a class="btn" href="tel:${tel}">${t.call}</a></nav></header>
+<header class="top"><a class="brand" href="${homePath(lang)}"><strong>${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}</strong><small>${esc(site.tagline[lang === 'ar' ? 'ar' : 'fr'])}</small></a><nav aria-label="${esc(t.menu)}"><a href="${homePath(lang)}">${t.home}</a><a href="${indexPath(lang)}">${t.advice}</a><a href="${esc(switchHref)}" aria-label="${esc(switchLabel)}" hreflang="${lang === 'ar' ? 'fr-MA' : 'ar-MA'}" lang="${lang === 'ar' ? 'fr' : 'ar'}">${t.other}</a><a class="btn" href="tel:${tel}">${t.call}</a></nav></header>
 <main>${body}</main>
 <footer><p><strong>${esc(site.clinicName[lang === 'ar' ? 'ar' : 'fr'])}</strong> — ${esc(site.address.street)}, ${esc(site.address.city)} · <a href="tel:${tel}">${esc(site.phoneDisplay)}</a></p><p>${t.hours}</p><nav><a href="${prefix(lang)}/mentions-legales">${t.legal}</a><a href="${prefix(lang)}/confidentialite">${t.privacy}</a><a href="${prefix(lang)}/cookies">${t.cookies}</a></nav></footer></body></html>`;
 }

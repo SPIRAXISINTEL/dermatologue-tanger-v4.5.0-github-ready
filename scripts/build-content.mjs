@@ -14,7 +14,12 @@ export function transformGuideHtml(html, lang) {
   const p = lang === 'ar' ? '/ar' : '';
   return html
     .replace(/<a data-guide="([-\w]+)" href="#conseils">/g, (_, k) => `<a href="${p}/conseils/${guideSlugs[k]}/">`)
-    .replace(/<a data-section="true" href="#(\w+)">/g, (_, id) => `<a href="${p}/#${id}">`)
+    .replace(/<a data-section="true" href="#(\w+)">/g, (_, id) => `<a href="${({docteur:p+'/docteur/',dermatologie:p+'/dermatologie-medicale-tanger/',esthetique:p+'/medecine-esthetique-tanger/',conseils:p+'/conseils/',contact:p+'/contact/'})[id] || p+'/#'+id}">`)
+    .replace(/<a href="(\/(?:ar\/)?conseils\/[-a-z0-9]+\/)">([^<]+)<\/a>/g, (all, href) => {
+      const slug=href.split('/').filter(Boolean).pop();
+      const target=entries.find(e=>e.slug===slug);
+      return target ? `<a href="${href}">${titleOf(target,lang)}</a>` : all;
+    })
     .replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>');
 }
 
