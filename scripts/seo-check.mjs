@@ -17,9 +17,9 @@ for (const f of files) {
   const title = attr(h, /<title>([^<]*)<\/title>/), desc = attr(h, /<meta name="description" content="([^"]*)"/);
   if (!title) e('title manquant'); else if (title.length > 70) w(`title de ${title.length} caractères`);
   if (!desc) e('meta description manquante'); else if (desc.length < 70 || desc.length > 160) w(`description de ${desc.length} caractères`);
-  const canon = attr(h, /<link rel="canonical" href="([^"]*)"/);
-  if (!canon) e('canonical manquant'); else if (!/^https:\/\/[^/]+/.test(canon)) e('canonical non absolu');
   const noindex = /noindex/.test(h.match(/<meta name="robots"[^>]*>/)?.[0] || '');
+  const canon = attr(h, /<link rel="canonical" href="([^"]*)"/);
+  if (!canon && !noindex) e('canonical manquant'); else if (canon && !/^https:\/\/[^/]+/.test(canon)) e('canonical non absolu');
   const h1 = (h.match(/<h1[\s>]/g) || []).length; if (h1 !== 1) e(`${h1} balise(s) h1 (1 attendue)`);
   if (!/<html[^>]*lang="(fr|ar)-MA"/.test(h)) e('attribut lang manquant');
   for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch { e('JSON-LD invalide'); } }

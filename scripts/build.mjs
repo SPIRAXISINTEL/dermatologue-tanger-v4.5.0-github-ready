@@ -10,6 +10,7 @@ import {buildContentPages} from './build-content.mjs';
 import {homeJsonLd} from '../shared/seo-layout.js';
 import {site} from '../shared/site-config.js';
 import {prepareImages} from './prepare-images.mjs';
+import {buildLLMS} from './build-discovery.mjs';
 // Source unique de l'origine : SITE_URL (variable d'environnement) sinon wrangler.jsonc. Évite deux bases d'URL (build vs Worker).
 const wranglerUrl=(()=>{try{return JSON.parse(await_free_read('wrangler.jsonc')).vars.SITE_URL}catch{return undefined}})();
 const domain=process.env.SITE_URL||wranglerUrl||'https://dermatologue-tanger.com';
@@ -54,7 +55,8 @@ for(const lang of ['fr','ar']){
 
 }
 await fs.rm('dist/legal-shell.html');
-await buildContentPages({domain});
+const contentBuild = await buildContentPages({domain});
+await fs.writeFile('dist/llms.txt',buildLLMS(domain,contentBuild.resolved));
 await fs.mkdir('dist/admin',{recursive:true});await fs.rename('dist/admin.html','dist/admin/index.html');await fs.rm('dist/ar.html');
 // Prevent Pages' default SPA fallback returning the homepage for deleted URLs.
 await fs.copyFile('seo/404.html','dist/404.html');

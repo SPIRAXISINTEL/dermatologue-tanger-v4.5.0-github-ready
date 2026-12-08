@@ -11,7 +11,7 @@ export async function prepareImages(){
   if(!/\.(?:png|webp)$/.test(file))continue;
   const bytes=await fs.readFile(path.join(source,file));
   const ext=path.extname(file),stem=path.basename(file,ext);
-  const key=stem.replace('guide-','guide').replace('expertise-','expertise');
+  const key=stem.replace(/-([a-z0-9])/g,(_,c)=>c.toUpperCase());
   if(!/^[a-zA-Z_$][a-zA-Z0-9_$]*$/.test(key))throw Error('Invalid image export '+file);
   const hash=createHash('sha256').update(bytes).digest('hex').slice(0,12);
   const name=`${stem}.${hash}${ext}`;

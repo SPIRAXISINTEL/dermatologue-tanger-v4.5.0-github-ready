@@ -1,3 +1,4 @@
+import {securityHeaders} from '../shared/security-headers.js';
 import {onRequest as api} from '../functions/api/[[path]].js';
 import {onRequestGet as article} from '../functions/conseils/[[path]].js';
 import {onRequestGet as sitemap} from '../functions/sitemap.xml.js';
@@ -26,7 +27,7 @@ export default {
     if(response.status===404)response=await article(context);
    }else response=await env.ASSETS.fetch(request);
   }catch(e){response=json({error:e.status?e.message:'Service indisponible.'},e.status||503);}
-  const headers=new Headers(response.headers);
+  const headers=securityHeaders(response,request);
   // RFC 8288 syntax; sitemap/robots are discovery conventions, not API claims.
   const publicHtml = ['GET','HEAD'].includes(request.method)
    && response.status === 200
@@ -35,13 +36,8 @@ export default {
   if(publicHtml){
    headers.append('Link',`<${requestUrl.origin}/sitemap.xml>; rel="sitemap"; type="application/xml"`);
    headers.append('Link',`<${requestUrl.origin}/robots.txt>; rel="robots"; type="text/plain"`);
+   headers.append('Link',`<${requestUrl.origin}/llms.txt>; rel="describedby"; type="text/plain"`);
   }
-  headers.set('Content-Security-Policy',"object-src 'none'; base-uri 'self'; frame-ancestors 'self'");
-  headers.set('X-Content-Type-Options','nosniff');headers.set('Referrer-Policy','strict-origin-when-cross-origin');
-  if(response.status===200 && path.startsWith('/img/content/'))headers.set('Cache-Control','public, max-age=31536000, immutable');
-  // Préproduction : jamais indexée. L'en-tête disparaît seul sur le vrai domaine.
-  if(requestUrl.hostname.endsWith('.workers.dev'))headers.set('X-Robots-Tag','noindex, nofollow');
-  if(path.startsWith('/admin')||path.startsWith('/api/')){headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');}
   return new Response(request.method==='HEAD'?null:response.body,{status:response.status,statusText:response.statusText,headers});
  }
 };

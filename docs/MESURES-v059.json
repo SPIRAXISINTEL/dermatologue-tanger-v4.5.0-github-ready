@@ -1,0 +1,18 @@
+{
+  "fr": {
+    "html_before_bytes": 330453,
+    "html_after_bytes": 45390,
+    "reduction_percent": 86.3
+  },
+  "ar": {
+    "html_before_bytes": 333269,
+    "html_after_bytes": 48401,
+    "reduction_percent": 85.5
+  },
+  "portrait_bytes": {
+    "doctor-480.webp": 20724,
+    "doctor-768.webp": 39078,
+    "doctor-thumb.webp": 1974,
+    "doctor.webp": 55416
+  }
+}
