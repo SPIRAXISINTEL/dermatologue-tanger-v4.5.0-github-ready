@@ -1,3 +1,4 @@
+import {scriptHashPolicy} from '../shared/security-headers.js';
 import {build} from 'vite';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -63,3 +64,15 @@ await fs.copyFile('seo/404.html','dist/404.html');
 // Worker routing lives in worker/index.js and wrangler.jsonc.
 await fs.writeFile('dist/robots.txt',`User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: ${domain}/sitemap.xml\n`);
 console.log('Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.');
+
+// Exact hashes after prerender, legal injection and content generation.
+async function htmlFiles(dir){let out=[];for(const entry of await fs.readdir(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())out.push(...await htmlFiles(p));else if(p.endsWith('.html'))out.push(p);}return out;}
+let hashRules='\n# Generated CSP hashes: diagnostic only. Rebuild after editing inline scripts.\n';
+for(const file of await htmlFiles('dist')){
+ const html=await fs.readFile(file,'utf8'),policy=await scriptHashPolicy(html);
+ if(!policy.includes("'sha256-"))continue;
+ const relative='/'+path.relative('dist',file).split(path.sep).join('/');
+ const routes=relative.endsWith('/index.html')?[relative,relative.slice(0,-10)]:[relative];
+ for(const route of routes)hashRules+=route+'\n  Content-Security-Policy-Report-Only: '+policy+'\n';
+}
+await fs.appendFile('dist/_headers',hashRules);

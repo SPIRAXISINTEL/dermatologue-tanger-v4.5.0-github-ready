@@ -14,8 +14,11 @@ export async function clinicalRoute({request,env},user,path){
   const term=(url.searchParams.get('q')||'').slice(0,100).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();if(term.length<2)return json([]);
   const q='%'+term.replace(/[!%_]/g,x=>'!'+x)+'%';const rows=(await db.prepare("SELECT code,label,source,payload_json FROM clinical_reference_catalog WHERE kind=? AND search_text LIKE ? ESCAPE '!' ORDER BY label LIMIT 30").bind(kind,q).all()).results;return json(rows.map(row=>({...row,payload:JSON.parse(row.payload_json),payload_json:undefined})));
  }
- if(path==='clinical/patients'&&method==='GET'){
-  const q=(url.searchParams.get('q')||'').slice(0,150);const rows=(await db.prepare('SELECT * FROM clinical_patients WHERE full_name LIKE ? OR cin=? ORDER BY updated_at DESC LIMIT 100').bind('%'+q+'%',q.toUpperCase()).all()).results;await audit(db,user,'read-list','patients','max-100');return json(rows);
+ if((path==='clinical/patients'&&method==='GET')||(path==='clinical/patients/search'&&method==='POST')){
+  if(url.search)fail('Utilisez la recherche POST sans paramètres URL.',400);
+  const body=method==='POST'?await readBody(request):{};
+  if(body.q!==undefined&&(typeof body.q!=='string'||body.q.length>150))fail('Recherche invalide.',400);
+  const q=body.q||'';const rows=(await db.prepare('SELECT * FROM clinical_patients WHERE full_name LIKE ? OR cin=? ORDER BY updated_at DESC LIMIT 100').bind('%'+q+'%',q.toUpperCase()).all()).results;await audit(db,user,'read-list','patients','max-100');return json(rows);
  }
  if(path==='clinical/patients'&&method==='POST'){
   const d=patientInput(await readBody(request)),pid=crypto.randomUUID(),t=now();

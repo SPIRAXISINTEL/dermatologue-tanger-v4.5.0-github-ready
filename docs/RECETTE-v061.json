@@ -1,0 +1,56 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/ar/",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/conseils/acne-adulte/",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/ar/conseils/acne-adulte/",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/cookies.html",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/ar/cookies.html",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/.well-known/security.txt",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/security.txt",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  },
+  {
+    "path": "/api/config",
+    "status": 200,
+    "set_cookie": null,
+    "cors": null
+  }
+]

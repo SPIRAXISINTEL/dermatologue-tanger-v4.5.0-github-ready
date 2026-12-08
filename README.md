@@ -1,8 +1,8 @@
-# Dr Yassir Chaibi — v0.6.0 : réseaux sociaux et annuaires
+# Dr Yassir Chaibi — v0.6.1 : correctifs d’audit et confidentialité
 
 Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PDF et référentiels conservés. Aucun déploiement distant effectué.
 
-**Commencer par [LIRE-EN-PREMIER-v060.md](LIRE-EN-PREMIER-v060.md).** Les anciennes notices restent dans docs/historique.
+**Commencer par [LIRE-EN-PREMIER-v061.md](LIRE-EN-PREMIER-v061.md).** Les anciennes notices restent dans docs/historique.
 
 ## Choix respectés
 - Contenus publics indexables en production ; préproductions workers.dev/pages.dev noindex.
@@ -10,7 +10,12 @@ Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PD
 - CSP stricte uniquement Report-Only ; CSP minimale existante conservée. Pas d'activation stricte avant test navigateur/Turnstile.
 - Aucun DNS, cookie Cloudflare, secret ou donnée D1 modifié.
 
-## Ajouts v060
+## Ajouts v061
+- noopener explicite, security.txt, CORS applicatif same-origin, thème public clair, politique cookies explicite.
+- Recherche patient POST sans nom/CIN dans l’URL ; hashes exacts des scripts dans la CSP Report-Only.
+- Cookies Cloudflare et alerte de suivi à attribuer sur le déploiement : voir la notice, sans garantie artificielle de score.
+
+## Acquis v060
 - Barre Instagram/Facebook après les langues, menu de cinq annuaires, FR/AR, sans widget ni suivi.
 
 ## Acquis conservés
@@ -20,7 +25,7 @@ Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PD
 - Correctif de routage Pages v058 conservé.
 
 ## Validation
-79 tests unitaires, build Node 24, SEO, intégrations agenda/clinique et dry-run Worker réussis. Recette HTTP Pages locale réalisée sur v059 : 26 pages publiques, six pages légales noindex sans canonical, CSP Report-Only, llms.txt et refus de l'admin sans identité.
+85 tests unitaires, build Node 24, SEO, intégrations agenda/clinique et dry-run Worker réussis. Recette HTTP Pages locale réalisée sur v059 : 26 pages publiques, six pages légales noindex sans canonical, CSP Report-Only, llms.txt et refus de l'admin sans identité.
 
 ## Construire
 ```
@@ -29,6 +34,6 @@ npm test
 npm run build
 npm run seo:check
 ```
-Pour un site v059 déjà configuré, préférer le ZIP de mise à jour sans configuration : il ne remplace ni wrangler.jsonc ni shared/site-config.js. Pour l'archive complète, conserver/adapter explicitement votre SITE_URL réel et vos bindings avant tout déploiement ; ne pas remettre les valeurs de modèle à la place d'une configuration de production correcte.
+Pour un site v060 déjà configuré, préférer le ZIP de mise à jour sans configuration : il ne remplace ni wrangler.jsonc ni shared/site-config.js. Pour l'archive complète, conserver/adapter explicitement votre SITE_URL réel et vos bindings avant tout déploiement ; ne pas remettre les valeurs de modèle à la place d'une configuration de production correcte.
 
 **Aucun SQL nécessaire. Pas de garantie d'indexation, de vitesse LCP réelle ou de positionnement.**

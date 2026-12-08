@@ -1,4 +1,4 @@
-import {securityHeaders} from '../shared/security-headers.js';
+import {securityHeaders,addScriptHashes} from '../shared/security-headers.js';
 import {onRequest as api} from '../functions/api/[[path]].js';
 import {onRequestGet as article} from '../functions/conseils/[[path]].js';
 import {onRequestGet as sitemap} from '../functions/sitemap.xml.js';
@@ -28,6 +28,7 @@ export default {
    }else response=await env.ASSETS.fetch(request);
   }catch(e){response=json({error:e.status?e.message:'Service indisponible.'},e.status||503);}
   const headers=securityHeaders(response,request);
+  await addScriptHashes(response,headers);
   // RFC 8288 syntax; sitemap/robots are discovery conventions, not API claims.
   const publicHtml = ['GET','HEAD'].includes(request.method)
    && response.status === 200

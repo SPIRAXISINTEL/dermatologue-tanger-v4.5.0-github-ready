@@ -17,6 +17,11 @@ try{
  await reject(()=>run('patients','GET',undefined,mod),403);await reject(()=>run('patients','GET',undefined,doctor,{CLINICAL_ENABLED:'false'}),503);
  await reject(()=>run('patients','POST',{...input,birth_date:'2026-02-30'}),400);
  const p=await run('patients','POST',input,secretary);const other=await run('patients','POST',{...input,full_name:'TITULAIRE TEST',cin:'CD654321'});
+ assert.equal((await run('patients/search','POST',{q:'PATIENT TEST'},secretary)).length,1);
+ assert.equal((await run('patients/search','POST',{q:'no match'})).length,0);
+ await reject(()=>run('patients?q=PATIENT'),400);
+ await reject(()=>run('patients/search','POST',{q:123}),400);
+ await reject(()=>run('patients/search','POST',{q:'PATIENT'},mod),403);
  await reject(()=>run('patients','POST',input),409); // underlying unique constraint accepted by adapter predicate
  let info=await run('patients/'+p.id);assert.equal(info.patient.phone,'+212600000000');
  const aid=crypto.randomUUID();sql.prepare("INSERT INTO appointments(id,name,phone,preferred_date,preferred_period,language,status,confirmed_at,created_at,updated_at) VALUES(?,?,?,'2026-12-10','morning','fr','confirmed','2026-12-10T09:00:00Z','now','now')").run(aid,'DEMANDEUR TEST','+212600000000');

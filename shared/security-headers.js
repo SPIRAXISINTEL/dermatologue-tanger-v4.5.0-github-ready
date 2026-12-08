@@ -5,6 +5,8 @@ export const reportOnlyCSP = "default-src 'self'; script-src 'self' https://chal
 // This avoids sending URLs or potentially private context to an external collector.
 export function securityHeaders(response,request){
  const headers=new Headers(response.headers),url=new URL(request.url);
+ // This app is same-origin only; never forward permissive asset/backend CORS.
+ for(const key of [...headers.keys()])if(key.toLowerCase().startsWith('access-control-allow-'))headers.delete(key);
  headers.set('Content-Security-Policy',enforcedCSP);
  headers.set('Content-Security-Policy-Report-Only',reportOnlyCSP);
  headers.set('X-Content-Type-Options','nosniff');
@@ -13,8 +15,24 @@ export function securityHeaders(response,request){
  headers.set('Permissions-Policy','camera=(), microphone=(), geolocation=()');
  if(url.hostname.endsWith('.workers.dev')||url.hostname.endsWith('.pages.dev'))headers.set('X-Robots-Tag','noindex, nofollow');
  if(/^\/(?:admin|api)(?:\/|$)/.test(url.pathname)){
-  headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');
+  headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');headers.set('Referrer-Policy','no-referrer');
  }
  if(response.status===200&&url.pathname.startsWith('/img/content/'))headers.set('Cache-Control','public, max-age=31536000, immutable');
  return headers;
+}
+
+// Hash exact inline script bytes (including JSON-LD) for the diagnostic policy.
+// External modules/Turnstile retain their explicit sources. Enforced CSP is unchanged.
+export async function scriptHashPolicy(html){
+ const hashes=new Set();
+ for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)){
+  if(/\bsrc\s*=/i.test(m[1])||!m[2].trim())continue;
+  const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(m[2]));
+  hashes.add("'sha256-"+btoa(String.fromCharCode(...new Uint8Array(bytes)))+"'");
+ }
+ return reportOnlyCSP.replace("script-src 'self'", "script-src 'self'"+(hashes.size?' '+[...hashes].join(' '):''));
+}
+export async function addScriptHashes(response,headers){
+ if(!/^text\/html(?:;|$)/i.test(headers.get('Content-Type')||''))return;
+ headers.set('Content-Security-Policy-Report-Only',await scriptHashPolicy(await response.clone().text()));
 }
