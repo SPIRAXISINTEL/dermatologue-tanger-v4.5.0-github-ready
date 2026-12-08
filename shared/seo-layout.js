@@ -1,3 +1,4 @@
+import {renderSocialBar,socialBarCSS,identityLinks} from './social-links.js';
 // Gabarit HTML + JSON-LD partagé entre le build (Node) et le Worker (D1). Aucune dépendance Node.
 import {site} from './site-config.js';
 
@@ -39,13 +40,13 @@ export function entityNodes(origin, lang) {
       {'@type': 'MedicalProcedure', name: L === 'ar' ? 'الجراحة الجلدية' : 'Chirurgie dermatologique'}
     ]
   };
-  if (site.sameAs.length) cabinet.sameAs = site.sameAs;
+  // Les profils fournis identifient le médecin : sameAs est porté par Person.
   const person = {
     '@type': 'Person', '@id': origin + '/#docteur', name: site.name[L], jobTitle: site.doctor.jobTitle[L], image: img, url: origin + homePath(L),
     knowsLanguage: site.doctor.languages, knowsAbout: ['Dermatology', 'Dermoscopy', 'Dermatologic surgery'], worksFor: {'@id': origin + '/#cabinet'}
   };
   if (site.doctor.alumniOf.length) person.alumniOf = site.doctor.alumniOf.map(name => ({'@type': 'EducationalOrganization', name}));
-  if (site.sameAs.length) person.sameAs = site.sameAs;
+  person.sameAs = [...new Set([...(site.sameAs || []), ...identityLinks])];
   const website = {'@type': 'WebSite', '@id': origin + '/#website', url: origin + '/', name: site.name.fr, inLanguage: ['fr-MA', 'ar-MA'], publisher: {'@id': origin + '/#cabinet'}};
   return [website, cabinet, person];
 }
@@ -72,7 +73,8 @@ h2{font:400 26px/1.4 Georgia,serif;margin:1.6em 0 .4em}html[dir=rtl] h2{font-fam
 .cta{margin:2.4em 0;padding:24px;background:#244d43;color:#fff;border-radius:10px}.cta a{color:#fff}.cta .btn{background:#fff;color:#244d43!important;margin-inline-end:10px}
 .cards{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));list-style:none;padding:0}.cards li{background:#fff;border:1px solid #dce1d7;border-radius:10px;padding:20px}.cards h2{font-size:21px;margin:.2em 0}.cards p{font-size:15px;margin:.4em 0}.cards small{letter-spacing:1px;text-transform:uppercase;font-size:11px;opacity:.8}
 footer{border-top:1px solid #dce1d7;padding:26px 4%;font-size:14px;background:#fff}footer p{margin:.3em 0}footer nav{display:flex;gap:18px;flex-wrap:wrap}
-@media(max-width:600px){body{font-size:16px}.lead{font-size:18px}}`;
+@media(max-width:600px){body{font-size:16px}.lead{font-size:18px}}
+${socialBarCSS}`;
 
 function chrome({origin, lang, e, path, alt, title, description, jsonld, body, type = 'article', modified}) {
   const t = strings(lang), canonical = origin + path;
@@ -82,7 +84,7 @@ function chrome({origin, lang, e, path, alt, title, description, jsonld, body, t
   const og = origin + '/img/doctor.webp';
   const tel = site.phone;
   return `<!doctype html><html lang="${t.lang}" dir="${t.dir}"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="/img/logo.png"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#244d43"><link rel="canonical" href="${esc(canonical)}">${hreflang}<meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(site.name.fr)}"><meta property="og:locale" content="${t.ogLocale}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:image" content="${esc(og)}"><meta property="og:image:alt" content="${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}">${modified ? `<meta property="article:modified_time" content="${esc(modified)}">` : ''}<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${esc(og)}">${jsonld}<style>${CSS}</style></head><body>
-<header class="top"><a class="brand" href="${homePath(lang)}"><strong>${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}</strong><small>${esc(site.tagline[lang === 'ar' ? 'ar' : 'fr'])}</small></a><nav aria-label="${esc(t.menu)}"><a href="${homePath(lang)}">${t.home}</a><a href="${indexPath(lang)}">${t.advice}</a><a href="${esc(switchHref)}" aria-label="${esc(switchLabel)}" hreflang="${lang === 'ar' ? 'fr-MA' : 'ar-MA'}" lang="${lang === 'ar' ? 'fr' : 'ar'}">${t.other}</a><a class="btn" href="tel:${tel}">${t.call}</a></nav></header>
+<header class="top"><a class="brand" href="${homePath(lang)}"><strong>${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}</strong><small>${esc(site.tagline[lang === 'ar' ? 'ar' : 'fr'])}</small></a><nav aria-label="${esc(t.menu)}"><a href="${homePath(lang)}">${t.home}</a><a href="${indexPath(lang)}">${t.advice}</a><a href="${esc(switchHref)}" aria-label="${esc(switchLabel)}" hreflang="${lang === 'ar' ? 'fr-MA' : 'ar-MA'}" lang="${lang === 'ar' ? 'fr' : 'ar'}">${t.other}</a>${renderSocialBar(lang)}<a class="btn" href="tel:${tel}">${t.call}</a></nav></header>
 <main>${body}</main>
 <footer><p><strong>${esc(site.clinicName[lang === 'ar' ? 'ar' : 'fr'])}</strong> — ${esc(site.address.street)}, ${esc(site.address.city)} · <a href="tel:${tel}">${esc(site.phoneDisplay)}</a></p><p>${t.hours}</p><nav><a href="${prefix(lang)}/mentions-legales">${t.legal}</a><a href="${prefix(lang)}/confidentialite">${t.privacy}</a><a href="${prefix(lang)}/cookies">${t.cookies}</a></nav></footer></body></html>`;
 }

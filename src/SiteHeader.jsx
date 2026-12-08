@@ -1,3 +1,4 @@
+import SocialBar from './SocialBar.jsx';
 import {logo,doctorThumb} from './image-assets.js';
 import React,{useEffect,useRef,useState} from 'react';
 import {Stethoscope,ScanLine,Sparkles,Leaf,Play,HelpCircle,Bell,Search,Menu,X,ArrowUpRight,Clock,MapPin,Phone,Check,Languages} from 'lucide-react';
@@ -37,6 +38,7 @@ export default function SiteHeader({lang='fr',legalPage=''}){
  <button className="nav-icon" aria-label={t('Rechercher dans le site','البحث في الموقع')} onClick={()=>{setPanel(null);setSearch(true);}}><Search size={23}/></button>
  <a className="doctor-access" href={preview?'https://cms-cms.jkharchafi.workers.dev/admin/':'/admin/'} target={preview?'_blank':undefined} rel={preview?'noreferrer':undefined} aria-label={t('Espace professionnel sécurisé','الفضاء المهني الآمن')} title={t('Espace professionnel','الفضاء المهني')}><img src={doctorThumb} alt={t("Portrait du Dr Yassir Chaibi","صورة الدكتور ياسر الشعيبي")} width="36" height="36"/><span className="access-dot"/></a>
  <div className="nav-popover-anchor"><button className="country-button" aria-label={t('Choisir la langue, français actif','اختيار اللغة، العربية مفعلة')} aria-expanded={panel==='language'} aria-controls="language-panel" onClick={()=>setPanel(panel==='language'?null:'language')}><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#c72c3b"/><path d="M20 10L26 28 10.5 17h19L14 28Z" fill="none" stroke="#176447" strokeWidth="1.5"/></svg><span>{ar?'ع':'FR'}</span></button>{panel==='language'&&<div className="nav-popover language-popover" id="language-panel"><p className="popover-kicker"><Languages size={14}/>{t('LANGUE DU SITE','لغة الموقع')}</p><a href={legalPage?'/'+legalPage:'/'} lang="fr" hrefLang="fr-MA" onClick={e=>language(e,'fr')}>Français {!ar&&<Check size={16}/>}</a><a href={legalPage?'/ar/'+legalPage:'/ar/'} lang="ar" hrefLang="ar-MA" onClick={e=>language(e,'ar')}>العربية {ar&&<Check size={16}/>}</a></div>}</div>
+ <SocialBar lang={lang}/>
  <button className="nav-icon mobile-nav-button" aria-label={t('Ouvrir le menu','فتح القائمة')} aria-expanded={mobile} onClick={()=>{setMobile(!mobile);setPanel(null);}}>{mobile?<X size={22}/>:<Menu size={22}/>}</button></div>
  </header>{search&&<SearchDialog home={home} ar={ar} close={()=>setSearch(false)}/>}</>;
 }
