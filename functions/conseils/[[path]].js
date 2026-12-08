@@ -1,6 +1,15 @@
 import {renderEntry} from '../../shared/seo-layout.js';
 /** Articles publiés depuis l'administration (D1) : même gabarit que les pages pré-rendues. Appelé seulement si le fichier statique n'existe pas. */
-export async function onRequestGet({request, env}) {
+export async function onRequestGet(context) {
+  // Pages Functions run BEFORE static files. context.next() continues to the
+  // static asset server; Workers already perform this check in worker/index.js.
+  // Never self-fetch the public URL here (would recurse into this same Function).
+  const {request, env} = context;
+  if (typeof context.next === 'function') {
+    const asset = await context.next();
+    // Preserve redirects, authentication failures and upstream errors as well.
+    if (asset.status !== 404) return asset;
+  }
   const url = new URL(request.url), ar = url.pathname.startsWith('/ar/'), lang = ar ? 'ar' : 'fr';
   const slug = url.pathname.replace(/^\/(ar\/)?conseils\//, '').replace(/\/$/, '');
   if (!/^[-a-z0-9]{1,100}$/.test(slug) || !env.DB || env.LEGAL_READY !== 'true') return new Response('Not found', {status: 404});
@@ -14,4 +23,10 @@ export async function onRequestGet({request, env}) {
   const e = {kind: 'article', slug, title: a.title, description: a.excerpt.slice(0, 160), html, published: (a.created_at || '').slice(0, 10) || undefined, updated: (a.updated_at || '').slice(0, 10) || undefined, reviewedAt: null, sources: [], related: []};
   const alt = other ? {fr: '/conseils/' + slug + '/', ar: '/ar/conseils/' + slug + '/'} : null;
   return new Response(renderEntry({origin, lang, e, altPaths: alt}), {headers: {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=300, s-maxage=3600', 'X-Content-Type-Options': 'nosniff'}});
+}
+
+// Pages HEAD requests must use the same static-first routing without a body.
+export async function onRequestHead(context) {
+  const response = await onRequestGet(context);
+  return new Response(null, {status:response.status, statusText:response.statusText, headers:response.headers});
 }
