@@ -24,5 +24,5 @@ export const site = {
     { days: ['Saturday'], opens: '10:00', closes: '13:30' }
   ],
   servicePagesApproved: false, // Mettre à true seulement après validation médecin + relecture arabe des 10 textes.
-  homeUpdated: undefined // lastmod de l'accueil : à modifier quand le contenu change réellement
+  homeUpdated: '2026-12-02' // Modification réelle accueil (alternatives textuelles et espacement) ; pas une relecture médicale. Ne pas changer à chaque build.
 };

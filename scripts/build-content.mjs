@@ -20,6 +20,8 @@ export function transformGuideHtml(html, lang) {
       const target=entries.find(e=>e.slug===slug);
       return target ? `<a href="${href}">${titleOf(target,lang)}</a>` : all;
     })
+    .replace(/(<li>)<strong>([^<]+)<\/strong>/g, '$1<span class="list-label">$2</span>')
+    .replace(/(<a href="\/(?:ar\/)?medecine-esthetique-tanger\/">)([^<]+)(<\/a>)/g, (all, open, label, close) => /chirurg|جراح/i.test(label) ? `<a href="${p}/chirurgie-dermatologique-tanger/">${label}${close}` : all)
     .replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>');
 }
 
@@ -62,7 +64,7 @@ export async function resolveEntries(list = entries) {
     for (const lang of e.langs) {
       const html = await loadHtml(e, lang);
       const words = wordCount(html);
-      out.push({...e, lang, title: titleOf(e, lang), description: e[lang].description, category: e[lang].category, html, words});
+      out.push({...e, lang, title: titleOf(e, lang), seoTitle: e[lang].seoTitle, description: e[lang].description, category: e[lang].category, html, words});
     }
   }
   return out;

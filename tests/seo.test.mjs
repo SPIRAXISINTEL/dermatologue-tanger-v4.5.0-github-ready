@@ -54,7 +54,7 @@ test('Sitemap : hreflang et lastmod, repli sans manifeste', async () => {
 import {site} from '../shared/site-config.js';
 import {onRequestGet as dynamicArticle} from '../functions/conseils/[[path]].js';
 test('No unsupported medical review, GPS or editorial dates from imported draft patch',()=>{
- assert.equal(site.geo,null);assert.equal(site.homeUpdated,undefined);
+ assert.equal(site.geo,null);assert.equal(site.homeUpdated,'2026-12-02');
  for(const e of entries){assert.equal(e.published,undefined);assert.equal(e.updated,undefined);assert.equal(e.reviewedAt,null);}
 });
 test('D1 moderator timestamp is not asserted as physician medical review',async()=>{

@@ -36,7 +36,9 @@ export default {
    headers.append('Link',`<${requestUrl.origin}/sitemap.xml>; rel="sitemap"; type="application/xml"`);
    headers.append('Link',`<${requestUrl.origin}/robots.txt>; rel="robots"; type="text/plain"`);
   }
+  headers.set('Content-Security-Policy',"object-src 'none'; base-uri 'self'; frame-ancestors 'self'");
   headers.set('X-Content-Type-Options','nosniff');headers.set('Referrer-Policy','strict-origin-when-cross-origin');
+  if(response.status===200 && path.startsWith('/img/content/'))headers.set('Cache-Control','public, max-age=31536000, immutable');
   // Préproduction : jamais indexée. L'en-tête disparaît seul sur le vrai domaine.
   if(requestUrl.hostname.endsWith('.workers.dev'))headers.set('X-Robots-Tag','noindex, nofollow');
   if(path.startsWith('/admin')||path.startsWith('/api/')){headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');}

@@ -25,6 +25,14 @@ for (const f of files) {
   for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch { e('JSON-LD invalide'); } }
   if (!noindex && !/application\/ld\+json/.test(h)) w('aucune donnée structurée');
   for (const m of h.matchAll(/<img\b[^>]*>/g)) if (!/\balt=/.test(m[0])) e('image sans alt');
+  for(const image of h.matchAll(/<img\b[^>]*src="([^"#?]+)[^"]*"[^>]*>/g)){
+    const src=image[1];
+    if(src.startsWith('/img/') && !(await exists(src))) e(`image locale introuvable : ${src}`);
+  }
+  if(url==='/'||url==='/ar/'){
+    if(/data:image\//.test(h)) e('image inline dans le HTML accueil');
+    if(Buffer.byteLength(h,'utf8')>51200) w('HTML accueil supérieur à 50 Kio');
+  }
   if (!noindex) for (const m of h.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) { const t = m[1]; if (/^\/(assets|api|admin)/.test(t) || t === '/') continue; if (!(await exists(t))) e(`lien interne cassé : ${t}`); }
 }
 // hreflang réciproque : si A cite B, B doit citer A

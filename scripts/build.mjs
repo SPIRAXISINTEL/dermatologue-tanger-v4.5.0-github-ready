@@ -8,10 +8,13 @@ import React from 'react';
 import {renderToString} from 'react-dom/server';
 import {buildContentPages} from './build-content.mjs';
 import {homeJsonLd} from '../shared/seo-layout.js';
+import {site} from '../shared/site-config.js';
+import {prepareImages} from './prepare-images.mjs';
 // Source unique de l'origine : SITE_URL (variable d'environnement) sinon wrangler.jsonc. Évite deux bases d'URL (build vs Worker).
 const wranglerUrl=(()=>{try{return JSON.parse(await_free_read('wrangler.jsonc')).vars.SITE_URL}catch{return undefined}})();
 const domain=process.env.SITE_URL||wranglerUrl||'https://dermatologue-tanger.com';
 if(!/^https:\/\/[^/]+$/.test(domain))throw Error('SITE_URL must be an HTTPS origin without trailing slash');
+await prepareImages();
 await build();
 for(const lang of ['fr','ar']){
  const source=lang==='ar'?'main-ar':'main';
@@ -22,6 +25,7 @@ for(const lang of ['fr','ar']){
  const dest=lang==='ar'?'dist/ar/index.html':'dist/index.html';
  let html=await fs.readFile(lang==='ar'?'dist/ar.html':'dist/index.html','utf8');
  let metadata=await fs.readFile(`seo/head-${lang}.html`,'utf8');metadata=metadata.replaceAll('https://dermatologue-tanger.com',domain);
+ if(site.homeUpdated) metadata += `<meta property="og:updated_time" content="${site.homeUpdated}T00:00:00Z">`;
  // JSON-LD de l'accueil : un seul graphe (WebSite, WebPage, Physician avec geo/image, Person) généré depuis shared/site-config.js
  const headTitle=metadata.match(/<title>([^<]*)<\/title>/)[1],headDesc=metadata.match(/<meta name="description" content="([^"]*)"/)[1];
  metadata=metadata.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/,()=>homeJsonLd(domain,lang,{title:headTitle,description:headDesc}));
@@ -53,7 +57,7 @@ await fs.rm('dist/legal-shell.html');
 await buildContentPages({domain});
 await fs.mkdir('dist/admin',{recursive:true});await fs.rename('dist/admin.html','dist/admin/index.html');await fs.rm('dist/ar.html');
 // Prevent Pages' default SPA fallback returning the homepage for deleted URLs.
-await fs.writeFile('dist/404.html','<!doctype html><html lang="fr"><meta charset="utf-8"><title>Page introuvable</title><h1>Page introuvable / الصفحة غير موجودة</h1><a href="/">Accueil / الرئيسية</a></html>');
+await fs.copyFile('seo/404.html','dist/404.html');
 // Worker routing lives in worker/index.js and wrangler.jsonc.
 await fs.writeFile('dist/robots.txt',`User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: ${domain}/sitemap.xml\n`);
 console.log('Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.');

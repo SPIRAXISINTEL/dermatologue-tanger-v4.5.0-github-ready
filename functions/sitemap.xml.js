@@ -1,3 +1,6 @@
+import {site} from '../shared/site-config.js';
+import {entries} from '../content/registry.mjs';
+import {entryPath} from '../shared/seo-layout.js';
 import {escapeHTML as esc} from './_lib/security.js';
 const alt = (origin, a) => a ? ['fr-MA', 'ar-MA', 'x-default'].map(h => `<xhtml:link rel="alternate" hreflang="${h}" href="${esc(origin + (h === 'ar-MA' ? a.ar : a.fr))}"/>`).join('') : '';
 const url = (origin, loc, lastmod, a) => `<url><loc>${esc(origin + loc)}</loc>${lastmod ? `<lastmod>${esc(String(lastmod).slice(0, 10))}</lastmod>` : ''}${alt(origin, a)}</url>`;
@@ -11,7 +14,14 @@ export async function onRequestGet({request, env}) {
     const j = r.ok ? await r.json() : null;
     pages = Array.isArray(j?.pages) ? j.pages : [];
   } catch {}
-  if (!pages.length) pages = [{alt: {fr: '/', ar: '/ar/'}, paths: {fr: '/', ar: '/ar/'}}];
+  if (!pages.length) pages = [
+    {alt:{fr:'/',ar:'/ar/'},paths:{fr:'/',ar:'/ar/'},lastmod:site.homeUpdated},
+    {alt:{fr:'/conseils/',ar:'/ar/conseils/'},paths:{fr:'/conseils/',ar:'/ar/conseils/'}},
+    ...entries.filter(e=>e.status==='published').map(e=>{
+      const paths=Object.fromEntries(e.langs.map(lang=>[lang,entryPath(e,lang)]));
+      return {paths,alt:paths.fr&&paths.ar?paths:null};
+    })
+  ];
   const known = new Set(pages.flatMap(p => Object.values(p.paths)));
   const out = [];
   for (const p of pages) for (const [lang, loc] of Object.entries(p.paths)) out.push(url(origin, loc, p.lastmod, p.alt));
