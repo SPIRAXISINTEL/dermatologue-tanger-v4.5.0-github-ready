@@ -1,0 +1,130 @@
+[
+  {
+    "path": "/",
+    "status": 200
+  },
+  {
+    "path": "/ar/",
+    "status": 200
+  },
+  {
+    "path": "/ar/chirurgie-dermatologique-tanger/",
+    "status": 200
+  },
+  {
+    "path": "/ar/confidentialite",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/acne-adulte/",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/chute-de-cheveux/",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/cicatrices-acne/",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/preparer-rendez-vous-dermatologue/",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/protection-solaire/",
+    "status": 200
+  },
+  {
+    "path": "/ar/conseils/taches-pigmentaires/",
+    "status": 200
+  },
+  {
+    "path": "/ar/contact/",
+    "status": 200
+  },
+  {
+    "path": "/ar/cookies",
+    "status": 200
+  },
+  {
+    "path": "/ar/dermatologie-medicale-tanger/",
+    "status": 200
+  },
+  {
+    "path": "/ar/docteur/",
+    "status": 200
+  },
+  {
+    "path": "/ar/medecine-esthetique-tanger/",
+    "status": 200
+  },
+  {
+    "path": "/ar/mentions-legales",
+    "status": 200
+  },
+  {
+    "path": "/chirurgie-dermatologique-tanger/",
+    "status": 200
+  },
+  {
+    "path": "/confidentialite",
+    "status": 200
+  },
+  {
+    "path": "/conseils/",
+    "status": 200
+  },
+  {
+    "path": "/conseils/acne-adulte/",
+    "status": 200
+  },
+  {
+    "path": "/conseils/chute-de-cheveux/",
+    "status": 200
+  },
+  {
+    "path": "/conseils/cicatrices-acne/",
+    "status": 200
+  },
+  {
+    "path": "/conseils/preparer-rendez-vous-dermatologue/",
+    "status": 200
+  },
+  {
+    "path": "/conseils/protection-solaire/",
+    "status": 200
+  },
+  {
+    "path": "/conseils/taches-pigmentaires/",
+    "status": 200
+  },
+  {
+    "path": "/contact/",
+    "status": 200
+  },
+  {
+    "path": "/cookies",
+    "status": 200
+  },
+  {
+    "path": "/dermatologie-medicale-tanger/",
+    "status": 200
+  },
+  {
+    "path": "/docteur/",
+    "status": 200
+  },
+  {
+    "path": "/medecine-esthetique-tanger/",
+    "status": 200
+  },
+  {
+    "path": "/mentions-legales",
+    "status": 200
+  }
+]

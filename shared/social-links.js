@@ -6,7 +6,6 @@ export const socialProfiles = [
 export const directoryProfiles = [
  {name:'Sahha',url:'https://sahha.ma/dermatologue/tanger/yassir-chaibi'},
  {name:'Doctori',url:'https://www.doctori.ma/fr/medecin/dermatologue/tanger/chaibi-yassir'},
- {name:'CIOC Trade',url:'https://cioc-trade.com/entreprises/dr-yassir-chaibi-08c13ae8-be64-434c-b6ad-96362bc84707'},
  {name:'Cabdivin',url:'https://cabdivin.com/fr/docteur/dr-yassir-chaibi-tanger'},
  {name:'DabaDoc',url:'https://www.dabadoc.com/ma/dermatologue/tanger/yassir-chaibi'}
 ];
