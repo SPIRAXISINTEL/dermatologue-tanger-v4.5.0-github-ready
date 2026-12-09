@@ -86,7 +86,7 @@ export async function buildContentPages({domain, dist = 'dist', strict = process
     const alt = e.langs.length === 2 ? {fr: entryPath(e, 'fr'), ar: entryPath(e, 'ar')} : null;
     for (const lang of e.langs) {
       const r = bySlug(e, lang);
-      await write(entryPath(e, lang), renderEntry({origin: domain, lang, e: {...r, related: relatedFor(e, lang)}, altPaths: alt}));
+      await write(entryPath(e, lang), renderEntry({origin: domain, lang, e: {...r, alternateTitle: titleOf(e,lang==='ar'?'fr':'ar'), related: relatedFor(e, lang)}, altPaths: alt}));
     }
     manifest.push({alt, paths: Object.fromEntries(e.langs.map(l => [l, entryPath(e, l)])), lastmod: e.updated});
   }

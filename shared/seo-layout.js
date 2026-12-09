@@ -1,3 +1,4 @@
+import {cabinetGeo,keepIdentityURL} from './identity-config.js';
 import {renderSocialBar,socialBarCSS,identityLinks} from './social-links.js';
 // Gabarit HTML + JSON-LD partagé entre le build (Node) et le Worker (D1). Aucune dépendance Node.
 import {site} from './site-config.js';
@@ -24,15 +25,17 @@ const fmtDate = (iso, lang) => {
 
 export function entityNodes(origin, lang) {
   const L = lang === 'ar' ? 'ar' : 'fr', img = origin + '/img/doctor.webp';
+  const geo=cabinetGeo;
+  const profiles=[...new Set([...(site.sameAs||[]),...identityLinks])].filter(keepIdentityURL);
   const cabinet = {
-    '@type': 'Physician', '@id': origin + '/#cabinet', name: site.clinicName[L], url: origin + homePath(L), image: img,
+    '@type': 'Physician', '@id': origin + '/#cabinet', name: site.clinicName[L], alternateName: site.clinicName[L==='ar'?'fr':'ar'], url: origin + '/', image: img,
     telephone: site.phone, medicalSpecialty: 'https://schema.org/Dermatologic',
-    address: {'@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, postalCode: site.address.postalCode, addressCountry: site.address.country},
-    ...(site.geo ? {geo: {'@type': 'GeoCoordinates', latitude: site.geo.latitude, longitude: site.geo.longitude}} : {}), hasMap: site.mapUrl,
+    address: {'@type': 'PostalAddress', streetAddress: L==='ar'?'39، شارع الأمير مولاي عبد الله':site.address.street, addressLocality: L==='ar'?'طنجة':site.address.city, postalCode: site.address.postalCode, addressCountry: site.address.country},
+    ...(geo ? {geo: {'@type': 'GeoCoordinates', latitude: geo.latitude, longitude: geo.longitude}} : {}), hasMap: site.mapUrl,
     openingHoursSpecification: site.hours.map(h => ({'@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes})),
     contactPoint: {'@type': 'ContactPoint', telephone: site.phone, contactType: 'appointments', availableLanguage: ['French', 'Arabic']},
     employee: {'@id': origin + '/#docteur'}, logo: origin + '/img/logo.png',
-    areaServed: site.areaServed.map(name => ({'@type': 'City', name})),
+    areaServed: site.areaServed.map(name => ({'@type': 'City', name: L==='ar'&&name==='Tanger'?'طنجة':name})),
     knowsLanguage: ['fr', 'ar'],
     availableService: [
       {'@type': 'MedicalProcedure', name: L === 'ar' ? 'فحص الشامات بالمنظار الجلدي' : 'Dermoscopie des grains de beauté'},
@@ -40,13 +43,13 @@ export function entityNodes(origin, lang) {
       {'@type': 'MedicalProcedure', name: L === 'ar' ? 'الجراحة الجلدية' : 'Chirurgie dermatologique'}
     ]
   };
-  // Les profils fournis identifient le médecin : sameAs est porté par Person.
+  cabinet.sameAs=[...new Set([site.mapUrl,...profiles].filter(Boolean))];
   const person = {
-    '@type': 'Person', '@id': origin + '/#docteur', name: site.name[L], jobTitle: site.doctor.jobTitle[L], image: img, url: origin + homePath(L),
+    '@type': 'Person', '@id': origin + '/#docteur', name: site.name[L], alternateName: site.name[L==='ar'?'fr':'ar'], jobTitle: site.doctor.jobTitle[L], image: img, url: origin + '/',
     knowsLanguage: site.doctor.languages, knowsAbout: ['Dermatology', 'Dermoscopy', 'Dermatologic surgery'], worksFor: {'@id': origin + '/#cabinet'}
   };
   if (site.doctor.alumniOf.length) person.alumniOf = site.doctor.alumniOf.map(name => ({'@type': 'EducationalOrganization', name}));
-  person.sameAs = [...new Set([...(site.sameAs || []), ...identityLinks])];
+  person.sameAs = profiles;
   const website = {'@type': 'WebSite', '@id': origin + '/#website', url: origin + '/', name: site.name.fr, inLanguage: ['fr-MA', 'ar-MA'], publisher: {'@id': origin + '/#cabinet'}};
   return [website, cabinet, person];
 }
@@ -60,7 +63,8 @@ export function homeJsonLd(origin, lang, {title, description}) {
   ]});
 }
 
-const CSS = `*{box-sizing:border-box}body{margin:0;background:#fafbf7;color:#244d43;font:17px/1.85 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}a{color:inherit}
+const CSS = `.link-context{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+*{box-sizing:border-box}body{margin:0;background:#fafbf7;color:#244d43;font:17px/1.85 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}a{color:inherit}
 .top{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;padding:16px 4%;border-bottom:1px solid #dce1d7;background:#fff}
 .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.3}.brand small{font-size:12px;opacity:.75}
 .top nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;font-size:15px}.top nav a{text-decoration:none}.top nav a:hover{text-decoration:underline}
@@ -80,11 +84,12 @@ function chrome({origin, lang, e, path, alt, title, description, jsonld, body, t
   const t = strings(lang), canonical = origin + path;
   const hreflang = alt ? `<link rel="alternate" hreflang="fr-MA" href="${esc(origin + alt.fr)}"><link rel="alternate" hreflang="ar-MA" href="${esc(origin + alt.ar)}"><link rel="alternate" hreflang="x-default" href="${esc(origin + alt.fr)}">` : '';
   const switchHref = alt ? (lang === 'ar' ? alt.fr : alt.ar) : (lang === 'ar' ? '/' : '/ar/');
-  const switchLabel = `${t.other} — ${e?.title || t.indexTitle}`;
+  const alternateTitle=e?.alternateTitle || strings(lang==='ar'?'fr':'ar').indexTitle;
+  const switchLabel = `${t.other} — ${alternateTitle}`;
   const og = origin + '/img/doctor.webp';
   const tel = site.phone;
   return `<!doctype html><html lang="${t.lang}" dir="${t.dir}"><head><meta name="color-scheme" content="light"><meta charset="utf-8"><link rel="icon" type="image/png" href="/img/logo.png"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#244d43"><link rel="canonical" href="${esc(canonical)}">${hreflang}<meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(site.name.fr)}"><meta property="og:locale" content="${t.ogLocale}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:image" content="${esc(og)}"><meta property="og:image:alt" content="${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}">${modified ? `<meta property="article:modified_time" content="${esc(modified)}">` : ''}<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${esc(og)}">${jsonld}<style>${CSS}</style></head><body>
-<header class="top"><a class="brand" href="${homePath(lang)}"><strong>${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}</strong><small>${esc(site.tagline[lang === 'ar' ? 'ar' : 'fr'])}</small></a><nav aria-label="${esc(t.menu)}"><a href="${homePath(lang)}">${t.home}</a><a href="${indexPath(lang)}">${t.advice}</a><a href="${esc(switchHref)}" aria-label="${esc(switchLabel)}" hreflang="${lang === 'ar' ? 'fr-MA' : 'ar-MA'}" lang="${lang === 'ar' ? 'fr' : 'ar'}">${t.other}</a>${renderSocialBar(lang)}<a class="btn" href="tel:${tel}">${t.call}</a></nav></header>
+<header class="top"><a class="brand" href="${homePath(lang)}"><strong>${esc(site.name[lang === 'ar' ? 'ar' : 'fr'])}</strong><small>${esc(site.tagline[lang === 'ar' ? 'ar' : 'fr'])}</small></a><nav aria-label="${esc(t.menu)}"><a href="${homePath(lang)}">${t.home}</a><a href="${indexPath(lang)}">${t.advice}</a><a href="${esc(switchHref)}" aria-label="${esc(switchLabel)}" hreflang="${lang === 'ar' ? 'fr-MA' : 'ar-MA'}" lang="${lang === 'ar' ? 'fr' : 'ar'}">${t.other}<span class="link-context"> — ${esc(alternateTitle)}</span></a>${renderSocialBar(lang)}<a class="btn" href="tel:${tel}">${t.call}</a></nav></header>
 <main>${body}</main>
 <footer><p><strong>${esc(site.clinicName[lang === 'ar' ? 'ar' : 'fr'])}</strong> — ${esc(site.address.street)}, ${esc(site.address.city)} · <a href="tel:${tel}">${esc(site.phoneDisplay)}</a></p><p>${t.hours}</p><nav><a href="${prefix(lang)}/mentions-legales">${t.legal}</a><a href="${prefix(lang)}/confidentialite">${t.privacy}</a><a href="${prefix(lang)}/cookies">${t.cookies}</a></nav></footer></body></html>`;
 }
@@ -103,8 +108,9 @@ export function renderEntry({origin, lang, e, altPaths}) {
   const page = {
     '@type': e.schemaType ? e.schemaType : ['Article', 'MedicalWebPage'], '@id': url + '#webpage', url, name: e.title, headline: e.title, description: e.description,
     inLanguage: t.loc, isPartOf: {'@id': origin + '/#website'}, about: {'@id': origin + '/#cabinet'}, author: {'@id': origin + '/#docteur'}, publisher: {'@id': origin + '/#cabinet'},
-    datePublished: e.published, dateModified: e.updated, image: origin + '/img/doctor.webp', mainEntityOfPage: url, breadcrumb: {'@id': url + '#breadcrumb'}
+    datePublished: e.published, dateModified: e.updated, image: origin + '/img/doctor.webp', breadcrumb: {'@id': url + '#breadcrumb'}
   };
+  if(e.kind==='article')page.mainEntityOfPage={'@id':url+'#webpage'};
   if (e.schemaType === 'ProfilePage') page.mainEntity = {'@id': origin + '/#docteur'};
   if (e.reviewedAt) { page.reviewedBy = {'@id': origin + '/#docteur'}; page.lastReviewed = e.reviewedAt; }
   if (e.sources?.length) page.citation = e.sources.map(s => ({'@type': 'CreativeWork', name: s.name, ...(s.url ? {url: s.url} : {})}));
