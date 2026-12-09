@@ -1,0 +1,8 @@
+===== public/_redirects =====
+ABSENT (Worker routing + static asset 404, no catch-all redirect)
+===== public/_routes.json =====
+ABSENT (Worker routing + static asset 404, no catch-all redirect)
+===== dist/_redirects =====
+ABSENT (Worker routing + static asset 404, no catch-all redirect)
+===== dist/_routes.json =====
+ABSENT (Worker routing + static asset 404, no catch-all redirect)

@@ -1,0 +1,51 @@
+{
+  "result": "PASS",
+  "scope": "Byte comparison, not a browser screenshot comparison",
+  "files": [
+    {
+      "file": "src/styles.css",
+      "identical_to_v066": true,
+      "sha256": "f7b66f7520dd12b6e8aae2266052d89f17c5f42a91dceab47979898acd4b271f"
+    },
+    {
+      "file": "src/SiteHeader.jsx",
+      "identical_to_v066": true,
+      "sha256": "9213de504baa28da74162057d5b51a0fadcc751cabb6ce37592e6e15c2f1b3dc"
+    },
+    {
+      "file": "src/AppointmentRequest.jsx",
+      "identical_to_v066": true,
+      "sha256": "cd149030fc8336971a26684fa9c1003bc34873bea85ebef4f096bfb2082d8ddd"
+    },
+    {
+      "file": "src/CalendarAdmin.jsx",
+      "identical_to_v066": true,
+      "sha256": "710d26f5e928947473cddc7fe30f3652d85e24022ee299a657f863479d9df084"
+    },
+    {
+      "file": "src/ClinicalWorkspace.jsx",
+      "identical_to_v066": true,
+      "sha256": "fb62097332d7759641ff2a14a0017df7c93cbdc48e6a6925e1841ca6a45b2c8f"
+    },
+    {
+      "file": "src/admin.jsx",
+      "identical_to_v066": true,
+      "sha256": "eb20c35f35d4b9a5ab5dea358a093cc98a6f4b6242ecb78dac4202fd884ea829"
+    },
+    {
+      "file": "shared/security-headers.js",
+      "identical_to_v066": true,
+      "sha256": "f1de03f04ff6615f39910ed01acc64c9055c0626daa47e7fd930b58024336765"
+    },
+    {
+      "file": "wrangler.jsonc",
+      "identical_to_v066": true,
+      "sha256": "dcbb779183863a23d2f592c1921a4c17b1fc48c92fbef3dbfab8868bdf8d84b5"
+    },
+    {
+      "file": "worker/index.js",
+      "identical_to_v066": true,
+      "sha256": "a2caff4648b086131fc927d70c39e981fb14d2912667606df2c147501ed6a66e"
+    }
+  ]
+}

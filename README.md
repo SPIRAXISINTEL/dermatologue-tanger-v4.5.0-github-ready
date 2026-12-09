@@ -1,3 +1,5 @@
+> **Livraison actuelle : v0.6.7. Lire [LIRE-EN-PREMIER-v067.md](LIRE-EN-PREMIER-v067.md) avant toute manipulation. Aucun déploiement distant effectué. Aucune migration D1 requise.**
+
 # Dr Chaibi — v0.6.6 : sources + dist testés via HTTP statique
 
 Commencer par [LIRE-EN-PREMIER-v066.md](LIRE-EN-PREMIER-v066.md).

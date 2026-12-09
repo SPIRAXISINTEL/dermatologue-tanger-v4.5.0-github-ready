@@ -1,3 +1,4 @@
+import {cabinetMetadata} from '../content/cabinet-release.mjs';
 // Checks final built artefacts, not just templates. No network or remote writes.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,7 +12,7 @@ const rows=[],hashes=new Set(),titles=new Set();
 for(const [i,url] of targets.entries()){
  const file=path.join('dist',url,'index.html');assert.ok(fs.existsSync(file),'Missing '+file);
  const html=fs.readFileSync(file,'utf8');
- const h1=[...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];assert.equal(h1.length,1,file+' needs one H1');assert.equal(clean(h1[0][1]),expected[i],file+' wrong page');
+ const h1=[...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];assert.equal(h1.length,1,file+' needs one H1');assert.equal(clean(h1[0][1]),i<6?cabinetMetadata[slugs[i%3]][i<3?'fr':'ar'].title:expected[i],file+' wrong page');
  const title=html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];assert.ok(title);assert.ok(!titles.has(title),'Duplicate title');titles.add(title);
  const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];assert.ok(main);const words=clean(main).split(/\s+/).length;assert.ok(words>=700,file+' too short');
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];assert.ok(canonical?.endsWith(url),'Wrong canonical '+file);
@@ -31,5 +32,5 @@ for(const [i,url] of targets.entries()){
 }
 for(const f of ['public/_redirects','dist/_redirects'])if(fs.existsSync(f))assert.ok(!/\/\*\s+\/(?:ar\/)?(?:index\.html|dermatologie-medicale-tanger)/.test(fs.readFileSync(f,'utf8')),'Catch-all fallback');
 assert.ok(fs.existsSync('dist/404.html'),'Missing 404 protection');
-fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/VERIFICATION-ARCHIVE-v065.json',JSON.stringify({result:'PASS',scope:'Local final build; not remote deployment',pages:rows},null,2)+'\n');
+fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/VERIFICATION-ARCHIVE-v067.json',JSON.stringify({result:'PASS',scope:'Local final build; not remote deployment',pages:rows},null,2)+'\n');
 console.log('PASS: seven distinct final HTML artefacts, correct H1/title/canonical/JSON-LD, 700+ words and existing internal link targets.');

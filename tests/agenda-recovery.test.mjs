@@ -5,10 +5,10 @@ import {onRequestGet as sitemap} from '../functions/sitemap.xml.js';
 import {resolveEntries} from '../scripts/build-content.mjs';
 import {renderEntry} from '../shared/seo-layout.js';
 const origin='https://example.com';
-test('Missing manifest or ASSETS binding still produces all 26 static URLs without legal noindex',async()=>{
+test('Missing manifest or ASSETS binding still produces all 32 static URLs without legal noindex',async()=>{
  for(const extra of [{},{ASSETS:{fetch:async()=>new Response('Not found',{status:404})}}]){
   const r=await sitemap({request:new Request(origin+'/sitemap.xml'),env:{SITE_URL:origin,...extra}});
-  const xml=await r.text();assert.equal((xml.match(/<loc>/g)||[]).length,26);
+  const xml=await r.text();assert.equal((xml.match(/<loc>/g)||[]).length,32);
   assert.ok(!xml.includes('mentions-legales'));assert.ok(!xml.includes('confidentialite'));
   assert.match(xml,/\/ar\/contact\//);
  }

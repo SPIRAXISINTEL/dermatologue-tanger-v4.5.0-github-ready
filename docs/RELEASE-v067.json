@@ -1,0 +1,38 @@
+{
+  "version": "0.6.7",
+  "baseline": "0.6.6",
+  "deployment_performed": false,
+  "dns_changes": false,
+  "remote_database_writes": false,
+  "tests": {
+    "unit": {
+      "passed": 98,
+      "failed": 0
+    },
+    "production_build": "PASS",
+    "static_http": {
+      "distinct_pages": 17,
+      "unknown_fr_ar_status": 404,
+      "result": "PASS"
+    },
+    "seo": {
+      "pages_checked": 38,
+      "sitemap_urls": 32,
+      "blocking_errors": 0
+    },
+    "agenda_sqlite": "PASS",
+    "clinical_sqlite": "PASS",
+    "worker_dry_run": "PASS",
+    "accessible_links": {
+      "links": 905,
+      "unnamed_links": 0
+    }
+  },
+  "limits": [
+    "No full interactive browser acceptance test",
+    "No remote deployment or live service validation",
+    "AR homepage over 50 KiB",
+    "Historical guides without confirmed review dates or sources",
+    "Legal/prestataire/CNDP details require validation; legal pages remain noindex"
+  ]
+}
