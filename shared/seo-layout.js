@@ -1,3 +1,4 @@
+import {arabicHubHTML,arabicHubMetadata} from '../content/service-release.mjs';
 import {cabinetGeo,keepIdentityURL} from './identity-config.js';
 import {renderSocialBar,socialBarCSS,identityLinks} from './social-links.js';
 // Gabarit HTML + JSON-LD partagé entre le build (Node) et le Worker (D1). Aucune dépendance Node.
@@ -125,13 +126,13 @@ export function renderEntry({origin, lang, e, altPaths}) {
 
 /** Page /conseils/ (et /ar/conseils/) : liste des articles publiés. */
 export function renderIndex({origin, lang, items, altPaths}) {
-  const L = lang === 'ar' ? 'ar' : 'fr', t = strings(L), path = indexPath(L), url = origin + path;
+  const L = lang === 'ar' ? 'ar' : 'fr', t = L==='ar'?{...strings(L),indexTitle:arabicHubMetadata.title,indexDesc:arabicHubMetadata.description}:strings(L), path = indexPath(L), url = origin + path;
   const crumbs = [[t.home, homePath(L)], [t.advice, path]];
   const graph = {'@context': 'https://schema.org', '@graph': [
     {'@type': 'CollectionPage', '@id': url + '#webpage', url, name: t.indexTitle, description: t.indexDesc, inLanguage: t.loc, isPartOf: {'@id': origin + '/#website'}, about: {'@id': origin + '/#cabinet'}, breadcrumb: {'@id': url + '#breadcrumb'}, dateModified: items.map(i => i.updated).filter(Boolean).sort().pop(),
      mainEntity: {'@type': 'ItemList', itemListElement: items.map((i, n) => ({'@type': 'ListItem', position: n + 1, url: origin + i.path, name: i.title}))}},
     {...crumbList(crumbs, origin), '@id': url + '#breadcrumb'}, ...entityNodes(origin, L)]};
   const cards = items.map(i => `<li><small>${esc(i.category || '')}</small><h2><a href="${esc(i.path)}">${esc(i.title)}</a></h2><p>${esc(i.description)}</p></li>`).join('');
-  const body = `${crumbHtml(crumbs, t)}<h1>${t.indexTitle}</h1><p class="lead">${t.indexIntro}</p><ul class="cards">${cards}</ul><aside class="disc">${t.disclaimer}</aside>`;
-  return chrome({origin, lang: L, path, alt: altPaths, title: `${t.indexTitle} | ${site.name[L]}`, description: t.indexDesc, jsonld: ldjson(graph), body, type: 'website'});
+  const body = `${crumbHtml(crumbs, t)}<h1>${t.indexTitle}</h1>${L==='ar'?arabicHubHTML:`<p class="lead">${t.indexIntro}</p>`}<ul class="cards">${cards}</ul><aside class="disc">${t.disclaimer}</aside>`;
+  return chrome({origin, lang: L, path, alt: altPaths, title: L==='ar'?arabicHubMetadata.seoTitle:`${t.indexTitle} | ${site.name[L]}`, description: t.indexDesc, jsonld: ldjson(graph), body, type: 'website'});
 }

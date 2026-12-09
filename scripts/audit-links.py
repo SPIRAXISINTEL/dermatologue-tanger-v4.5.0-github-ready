@@ -21,8 +21,8 @@ for p in sorted(Path('dist').rglob('*.html')):
   rows.append([str(p),href,text,label])
   if not label:empty.append([str(p),href])
 Path('docs').mkdir(exist_ok=True)
-with open('docs/LIENS-v063.csv','w',newline='') as f:
+with open('docs/LIENS-v064.csv','w',newline='') as f:
  writer=csv.writer(f);writer.writerow(['source','href','text_and_image_alt','accessible_name']);writer.writerows(rows)
 summary={'pages':len(list(Path('dist').rglob('*.html'))),'links':len(rows),'links_without_accessible_name':empty}
-Path('docs/CONTROLE-LIENS-v063.json').write_text(json.dumps(summary,indent=2))
+Path('docs/CONTROLE-LIENS-v064.json').write_text(json.dumps(summary,indent=2))
 print(json.dumps(summary));assert not empty

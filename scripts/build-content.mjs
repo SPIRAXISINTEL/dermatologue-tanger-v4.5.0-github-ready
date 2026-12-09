@@ -1,3 +1,4 @@
+import {serviceReleaseApproved} from '../content/service-release.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {entries} from '../content/registry.mjs';
@@ -71,7 +72,7 @@ export async function resolveEntries(list = entries) {
 }
 
 export async function buildContentPages({domain, dist = 'dist', strict = process.env.SEO_STRICT === '1'}) {
-  if(!new URL(domain).hostname.endsWith('.workers.dev') && !site.servicePagesApproved) throw new Error('Valider les textes de service FR/AR puis renseigner servicePagesApproved avant la bascule hors workers.dev.');
+  if(!new URL(domain).hostname.endsWith('.workers.dev') && !site.servicePagesApproved && !serviceReleaseApproved) throw new Error('Valider les textes de service FR/AR puis renseigner servicePagesApproved avant la bascule hors workers.dev.');
   const {errors, warnings} = validateEntries(entries, {strict});
   warnings.forEach(w => console.warn('SEO ⚠', w));
   if (errors.length) throw new Error('Contenu SEO invalide :\n - ' + errors.join('\n - '));

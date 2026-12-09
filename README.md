@@ -1,8 +1,8 @@
-# Dr Yassir Chaibi — v0.6.3 : corrections Seobility et contenu ciblé
+# Dr Yassir Chaibi — v0.6.4 : sept contenus validés intégrés
 
 Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PDF et référentiels conservés. Aucun déploiement distant effectué.
 
-**Commencer par [LIRE-EN-PREMIER-v063.md](LIRE-EN-PREMIER-v063.md).** Les anciennes notices restent dans docs/historique.
+**Commencer par [LIRE-EN-PREMIER-v064.md](LIRE-EN-PREMIER-v064.md).** Les anciennes notices restent dans docs/historique.
 
 ## Choix respectés
 - Contenus publics indexables en production ; préproductions workers.dev/pages.dev noindex.
@@ -10,7 +10,12 @@ Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PD
 - CSP stricte uniquement Report-Only ; CSP minimale existante conservée. Pas d'activation stricte avant test navigateur/Turnstile.
 - Aucun DNS, cookie Cloudflare, secret ou donnée D1 modifié.
 
-## Ajouts v063
+## Ajouts v064
+- Sept contenus autorisés intégrés : six services FR/AR et index arabe enrichi, tous >700 mots.
+- Métadonnées et H1 uniques, maillage interservices et guides, canoniques de production contrôlées.
+- Construire explicitement avec SITE_URL=https://dermatologue-tanger.com pour la production.
+
+## Historique v063 (brouillons alors non autorisés)
 - Liens légaux directs, index conseils ciblés FR/AR, préparation spécifique cheveux et suppression du lien CIOC signalé.
 - Sept propositions éditoriales conservées hors publication dans editorial/a-valider/. Aucun remplissage pour atteindre 500 mots ni score de 100 % promis.
 
@@ -34,7 +39,7 @@ Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PD
 - Correctif de routage Pages v058 conservé.
 
 ## Validation
-93 tests unitaires, build Node 24, SEO, intégrations agenda/clinique et dry-run Worker réussis. Recette HTTP Pages locale réalisée sur v059 : 26 pages publiques, six pages légales noindex sans canonical, CSP Report-Only, llms.txt et refus de l'admin sans identité.
+95 tests unitaires, build Node 24, SEO, intégrations agenda/clinique et dry-run Worker réussis. Recette HTTP Pages locale réalisée sur v059 : 26 pages publiques, six pages légales noindex sans canonical, CSP Report-Only, llms.txt et refus de l'admin sans identité.
 
 ## Construire
 ```
@@ -43,6 +48,6 @@ npm test
 npm run build
 npm run seo:check
 ```
-Pour un site v062 déjà configuré, préférer le ZIP de mise à jour sans configuration : il ne remplace ni wrangler.jsonc ni shared/site-config.js. Pour l'archive complète, conserver/adapter explicitement votre SITE_URL réel et vos bindings avant tout déploiement ; ne pas remettre les valeurs de modèle à la place d'une configuration de production correcte.
+Pour un site v063 déjà configuré, préférer le ZIP de mise à jour sans configuration : il ne remplace ni wrangler.jsonc ni shared/site-config.js. Pour l'archive complète, conserver/adapter explicitement votre SITE_URL réel et vos bindings avant tout déploiement ; ne pas remettre les valeurs de modèle à la place d'une configuration de production correcte.
 
 **Aucun SQL nécessaire. Pas de garantie d'indexation, de vitesse LCP réelle ou de positionnement.**

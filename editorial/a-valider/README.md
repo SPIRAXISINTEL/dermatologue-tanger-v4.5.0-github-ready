@@ -1,3 +1,7 @@
+# Statut mis à jour en v064
+Les propositions originales ci-dessous ont été autorisées explicitement par l’utilisateur, puis intégrées et adaptées en v064. Les fichiers de ce dossier restent des copies sources historiques NON importées ; les versions publiables sont dans content/pages et content/service-release.mjs. Voir LIRE-EN-PREMIER-v064.md.
+
+## Notice historique v063
 # Brouillons fournis — non publiés
 Ces sept fichiers proviennent des propositions HTML du rapport transmis. Ils ne sont ni importés dans le registre de contenu, ni copiés dans dist, ni indexés.
 Avant intégration : faire relire le français et l’arabe par le médecin, confirmer chaque acte réellement proposé, supprimer toute promesse injustifiée et vérifier les consignes, numéros, liens, métadonnées et références médicales. Les quantités de mots annoncées dans le texte fourni n’ont pas été certifiées.

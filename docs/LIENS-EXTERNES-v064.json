@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://cabdivin.com/fr/docteur/dr-yassir-chaibi-tanger",
+    "status": 200
+  },
+  {
+    "url": "https://sahha.ma/dermatologue/tanger/yassir-chaibi",
+    "status": 403,
+    "note": "Accès limité ou challenge possible ; ne prouve pas un lien supprimé."
+  },
+  {
+    "url": "https://www.dabadoc.com/ma/dermatologue/tanger/yassir-chaibi",
+    "status": 200
+  },
+  {
+    "url": "https://www.doctori.ma/fr/medecin/dermatologue/tanger/chaibi-yassir",
+    "status": 200
+  },
+  {
+    "url": "https://www.facebook.com/yassirchaibidermatologue/?locale=fr_FR",
+    "status": 200
+  },
+  {
+    "url": "https://www.instagram.com/dr.yassir.chaibi/",
+    "status": 429,
+    "note": "Accès limité ou challenge possible ; ne prouve pas un lien supprimé."
+  }
+]

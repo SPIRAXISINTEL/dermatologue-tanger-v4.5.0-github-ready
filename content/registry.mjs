@@ -1,3 +1,4 @@
+import {serviceMetadata} from './service-release.mjs';
 import {guideSlugs} from './guide-slugs.mjs';
 /*
  AJOUTER UN ARTICLE
@@ -52,4 +53,4 @@ export const entries = [
       {title: 'Médecine esthétique à Tanger', description: 'Médecine esthétique à Tanger : consultation, examen de la peau et explications avant tout acte, au cabinet du Dr Yassir Chaibi.'},
       {title: 'الطب التجميلي: الاستشارة قبل الإجراء', description: 'الطب التجميلي بطنجة: استشارة وفحص للبشرة وشرح قبل أي إجراء، في عيادة الدكتور ياسر الشعيبي طبيب الجلد.'}]
   ].map(([slug, schemaType, fr, ar]) => ({kind: 'page', slug, langs: ['fr', 'ar'], schemaType, status: 'published', published: undefined, updated: undefined, reviewedAt: null, sources: [], related: [], fr, ar}))
-];
+].map(e => serviceMetadata[e.slug] ? {...e, fr:{...e.fr,...serviceMetadata[e.slug].fr}, ar:{...e.ar,...serviceMetadata[e.slug].ar}} : e);
