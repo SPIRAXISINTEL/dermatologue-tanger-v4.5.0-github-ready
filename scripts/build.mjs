@@ -79,3 +79,6 @@ await fs.appendFile('dist/_headers',hashRules);
 
 // Final artefact verification is mandatory for every successful build.
 await import('./verify-release.mjs');
+
+// A build must also pass a real HTTP test of dist without an app router.
+await import('./test-static-dist.mjs');

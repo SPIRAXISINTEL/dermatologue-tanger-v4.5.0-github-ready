@@ -1,3 +1,20 @@
+# Dr Chaibi — v0.6.6 : sources + dist testés via HTTP statique
+
+Commencer par [LIRE-EN-PREMIER-v066.md](LIRE-EN-PREMIER-v066.md).
+
+Le build vérifie obligatoirement les fichiers générés ET neuf réponses HTTP issues uniquement de dist. Aucun serveur de développement. Tests et listing inclus.
+
+```bash
+npm ci
+npm test
+npm run build:production
+npm run seo:check
+```
+
+Aucun déploiement distant effectué. Le catch-all signalé n’est pas reproduit sur le domaine public au dernier contrôle. Conserver les réglages de production.
+
+---
+## Documentation précédente
 # Dr Yassir Chaibi — v0.6.5 : archive vérifiée, sources + dist de production
 
 **Commencer par [LIRE-EN-PREMIER-v065.md](LIRE-EN-PREMIER-v065.md).**

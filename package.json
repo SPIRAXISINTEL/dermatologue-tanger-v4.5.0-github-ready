@@ -1,6 +1,6 @@
 {
   "name": "cms-cms",
-  "version": "0.6.5",
+  "version": "0.6.6",
   "private": true,
   "type": "module",
   "scripts": {
@@ -19,7 +19,8 @@
     "test:clinical": "node tests/clinical-integration.mjs",
     "predev": "node scripts/prepare-images.mjs",
     "verify:release": "node scripts/verify-release.mjs",
-    "build:production": "SITE_URL=https://dermatologue-tanger.com node scripts/build.mjs && node scripts/verify-release.mjs"
+    "build:production": "SITE_URL=https://dermatologue-tanger.com node scripts/build.mjs && node scripts/verify-release.mjs",
+    "test:static-dist": "node scripts/test-static-dist.mjs"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",
