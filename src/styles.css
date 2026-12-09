@@ -83,3 +83,11 @@ html[dir=rtl] .social-directory-panel{right:auto;left:0}
 .button{background:var(--cta-bg);color:var(--cta-ink)}
 .button:focus-visible,.challenge-retry:focus-visible,.agenda-refresh:focus-visible,.booking-back:focus-visible{outline:2px solid var(--cta-focus);outline-offset:3px}
 .button:disabled{cursor:not-allowed;opacity:.5}
+
+/* v068 — same nine-topic navigation on home and every reading page. */
+@media(min-width:601px){.floating-header{flex-wrap:wrap;height:auto}.floating-header .navigation-pill{order:3;width:100%;justify-content:center;flex-wrap:wrap}.floating-header .utilities-pill{margin-inline-start:auto}.floating-header .navigation-pill a{padding:11px 13px}}
+@media(min-width:601px) and (max-width:850px){.floating-header .navigation-pill a{font-size:11px;padding:10px 8px;gap:5px}}
+
+[hidden]{display:none!important}.link-context{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media(max-width:600px){.nav-popover.language-popover,.nav-popover.info-popover{top:155px}}

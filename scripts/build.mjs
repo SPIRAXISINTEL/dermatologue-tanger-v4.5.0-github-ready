@@ -1,3 +1,4 @@
+import {publicChrome} from '../shared/public-chrome.generated.js';
 import {scriptHashPolicy} from '../shared/security-headers.js';
 import {build} from 'vite';
 import fs from 'node:fs/promises';
@@ -39,6 +40,11 @@ for(const lang of ['fr','ar']){
  await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html);
  const legalShell=await fs.readFile('dist/legal-shell.html','utf8');
  const legalAssets=(legalShell.match(/<(?:script|link)\b[^>]*(?:src|href)="\/assets\/[^>]*(?:><\/script>|>)/g)||[]).join('');
+ const footerHTML=body.match(/<section id="contact"[\s\S]*?<\/section>/)?.[0]+body.match(/<footer class="section">[\s\S]*?<\/footer>/)?.[0];
+ if(!footerHTML || footerHTML.includes('undefined'))throw Error('Homepage contact/footer missing');
+ const chromeFooter=footerHTML.replace(/href="(mentions-legales|confidentialite|cookies)"/g,(_,slug)=>'href="'+(lang==='ar'?'/ar/':'/')+slug+'"');
+ publicChrome[lang]={header:renderToString(React.createElement(SiteHeader,{lang,legalPage:'__PAGE__',alternateTitle:'__ALTERNATE_TITLE__'})).replace(/<link rel="preload" as="image"[^>]*?\/>/g,''),footer:chromeFooter,assets:legalAssets,css:await fs.readFile('shared/public-chrome.css','utf8')};
+
  for(const slug of ['mentions-legales','confidentialite','cookies']){
   const legalDest='dist/'+(lang==='ar'?'ar/':'')+slug+'.html';
   let legal=await fs.readFile(legalDest,'utf8');
@@ -54,6 +60,13 @@ for(const lang of ['fr','ar']){
   await fs.writeFile(legalDest,legal);
  }
 
+}
+// Keep generated chrome available to Worker/D1 rendering with no Node or React runtime.
+await fs.writeFile('shared/public-chrome.generated.js','// Generated from homepage components by npm run build. Do not edit.\nexport const publicChrome = '+JSON.stringify(publicChrome)+';\n');
+for(const lang of ['fr','ar'])for(const slug of ['mentions-legales','confidentialite','cookies']){
+ const file='dist/'+(lang==='ar'?'ar/':'')+slug+'.html';let legal=await fs.readFile(file,'utf8');
+ legal=legal.replace(/<footer>[\s\S]*?<\/footer>/,publicChrome[lang].footer).replace('</head>','<style>'+publicChrome[lang].css+'</style></head>').replace('class="legal-page"','class="legal-page content-page legal-content"');
+ await fs.writeFile(file,legal);
 }
 await fs.rm('dist/legal-shell.html');
 const contentBuild = await buildContentPages({domain});

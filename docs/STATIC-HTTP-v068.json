@@ -1,0 +1,247 @@
+{
+  "result": "PASS",
+  "method": "HTTP server reads dist files only; byte equality with disk; no application router",
+  "missing_urls_status": 404,
+  "pages": [
+    {
+      "url": "/",
+      "status": 200,
+      "title": "Dermatologue à Tanger | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Dr Yassir Chaibi, dermatologue à Tanger",
+      "sha256": "debec09af011187535a642a3ee43d25bbbe601de902db532ec6c25385f824629"
+    },
+    {
+      "url": "/ar/",
+      "status": 200,
+      "title": "طبيب الأمراض الجلدية بطنجة | الدكتور ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "الدكتور ياسر الشعيبي، طبيب الأمراض الجلدية بطنجة",
+      "sha256": "f5425be6ff4489553da7a86e83b7723ba632f4c264f96f92227734f78754a6f8"
+    },
+    {
+      "url": "/dermatologie-medicale-tanger/",
+      "status": 200,
+      "title": "Dermatologie médicale à Tanger | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Dermatologie médicale à Tanger",
+      "sha256": "570c0c061651259b0f6c974e4970e4acafa12bfe9c670a3b23740733b890e9ed"
+    },
+    {
+      "url": "/ar/dermatologie-medicale-tanger/",
+      "status": 200,
+      "title": "طب الأمراض الجلدية بطنجة | الدكتور ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "استشارات الأمراض الجلدية بطنجة",
+      "sha256": "909556ed1cbd1053a5f7c79281e57d990c4b73f98bc38ae5f38841b75ec8cbf1"
+    },
+    {
+      "url": "/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "title": "Chirurgie dermatologique à Tanger | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Chirurgie dermatologique à Tanger",
+      "sha256": "e72c4edd420ac7cbb93a74e56f617d48f0afd1bb75540cc7e3c544e775ec15e6"
+    },
+    {
+      "url": "/ar/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "title": "الجراحة الجلدية بطنجة | د. ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "الجراحة الجلدية بطنجة",
+      "sha256": "9531609cf91200906f3d6c4c87a7cb62441dcef62c60f95edc272e55a91cd655"
+    },
+    {
+      "url": "/medecine-esthetique-tanger/",
+      "status": 200,
+      "title": "Médecine esthétique à Tanger | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Médecine esthétique à Tanger : une approche médicale et personnalisée",
+      "sha256": "67d1b3552e483743fd54eb7cb3e763f61ee85a7f4dc5960462868de3bb7bf414"
+    },
+    {
+      "url": "/ar/medecine-esthetique-tanger/",
+      "status": 200,
+      "title": "الطب التجميلي بطنجة | د. ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "الطب التجميلي بطنجة: مقاربة طبية وشخصية",
+      "sha256": "4d7709d1fa3bbdc08854c2a44c48108d8e4a043ec7aa15e2019fd5ebf136a39a"
+    },
+    {
+      "url": "/lasers-medicaux-tanger/",
+      "status": 200,
+      "title": "Laser à Tanger : épilation diode & CO₂ | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Lasers médicaux à Tanger : diode, CO₂ fractionné et LED",
+      "sha256": "d1b9bbd562414b7392a5b896f3cb9ba212c0715f438f7cb5ea746c24f38165a3"
+    },
+    {
+      "url": "/ar/lasers-medicaux-tanger/",
+      "status": 200,
+      "title": "الليزر الطبي بطنجة | د. ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "الليزر الطبي بطنجة: الدايود وCO₂ الجزئي والعلاج الضوئي LED",
+      "sha256": "0c136aa1804c6e8b6f7306d219899626a7bf90160d49ade1ac01fc5e067f205d"
+    },
+    {
+      "url": "/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "title": "Dermatologie de l'enfant à Tanger | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Dermatologie de l&#39;enfant à Tanger",
+      "sha256": "c087dbd219aa039faf3a3a2bbf55ded8d65810da64ac83240f936eca4c625f65"
+    },
+    {
+      "url": "/ar/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "title": "الأمراض الجلدية عند الأطفال بطنجة | الدكتور ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "الأمراض الجلدية عند الأطفال بطنجة",
+      "sha256": "d5a88a3af2ea40e7f3e75e1084f00c4afe5dc92eb55812f359c5e4df752131ac"
+    },
+    {
+      "url": "/faq-preparer-consultation/",
+      "status": 200,
+      "title": "FAQ consultation dermatologue à Tanger | Dr Chaibi",
+      "lang": "fr-MA",
+      "h1": "FAQ et préparation de votre consultation dermatologique à Tanger",
+      "sha256": "f29a4df04f45dca07bf38a751bd253986faae4b58e7c0af219d9e2e5f196ff2f"
+    },
+    {
+      "url": "/ar/faq-preparer-consultation/",
+      "status": 200,
+      "title": "الأسئلة الشائعة والاستعداد للاستشارة | طبيب جلد بطنجة",
+      "lang": "ar-MA",
+      "h1": "الأسئلة المتكررة والاستعداد لاستشارتكم الجلدية في طنجة",
+      "sha256": "8ef9fccf90a4d11c4cf8c08827da4cd57f2367709f9e6a88e76daa609b263ae9"
+    },
+    {
+      "url": "/contact/",
+      "status": 200,
+      "title": "Contact et rendez-vous | Dermatologue à Tanger",
+      "lang": "fr-MA",
+      "h1": "Contact, accès et rendez-vous au cabinet à Tanger",
+      "sha256": "b1f50365fd8f938ba3625147887152a6a18e5b6f73621a78e563eed07219b3c6"
+    },
+    {
+      "url": "/ar/contact/",
+      "status": 200,
+      "title": "الاتصال وحجز موعد | طبيب جلدية بطنجة",
+      "lang": "ar-MA",
+      "h1": "الاتصال والوصول وحجز موعد بالعيادة في طنجة",
+      "sha256": "030ff9b464f214d72186a8de4086429bbc61cc4c527bbdd36cbc1d18d2259290"
+    },
+    {
+      "url": "/ar/conseils/",
+      "status": 200,
+      "title": "نصائح للعناية بالبشرة | عيادة الدكتور ياسر الشعيبي",
+      "lang": "ar-MA",
+      "h1": "نصائح للعناية بالبشرة",
+      "sha256": "9cc2e626ad4f4862ac178e1eb6cf1a7d14663e9056a14deddc8c5af5ff455de6"
+    },
+    {
+      "url": "/conseils/",
+      "status": 200,
+      "title": "Conseils dermatologiques à Tanger | Dr Yassir Chaibi",
+      "lang": "fr-MA",
+      "h1": "Conseils dermatologiques à Tanger",
+      "sha256": "6069627b1110834f3a10f4ec500412625973c70e54978c729793e7176901344f"
+    },
+    {
+      "url": "/conseils/acne-adulte/",
+      "status": 200,
+      "title": "Acné : mieux comprendre sa peau | Dr Yassir Chaibi, Tanger",
+      "lang": "fr-MA",
+      "h1": "Acné : mieux comprendre sa peau",
+      "sha256": "90b12dc587f7a18c302fceecab5c946c246cd28e13e1929d523f886df6a75f0c"
+    },
+    {
+      "url": "/ar/conseils/acne-adulte/",
+      "status": 200,
+      "title": "حب الشباب: فهم أفضل لبشرتكم | الدكتور ياسر الشعيبي, طنجة",
+      "lang": "ar-MA",
+      "h1": "حب الشباب: فهم أفضل لبشرتكم",
+      "sha256": "afd02ffea3f68073c580e3fa4ebb4ab6bc7ffc864d6c5530c40944aaba725e44"
+    },
+    {
+      "url": "/conseils/chute-de-cheveux/",
+      "status": 200,
+      "title": "Chute de cheveux : quand consulter ? | Dr Yassir Chaibi, Tanger",
+      "lang": "fr-MA",
+      "h1": "Chute de cheveux : quand consulter ?",
+      "sha256": "1f2fb7fb351bf45d09b24a92870c0050a181ea30305586e49354443e6f0c39c8"
+    },
+    {
+      "url": "/ar/conseils/chute-de-cheveux/",
+      "status": 200,
+      "title": "تساقط الشعر: متى تجب استشارة الطبيب؟ | الدكتور ياسر الشعيبي, طنجة",
+      "lang": "ar-MA",
+      "h1": "تساقط الشعر: متى تجب استشارة الطبيب؟",
+      "sha256": "292777e12305049b5d7ebc1821c376a7f4b356b7f7591fd75605cec82d0b54f8"
+    },
+    {
+      "url": "/conseils/taches-pigmentaires/",
+      "status": 200,
+      "title": "Taches pigmentaires | Dr Yassir Chaibi, Tanger",
+      "lang": "fr-MA",
+      "h1": "Taches pigmentaires : comprendre sa peau",
+      "sha256": "91f0dd2c28b26b522c831f9c8d57179c7eb4d4ba90885d0a2cd4f7dbab3f5bdc"
+    },
+    {
+      "url": "/ar/conseils/taches-pigmentaires/",
+      "status": 200,
+      "title": "البقع الصبغية وتغيرات لون البشرة | الدكتور ياسر الشعيبي, طنجة",
+      "lang": "ar-MA",
+      "h1": "البقع الصبغية وتغيرات لون البشرة",
+      "sha256": "1adeab54a8497cfccd14f6d8c643e23ade41510443adf05ece252a205123329b"
+    },
+    {
+      "url": "/conseils/protection-solaire/",
+      "status": 200,
+      "title": "Le soleil et votre peau | Dr Yassir Chaibi, Tanger",
+      "lang": "fr-MA",
+      "h1": "Le soleil et votre peau",
+      "sha256": "3be61c1dca333f68ed7d31400f827fac4bae54e0304f6163e4492ff75abb9150"
+    },
+    {
+      "url": "/ar/conseils/protection-solaire/",
+      "status": 200,
+      "title": "الشمس وحماية البشرة في الحياة اليومية | الدكتور ياسر الشعيبي, طنجة",
+      "lang": "ar-MA",
+      "h1": "الشمس وحماية البشرة في الحياة اليومية",
+      "sha256": "03dd420f2f04c88c3ce5c2c67e59edc7a0adbabc6611adbd700a1393850a39ad"
+    },
+    {
+      "url": "/conseils/cicatrices-acne/",
+      "status": 200,
+      "title": "Cicatrices d’acné | Dr Yassir Chaibi, Tanger",
+      "lang": "fr-MA",
+      "h1": "Comprendre les cicatrices",
+      "sha256": "f647358f6a796bacc8704728358e49ccda1e44f58b3467d3cb872990244ccfdc"
+    },
+    {
+      "url": "/ar/conseils/cicatrices-acne/",
+      "status": 200,
+      "title": "فهم ندوب البشرة وآثار حب الشباب | الدكتور ياسر الشعيبي, طنجة",
+      "lang": "ar-MA",
+      "h1": "فهم ندوب البشرة وآثار حب الشباب",
+      "sha256": "2d768984e44939e87f417a0d639ca2ecfe50199aaa0580ff086c1813604bbb15"
+    },
+    {
+      "url": "/conseils/preparer-rendez-vous-dermatologue/",
+      "status": 200,
+      "title": "Préparer votre rendez-vous | Dr Yassir Chaibi, Tanger",
+      "lang": "fr-MA",
+      "h1": "Préparer votre rendez-vous",
+      "sha256": "5baada9989575352e1f7c290fdf24800723437d4508083686cc097acc749c53c"
+    },
+    {
+      "url": "/ar/conseils/preparer-rendez-vous-dermatologue/",
+      "status": 200,
+      "title": "الاستعداد لموعدكم عند طبيب الجلد | الدكتور ياسر الشعيبي, طنجة",
+      "lang": "ar-MA",
+      "h1": "الاستعداد لموعدكم عند طبيب الجلد",
+      "sha256": "041e5262d84f03100b2bc80008127d2d080cbe26ed9a4944b64ccace790f5347"
+    }
+  ]
+}

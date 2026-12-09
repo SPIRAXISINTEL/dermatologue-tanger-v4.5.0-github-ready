@@ -1,0 +1,28 @@
+{
+  "version": "0.6.8",
+  "baseline": "0.6.7",
+  "deployment_performed": false,
+  "remote_database_writes": false,
+  "dns_changes": false,
+  "results": {
+    "tests_passed": 102,
+    "tests_failed": 0,
+    "static_http_distinct_pages": 30,
+    "browser_cases": 21,
+    "seo_blocking_errors": 0,
+    "sitemap_urls": 32,
+    "seo_pages_checked": 38,
+    "links": 1359,
+    "links_without_name": 0,
+    "worker_dry_run": "PASS",
+    "agenda_sqlite": "PASS",
+    "clinical_sqlite": "PASS"
+  },
+  "scope": "Same original homepage images, shared 9-topic menu and shared home contact/footer on public pages FR/AR",
+  "warnings": [
+    "FR/AR homepage HTML over 50 KiB",
+    "Historical medical review dates and sources not invented",
+    "Legal details require validation",
+    "No remote browser/Access/Turnstile validation"
+  ]
+}

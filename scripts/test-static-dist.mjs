@@ -1,8 +1,13 @@
+import {resolveEntries} from './build-content.mjs';
+import {strings,entryPath} from '../shared/seo-layout.js';
+import {site} from '../shared/site-config.js';
 import {cabinetMetadata,cabinetHome} from '../content/cabinet-release.mjs';
 // Real HTTP test of built disk files only. No Vite, Worker, Pages or SPA fallback.
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';
 const root=path.resolve('dist');const sha=b=>createHash('sha256').update(b).digest('hex');
 const cases=[['/',cabinetHome.fr.seoTitle,'fr-MA'],['/ar/',cabinetHome.ar.seoTitle,'ar-MA'],...Object.entries(cabinetMetadata).flatMap(([slug,m])=>['fr','ar'].map(l=>[(l==='ar'?'/ar':'')+'/'+slug+'/',m[l].seoTitle,l+'-MA'])),['/ar/conseils/','نصائح للعناية بالبشرة | عيادة الدكتور ياسر الشعيبي','ar-MA']];
+const guides=(await resolveEntries()).filter(e=>e.kind==='article');
+cases.push(['/conseils/','Conseils dermatologiques à Tanger | '+site.name.fr,'fr-MA'],...guides.map(e=>[entryPath(e,e.lang),e.seoTitle||`${e.title} | ${site.name[e.lang]}, ${e.lang==='ar'?'طنجة':'Tanger'}`,strings(e.lang).lang]));
 const server=http.createServer((req,res)=>{
  const url=new URL(req.url,'http://localhost');let filename=path.resolve(root,'.'+decodeURIComponent(url.pathname));
  if(!filename.startsWith(root+path.sep)&&filename!==root){res.writeHead(403).end();return;}
@@ -22,6 +27,6 @@ try{
  }
  assert.equal(new Set(results.map(r=>r.sha256)).size,cases.length,'Duplicated response bodies');
  for(const url of ['/inexistant-test-v066/','/ar/inexistant-test-v066/'])assert.equal((await fetch(origin+url,{redirect:'manual'})).status,404,'Missing URL must not become homepage');
- fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/STATIC-HTTP-v067.json',JSON.stringify({result:'PASS',method:'HTTP server reads dist files only; byte equality with disk; no application router',missing_urls_status:404,pages:results},null,2)+'\n');
- console.log('PASS static dist HTTP: 17 distinct pages, exact titles/languages/RTL, served bytes match disk; unknown FR/AR paths =404.');
+ fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/STATIC-HTTP-v068.json',JSON.stringify({result:'PASS',method:'HTTP server reads dist files only; byte equality with disk; no application router',missing_urls_status:404,pages:results},null,2)+'\n');
+ console.log('PASS static dist HTTP: 30 distinct pages, exact titles/languages/RTL, served bytes match disk; unknown FR/AR paths =404.');
 }finally{await new Promise(resolve=>server.close(resolve));}

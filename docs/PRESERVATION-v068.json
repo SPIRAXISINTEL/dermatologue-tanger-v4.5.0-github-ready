@@ -1,0 +1,130 @@
+{
+  "result": "PASS",
+  "files": [
+    {
+      "file": "src/AppointmentRequest.jsx",
+      "identical_to_v067": true,
+      "sha256": "cd149030fc8336971a26684fa9c1003bc34873bea85ebef4f096bfb2082d8ddd"
+    },
+    {
+      "file": "src/CalendarAdmin.jsx",
+      "identical_to_v067": true,
+      "sha256": "710d26f5e928947473cddc7fe30f3652d85e24022ee299a657f863479d9df084"
+    },
+    {
+      "file": "src/ClinicalWorkspace.jsx",
+      "identical_to_v067": true,
+      "sha256": "fb62097332d7759641ff2a14a0017df7c93cbdc48e6a6925e1841ca6a45b2c8f"
+    },
+    {
+      "file": "src/admin.jsx",
+      "identical_to_v067": true,
+      "sha256": "eb20c35f35d4b9a5ab5dea358a093cc98a6f4b6242ecb78dac4202fd884ea829"
+    },
+    {
+      "file": "worker/index.js",
+      "identical_to_v067": true,
+      "sha256": "a2caff4648b086131fc927d70c39e981fb14d2912667606df2c147501ed6a66e"
+    },
+    {
+      "file": "wrangler.jsonc",
+      "identical_to_v067": true,
+      "sha256": "dcbb779183863a23d2f592c1921a4c17b1fc48c92fbef3dbfab8868bdf8d84b5"
+    },
+    {
+      "file": "shared/security-headers.js",
+      "identical_to_v067": true,
+      "sha256": "f1de03f04ff6615f39910ed01acc64c9055c0626daa47e7fd930b58024336765"
+    },
+    {
+      "file": "content/registry.mjs",
+      "identical_to_v067": true,
+      "sha256": "90872fcdbc64efa8577fa4338dbc93c0dd76e655d5d09b014a813347a80aecac"
+    },
+    {
+      "file": "content/cabinet-release.mjs",
+      "identical_to_v067": true,
+      "sha256": "f8a74a1c77e02350c159c22b778a632ab5b17f933dc5c577bf35528d7a5f6b8b"
+    },
+    {
+      "file": "content/pages/contact.fr.html",
+      "identical_to_v067": true,
+      "sha256": "2e71be5113226a5ebc799e7bb4c73bcb89aff165aa32eb7805d84bdc0e45c22d"
+    },
+    {
+      "file": "content/pages/docteur.fr.html",
+      "identical_to_v067": true,
+      "sha256": "cd44981f42b1faa25b8fc11e11072b2f7a237ecf0975b9cf9a391165495b51e7"
+    },
+    {
+      "file": "content/pages/contact.ar.html",
+      "identical_to_v067": true,
+      "sha256": "7ecabc3801a8df95bafba56ca899c083cecfa603df78c77c0401d0cc0aff3243"
+    },
+    {
+      "file": "content/pages/dermatologie-medicale-tanger.fr.html",
+      "identical_to_v067": true,
+      "sha256": "7ee99ca8191b02753f837eb224aea4ac097c792c7a79e8d6d280d97c5269aff4"
+    },
+    {
+      "file": "content/pages/lasers-medicaux-tanger.ar.html",
+      "identical_to_v067": true,
+      "sha256": "baaac2e7e900a4d44cffb0a865553936652868f66f0ddde953931ff5c12c765e"
+    },
+    {
+      "file": "content/pages/medecine-esthetique-tanger.ar.html",
+      "identical_to_v067": true,
+      "sha256": "ebe95bbb5b5abde514009ff0fc4537220be6093ebae0bb0cc6eabf06f7fbe021"
+    },
+    {
+      "file": "content/pages/medecine-esthetique-tanger.fr.html",
+      "identical_to_v067": true,
+      "sha256": "f38b9ddd9d8124a9beae265d6511ddc927247ab9ceb8a1ca93917396c3e536ab"
+    },
+    {
+      "file": "content/pages/chirurgie-dermatologique-tanger.fr.html",
+      "identical_to_v067": true,
+      "sha256": "f722fa2c54c2c7562bd308fd34d343737ea5bcf84725efb4ce560333fbc6b62d"
+    },
+    {
+      "file": "content/pages/faq-preparer-consultation.ar.html",
+      "identical_to_v067": true,
+      "sha256": "afc62aba109f868973c16d676098fa4f1a20654e3c85be1fa53890333349fd4e"
+    },
+    {
+      "file": "content/pages/faq-preparer-consultation.fr.html",
+      "identical_to_v067": true,
+      "sha256": "eaee114700e2798539b913ae206a303087b7c43b8a30d86e944e4070610a8b43"
+    },
+    {
+      "file": "content/pages/dermatologie-pediatrique-tanger.fr.html",
+      "identical_to_v067": true,
+      "sha256": "614f39399e41b8577ffc58032cb36fb70e79671dab02c694eb5bce682d7794c0"
+    },
+    {
+      "file": "content/pages/dermatologie-medicale-tanger.ar.html",
+      "identical_to_v067": true,
+      "sha256": "5ab8970eb311f61f11fb417ef98c878a980e4e36cccd6eed81a69a73a73bda46"
+    },
+    {
+      "file": "content/pages/docteur.ar.html",
+      "identical_to_v067": true,
+      "sha256": "2e4f06c77cc17100a0474b5b18dae58a42becbdf517c571f24d5ca3d902e905c"
+    },
+    {
+      "file": "content/pages/chirurgie-dermatologique-tanger.ar.html",
+      "identical_to_v067": true,
+      "sha256": "43bd70396720f0efab6dc6f0e8351cfdf6000666c6172f2f5b30f1d4aef24514"
+    },
+    {
+      "file": "content/pages/lasers-medicaux-tanger.fr.html",
+      "identical_to_v067": true,
+      "sha256": "be64927fb08b26d15031d0949c9ba54ab0c63db6965264e8568e04ae49360969"
+    },
+    {
+      "file": "content/pages/dermatologie-pediatrique-tanger.ar.html",
+      "identical_to_v067": true,
+      "sha256": "f20b0656ed160f9a087f48178c127cfe60854839c2ffe2a501df1a5d97944ddb"
+    }
+  ]
+}

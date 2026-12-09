@@ -1,3 +1,5 @@
+> **Version actuelle : 0.6.8 — Lire [LIRE-EN-PREMIER-v068.md](LIRE-EN-PREMIER-v068.md). Habillage commun, illustrations originales, aucun déploiement distant.**
+
 > **Livraison actuelle : v0.6.7. Lire [LIRE-EN-PREMIER-v067.md](LIRE-EN-PREMIER-v067.md) avant toute manipulation. Aucun déploiement distant effectué. Aucune migration D1 requise.**
 
 # Dr Chaibi — v0.6.6 : sources + dist testés via HTTP statique
