@@ -76,3 +76,6 @@ for(const file of await htmlFiles('dist')){
  for(const route of routes)hashRules+=route+'\n  Content-Security-Policy-Report-Only: '+policy+'\n';
 }
 await fs.appendFile('dist/_headers',hashRules);
+
+// Final artefact verification is mandatory for every successful build.
+await import('./verify-release.mjs');

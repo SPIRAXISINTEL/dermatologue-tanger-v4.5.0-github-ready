@@ -1,3 +1,20 @@
+# Dr Yassir Chaibi — v0.6.5 : archive vérifiée, sources + dist de production
+
+**Commencer par [LIRE-EN-PREMIER-v065.md](LIRE-EN-PREMIER-v065.md).**
+
+95 tests réussis. Le build contrôle désormais obligatoirement les sept fichiers HTML finaux et échoue en cas de mapping incorrect, contenu dupliqué ou cible interne manquante.
+
+```bash
+npm ci
+npm test
+npm run build:production
+npm run seo:check
+```
+
+Le dist fourni cible https://dermatologue-tanger.com. Conserver la configuration et les secrets réels de production ; aucun déploiement distant effectué.
+
+---
+## Documentation de la version précédente
 # Dr Yassir Chaibi — v0.6.4 : sept contenus validés intégrés
 
 Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PDF et référentiels conservés. Aucun déploiement distant effectué.
