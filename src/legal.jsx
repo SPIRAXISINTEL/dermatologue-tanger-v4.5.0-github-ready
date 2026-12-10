@@ -1,3 +1,4 @@
+import {initPracticalTabs} from './practical-tabs.js';
 import {initFlowBackground} from './flow-background.js';
 import {initServicePopups} from './service-popups.js';
 import React from 'react';
@@ -11,3 +12,5 @@ hydrateRoot(document.getElementById('legal-menu'),<SiteHeader lang={lang} legalP
 initServicePopups();
 
 initFlowBackground();
+
+initPracticalTabs();

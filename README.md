@@ -1,3 +1,7 @@
+# v0.7.2 — FAQ et Contact à onglets
+
+Voir **LIRE-EN-PREMIER-v072.md** et `docs/*v072*` pour la livraison actuelle. Les rapports v071 et antérieurs sont historiques. Aucun déploiement.
+
 # v0.7.1 — Menu et fond Flow
 
 Voir **LIRE-EN-PREMIER-v071.md** et `docs/*v071*` pour la livraison actuelle. Rapports v070 et antérieurs historiques. Aucun déploiement.

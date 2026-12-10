@@ -43,7 +43,7 @@ for(const lang of ['fr','ar']){
  const footerHTML=body.match(/<section id="contact"[\s\S]*?<\/section>/)?.[0]+body.match(/<footer class="section">[\s\S]*?<\/footer>/)?.[0];
  if(!footerHTML || footerHTML.includes('undefined'))throw Error('Homepage contact/footer missing');
  const chromeFooter=footerHTML.replace(/href="(mentions-legales|confidentialite|cookies)"/g,(_,slug)=>'href="'+(lang==='ar'?'/ar/':'/')+slug+'"');
- publicChrome[lang]={header:renderToString(React.createElement(SiteHeader,{lang,legalPage:'__PAGE__',alternateTitle:'__ALTERNATE_TITLE__'})).replace(/<link rel="preload" as="image"[^>]*?\/>/g,''),footer:chromeFooter,assets:legalAssets,css:await fs.readFile('shared/public-chrome.css','utf8')};
+ publicChrome[lang]={header:renderToString(React.createElement(SiteHeader,{lang,legalPage:'__PAGE__',alternateTitle:'__ALTERNATE_TITLE__'})).replace(/<link rel="preload" as="image"[^>]*?\/>/g,''),footer:chromeFooter,assets:legalAssets,css:(await fs.readFile('shared/public-chrome.css','utf8'))+'\n'+(await fs.readFile('shared/practical-pages.css','utf8'))};
 
  for(const slug of ['mentions-legales','confidentialite','cookies']){
   const legalDest='dist/'+(lang==='ar'?'ar/':'')+slug+'.html';

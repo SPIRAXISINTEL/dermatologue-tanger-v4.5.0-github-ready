@@ -1,0 +1,142 @@
+{
+  "result": "PASS",
+  "scenarios": 20,
+  "checks": [
+    {
+      "width": 1440,
+      "lang": "fr",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "fr",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "fr",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "fr",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "ar",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "ar",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "slug": "contact",
+      "tabs": 5,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "slug": "faq-preparer-consultation",
+      "tabs": 4,
+      "result": "PASS"
+    },
+    {
+      "javascript": false,
+      "slug": "contact",
+      "lang": "fr",
+      "result": "PASS"
+    },
+    {
+      "javascript": false,
+      "slug": "faq-preparer-consultation",
+      "lang": "fr",
+      "result": "PASS"
+    },
+    {
+      "javascript": false,
+      "slug": "contact",
+      "lang": "ar",
+      "result": "PASS"
+    },
+    {
+      "javascript": false,
+      "slug": "faq-preparer-consultation",
+      "lang": "ar",
+      "result": "PASS"
+    }
+  ]
+}

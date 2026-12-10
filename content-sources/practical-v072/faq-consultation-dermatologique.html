@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ & préparation de votre consultation dermatologique à Tanger — Dr Yassir Chaibi</title>
+<meta name="description" content="Préparer sa consultation dermatologique à Tanger : motif principal, traitements, documents, zone à examiner, photos, rendez-vous et contact administratif.">
+<style>
+  :root{
+    --cream:#FAF7F0;
+    --card:#FFFDF8;
+    --peach:#F1D8AC;
+    --peach-soft:#F7E9CC;
+    --sage:#CBD3BA;
+    --sage-soft:#E7EBDD;
+    --line:#A28B70;
+    --line-soft:#E5DAC6;
+    --ink:#33291d;
+    --ink-soft:#6d5c47;
+    --accent:#8a7154;
+    --danger:#b4543c;
+    --radius:22px;
+    --shadow:0 1px 2px rgba(80,60,35,.05), 0 8px 28px rgba(80,60,35,.06);
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size:16px; line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{ max-width:1040px; margin:0 auto; padding:0 22px; }
+
+  /* ————— top bar ————— */
+  .topbar{
+    border-bottom:1px solid var(--line-soft);
+    background:rgba(250,247,240,.85);
+    backdrop-filter:blur(8px);
+    position:sticky; top:0; z-index:20;
+  }
+  .topbar .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    gap:14px; padding-top:13px; padding-bottom:13px;
+  }
+  .brand{ display:flex; align-items:center; gap:11px; min-width:0; overflow:hidden; }
+  .brand > div{ min-width:0; overflow:hidden; }
+  .brand-mark{
+    width:34px; height:34px; border-radius:50%; flex:none;
+    background:var(--peach); display:grid; place-items:center;
+    font-family:Georgia, serif; font-size:15px; color:#5d4630;
+    border:1.5px solid rgba(162,139,112,.35);
+  }
+  .brand-name{ font-size:13.5px; font-weight:650; letter-spacing:.01em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .brand-sub{ font-size:11px; color:var(--ink-soft); letter-spacing:.06em; text-transform:uppercase; }
+  .top-contact{ display:flex; gap:8px; flex:none; }
+  .chip{
+    display:inline-flex; align-items:center; gap:7px;
+    border:1px solid rgba(162,139,112,.35);
+    background:var(--card); color:#5d4630;
+    font-size:12.5px; font-weight:600;
+    padding:7px 13px; border-radius:999px;
+    text-decoration:none; white-space:nowrap;
+    transition:background .18s ease, transform .15s ease;
+  }
+  .chip:hover{ background:var(--peach-soft); transform:translateY(-1px); }
+  .chip svg{ width:13px; height:13px; }
+  @media (max-width:720px){
+    .top-contact .chip span{ display:none; }
+    .top-contact .chip{ padding:8px 10px; }
+    .brand-name{ font-size:12.5px; }
+    .brand-sub{ font-size:10px; }
+    .brand-role{ display:none; }
+  }
+  @media (max-width:560px){
+    .kicker::before, .kicker::after{ display:none; }
+    .kicker{ font-size:10px; letter-spacing:.12em; }
+    .hero{ padding-top:46px; }
+    .sec-ico{ width:54px; height:54px; border-radius:15px; }
+    .sec-ico svg{ width:42px; height:42px; }
+  }
+
+  /* ————— hero ————— */
+  .hero{ padding:64px 0 8px; text-align:center; position:relative; }
+  .hero{ position:relative; }
+  .hero::before{
+    content:""; position:absolute; left:50%; transform:translateX(-50%);
+    top:-30px; width:min(980px, 96vw); height:430px;
+    border-radius:48%;
+    background:
+      radial-gradient(46% 42% at 22% 34%, rgba(241,216,172,.5), transparent 100%),
+      radial-gradient(42% 40% at 80% 26%, rgba(203,211,186,.42), transparent 100%);
+    filter:blur(18px);
+    pointer-events:none;
+  }
+  .kicker{
+    display:inline-flex; align-items:center; gap:9px;
+    font-size:11.5px; font-weight:700; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--accent); margin:0 0 18px;
+  }
+  .kicker::before, .kicker::after{ content:""; width:26px; height:1.5px; background:var(--peach); border-radius:2px; }
+  h1{
+    margin:0 auto; max-width:24ch;
+    font-family:Georgia, "Times New Roman", serif; font-weight:400;
+    font-size:clamp(30px, 4.2vw, 44px); line-height:1.13; letter-spacing:-.01em;
+    position:relative;
+  }
+  h1 em{ font-style:italic; color:#7a5c3c; }
+  .lede{
+    max-width:62ch; margin:22px auto 0; color:var(--ink-soft);
+    font-size:clamp(15px, 1.6vw, 17px); position:relative;
+  }
+  .lede strong{ color:var(--ink); font-weight:600; }
+
+  /* ————— section scaffolding ————— */
+  section{ padding:56px 0 6px; }
+  .sec-head{ display:flex; align-items:flex-start; gap:16px; margin-bottom:26px; }
+  .sec-ico{
+    flex:none; width:64px; height:64px; border-radius:18px;
+    background:var(--card); border:1px solid var(--line-soft);
+    box-shadow:var(--shadow);
+    display:grid; place-items:center;
+  }
+  .sec-ico svg{ width:50px; height:50px; }
+  .sec-kicker{ font-size:11px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); margin:2px 0 6px; }
+  h2{
+    margin:0; font-family:Georgia, serif; font-weight:400;
+    font-size:clamp(23px, 3vw, 31px); line-height:1.2; letter-spacing:-.01em;
+  }
+  .sec-sub{ margin:8px 0 0; color:var(--ink-soft); font-size:15px; max-width:70ch; }
+
+  /* ————— cards / grids ————— */
+  .grid-4{ display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; }
+  .grid-3{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+  .grid-2{ display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+  @media (max-width:900px){ .grid-4{ grid-template-columns:repeat(2, 1fr); } }
+  @media (max-width:760px){ .grid-3{ grid-template-columns:1fr; } .grid-2{ grid-template-columns:1fr; } }
+  @media (max-width:560px){ .grid-4{ grid-template-columns:1fr; } }
+
+  .card{
+    background:var(--card); border:1px solid var(--line-soft);
+    border-radius:var(--radius); padding:24px 22px; box-shadow:var(--shadow);
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover{ transform:translateY(-2px); box-shadow:0 2px 4px rgba(80,60,35,.05), 0 14px 34px rgba(80,60,35,.09); }
+
+  .step{ position:relative; padding-top:18px; }
+  .step .num{
+    position:absolute; top:14px; right:18px;
+    font-family:Georgia, serif; font-size:30px; line-height:1;
+    color:var(--peach); -webkit-text-stroke:1px rgba(162,139,112,.35); 
+    user-select:none;
+  }
+  .step .ico{ width:76px; height:76px; margin:0 0 10px; }
+  .step .ico svg{ width:100%; height:100%; }
+  .step h3{ margin:0 0 8px; font-size:16.5px; font-weight:650; letter-spacing:.005em; }
+  .step p{ margin:0; font-size:14.2px; color:var(--ink-soft); line-height:1.6; }
+
+  .ico-card{ display:flex; gap:16px; align-items:flex-start; }
+  .ico-card .ico{ flex:none; width:84px; height:84px; }
+  .ico-card .ico svg{ width:100%; height:100%; }
+  .ico-card h3{ margin:2px 0 7px; font-size:16.5px; font-weight:650; }
+  .ico-card p{ margin:0; font-size:14.2px; color:var(--ink-soft); }
+  @media (max-width:480px){ .ico-card .ico{ width:64px; height:64px; } }
+
+  /* ————— callouts ————— */
+  .callout{
+    margin-top:16px; border-radius:var(--radius);
+    padding:20px 22px 20px 24px;
+    border:1px solid rgba(162,139,112,.4);
+    background:linear-gradient(120deg, var(--peach-soft), #FBF3DF 70%);
+    display:flex; gap:16px; align-items:flex-start;
+  }
+  .callout .c-ico{ flex:none; width:46px; height:46px; margin-top:2px; }
+  .callout .c-ico svg{ width:100%; height:100%; }
+  .callout-sage{ background:linear-gradient(120deg, var(--sage-soft), #F0F2E7 70%); border-color:rgba(162,139,112,.32); }
+  .callout-warn{ background:linear-gradient(120deg, #F6DFD2, #FBEBE0 75%); border-color:rgba(180,84,60,.28); }
+  .callout b{ display:block; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#7a5c3c; margin:0 0 6px; }
+  .callout-warn b{ color:var(--danger); }
+  .callout p{ margin:0; font-size:14.6px; color:#4d3c28; }
+
+  /* ————— list card ————— */
+  .checklist{ list-style:none; margin:0; padding:0; display:grid; gap:13px; }
+  .checklist li{
+    display:flex; gap:13px; align-items:flex-start;
+    font-size:14.6px; color:#4d3c28;
+  }
+  .checklist li::before{
+    content:""; flex:none; width:21px; height:21px; margin-top:2px;
+    border-radius:50%; border:1.5px solid var(--line);
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6.2l2 2 4-4.4' fill='none' stroke='%238a7154' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat,
+      var(--card);
+  }
+
+  /* ————— motif cards ————— */
+  .motif{ display:flex; flex-direction:column; gap:10px; }
+  .motif .ico{ width:104px; height:104px; margin:0 auto; }
+  .motif .ico svg{ width:100%; height:100%; }
+  .motif h3{ margin:0; text-align:center; font-size:15.5px; font-weight:650; }
+  .motif p{ margin:0; font-size:13.8px; color:var(--ink-soft); text-align:center; }
+  @media (max-width:760px){
+    .motif{ flex-direction:row; align-items:flex-start; }
+    .motif .ico{ width:72px; height:72px; margin:0; flex:none; }
+    .motif .txt h3, .motif .txt p{ text-align:left; }
+  }
+
+  /* ————— contact strip ————— */
+  .contact-strip{
+    background:var(--card); border:1px solid var(--line-soft); border-radius:26px;
+    box-shadow:var(--shadow);
+    padding:30px 28px; display:flex; gap:24px; align-items:center; flex-wrap:wrap;
+  }
+  .contact-strip .ico{ width:92px; height:92px; flex:none; align-self:flex-start; margin-top:6px; }
+  .contact-strip .ico svg{ width:100%; height:100%; }
+  .contact-strip h2{ margin:0 0 6px; }
+  .contact-strip .c-body{ flex:1; min-width:260px; }
+  .contact-lines{ display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+  .contact-line{
+    display:inline-flex; align-items:center; gap:9px;
+    background:var(--cream); border:1px solid var(--line-soft);
+    padding:9px 15px; border-radius:999px;
+    font-size:14px; font-weight:600; color:#4d3c28; text-decoration:none;
+    transition:background .18s ease;
+  }
+  .contact-line:hover{ background:var(--peach-soft); }
+  .contact-line svg{ width:15px; height:15px; flex:none; }
+  .contact-line small{ display:block; font-size:10.5px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); }
+
+  /* ————— def rows (chirurgie) ————— */
+  .defs{ display:grid; gap:0; background:var(--card); border:1px solid var(--line-soft); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; }
+  .def{
+    display:grid; grid-template-columns:250px 1fr; gap:20px;
+    padding:20px 24px; border-top:1px solid var(--line-soft);
+  }
+  .def:first-child{ border-top:0; }
+  .def dt{
+    margin:0; font-size:12px; font-weight:700; letter-spacing:.13em; text-transform:uppercase;
+    color:#7a5c3c; display:flex; align-items:center; gap:9px;
+  }
+  .def dt::before{ content:""; width:7px; height:7px; border-radius:50%; background:var(--peach); flex:none; border:1.5px solid rgba(162,139,112,.45); }
+  .def dd{ margin:0; font-size:14.6px; color:#4d3c28; }
+  @media (max-width:720px){ .def{ grid-template-columns:1fr; gap:8px; } }
+
+  /* ————— accordion ————— */
+  .acc{ display:grid; gap:12px; }
+  details.qa{
+    background:var(--card); border:1px solid var(--line-soft);
+    border-radius:18px; box-shadow:var(--shadow);
+    overflow:hidden;
+    transition:border-color .2s ease;
+  }
+  details.qa[open]{ border-color:rgba(162,139,112,.45); }
+  details.qa summary{
+    list-style:none; cursor:pointer; user-select:none;
+    display:flex; align-items:center; gap:14px;
+    padding:18px 20px;
+    font-weight:640; font-size:15.4px; color:var(--ink);
+  }
+  details.qa summary::-webkit-details-marker{ display:none; }
+  .qmark{
+    flex:none; width:30px; height:30px; border-radius:50%;
+    background:var(--peach-soft); border:1px solid rgba(162,139,112,.3);
+    display:grid; place-items:center;
+    font-family:Georgia, serif; font-style:italic; font-size:15px; color:#7a5c3c;
+  }
+  .chev{ margin-left:auto; flex:none; width:18px; height:18px; transition:transform .22s ease; color:var(--accent); }
+  details.qa[open] .chev{ transform:rotate(180deg); }
+  details.qa .a{
+    padding:0 20px 19px 64px; font-size:14.5px; color:var(--ink-soft);
+  }
+  @media (max-width:560px){ details.qa .a{ padding-left:20px; } }
+
+  /* ————— footer ————— */
+  footer{
+    margin-top:70px; padding:34px 0 46px;
+    border-top:1px solid var(--line-soft);
+    color:var(--ink-soft); font-size:13px; text-align:center;
+  }
+  footer .wrap{ display:grid; gap:8px; }
+  footer b{ color:var(--ink); }
+  .fine{ font-size:12px; color:#9a8a70; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark">YC</div>
+      <div>
+        <div class="brand-name">Dr Yassir Chaibi<span class="brand-role"> — Dermatologie</span></div>
+        <div class="brand-sub">Tanger</div>
+      </div>
+    </div>
+    <div class="top-contact">
+      <a class="chip" href="tel:+212539320407">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span>05 39 32 04 07</span>
+      </a>
+      <a class="chip" href="https://wa.me/212639320407" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.8L3 21l1.9-5.2a8.4 8.4 0 1 1 16.1-4.3Z"/><path d="M8.5 9.5c.6 2.7 3.3 5.4 6 6"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <p class="kicker">Cabinet du Dr Yassir Chaibi · Tanger</p>
+  <h1>FAQ et préparation de votre<br><em>consultation dermatologique</em></h1>
+  <p class="lede">Une consultation bien préparée permet de consacrer plus de temps à l'examen, à vos questions et aux explications. Retrouvez ici les éléments utiles avant votre rendez-vous au cabinet du <strong>Dr Yassir Chaibi</strong>.</p>
+</header>
+
+<main class="wrap">
+
+  <!-- ══════════ L'essentiel en 5 minutes ══════════ -->
+  <section id="essentiel" aria-labelledby="t-essentiel">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="L'essentiel en 5 minutes"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<rect x="38" y="30" width="40" height="58" rx="6" fill="#FFFDF8"/>
+<rect x="50" y="23" width="16" height="12" rx="4" fill="#E9CFA2"/>
+<path d="M45,47 l3.5,3.5 6.5,-7"/><path d="M59,47 h13"/>
+<path d="M45,60 l3.5,3.5 6.5,-7"/><path d="M59,60 h13"/>
+<path d="M45,73 l3.5,3.5 6.5,-7"/><path d="M59,73 h13"/>
+<circle cx="86" cy="83" r="15" fill="#FFFDF8"/>
+<path d="M86,75 v8 l6,4"/>
+<circle cx="27" cy="30" r="2.4" fill="#BFC9AF" stroke="none"/><circle cx="101" cy="52" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="31" cy="70" r="2" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(103,32) scale(0.7)" fill="#E7C98F" stroke="none"/>
+<g transform="translate(14,104) rotate(-16) scale(1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-24 28 -11)"/></g>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">En bref</p>
+        <h2 id="t-essentiel">L'essentiel en 5 minutes</h2>
+        <p class="sec-sub">Quatre vérifications simples avant votre rendez-vous.</p>
+      </div>
+    </div>
+
+    <div class="grid-4">
+      <article class="card step">
+        <span class="num">01</span>
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Votre motif principal"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<g transform="rotate(-5 57 59)">
+  <rect x="36" y="34" width="42" height="50" rx="5" fill="#FFFDF8"/>
+  <path d="M44,48 h22"/>
+  <path d="M44,58 h28"/>
+  <path d="M44,68 h16"/>
+</g>
+<g transform="rotate(38 88 64)">
+  <rect x="82" y="42" width="12" height="32" rx="2.5" fill="#F1D8AC"/>
+  <rect x="82" y="36" width="12" height="7" rx="3" fill="#FFFDF8"/>
+  <path d="M82,74 l6,11 6,-11 z" fill="#FFFDF8"/>
+  <path d="M86.5,81 l1.5,3.5"/>
+</g>
+<circle cx="28" cy="34" r="2.3" fill="#D8C4A0" stroke="none"/><circle cx="99" cy="44" r="2.1" fill="#EFD3A2" stroke="none"/><circle cx="24" cy="56" r="2" fill="#BFC9AF" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(99,84) scale(0.6)" fill="#E7C98F" stroke="none"/>
+<g transform="translate(88,110) rotate(-8) scale(-1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(24 28 -11)"/></g>
+</g></svg></div>
+        <h3>Votre motif principal</h3>
+        <p>Notez ce qui vous gêne, depuis quand et ce qui a déjà été essayé.</p>
+      </article>
+      <article class="card step">
+        <span class="num">02</span>
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Vos traitements"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<rect x="42" y="46" width="24" height="36" rx="5" fill="#FFFDF8"/>
+<rect x="49" y="40" width="10" height="7" rx="2" fill="#FFFDF8"/>
+<rect x="46" y="33" width="16" height="8" rx="3.5" fill="#CBD3BA"/>
+<path d="M49,58 h10"/><path d="M49,66 h10"/>
+<g transform="rotate(-24 82 82)">
+  <rect x="70" y="76" width="24" height="12" rx="6" fill="#FFFDF8"/>
+  <path d="M82,77 h5 a5.5,5.5 0 0 1 0,11 h-5 z" fill="#CBD3BA" stroke="none"/>
+  <path d="M82,76 v12"/>
+</g>
+<circle cx="28" cy="40" r="2.2" fill="#EFD3A2" stroke="none"/><circle cx="84" cy="38" r="2.4" fill="#BFC9AF" stroke="none"/><circle cx="31" cy="72" r="2" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(34,94) scale(0.55)" fill="#E7C98F" stroke="none"/>
+<g transform="translate(96,96) rotate(8) scale(-1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(24 28 -11)"/></g>
+</g></svg></div>
+        <h3>Vos traitements</h3>
+        <p>Préparez la liste de vos médicaments, crèmes, compléments et produits utilisés.</p>
+      </article>
+      <article class="card step">
+        <span class="num">03</span>
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Vos documents utiles"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<g transform="rotate(-7 55 38)"><rect x="42" y="25" width="29" height="23" rx="3" fill="#FFFDF8"/><path d="M48,32 h16"/><path d="M48,38 h11"/></g>
+<g transform="rotate(6 64 36)"><rect x="51" y="25" width="29" height="23" rx="3" fill="#FFFDF8"/><path d="M57,32 h16"/><path d="M57,38 h11"/></g>
+<path d="M33,45 a4,4 0 0 1 4,-4 h16 l6,9 h25 a4,4 0 0 1 4,4 v27 a4,4 0 0 1 -4,4 h-47 a4,4 0 0 1 -4,-4 z" fill="#E9CFA2"/>
+<path d="M33,58 h55"/>
+<circle cx="26" cy="80" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="101" cy="64" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="88" cy="26" r="2" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(102,88) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <h3>Vos documents utiles</h3>
+        <p>Apportez les ordonnances, bilans, comptes rendus ou résultats déjà disponibles et pertinents.</p>
+      </article>
+      <article class="card step">
+        <span class="num">04</span>
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="La zone à examiner"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<circle cx="50" cy="38" r="14" fill="#FFFDF8"/>
+<path d="M27,88 c2,-18 11,-27 23,-27 c12,0 21,9 23,27" fill="#FFFDF8"/>
+<path d="M39,61 l-16,-14" stroke-width="2.2"/>
+<path d="M61,61 l16,-14" stroke-width="2.2"/>
+<circle cx="45" cy="36" r="1.6" fill="#A28B70" stroke="none"/>
+<circle cx="55" cy="36" r="1.6" fill="#A28B70" stroke="none"/>
+<path d="M47,42.5 q3,2 6,0"/>
+<path d="M62,50 a22,22 0 0 0 22,22" stroke-dasharray="0 7" stroke-width="3"/>
+<path d="M62,50 a22,22 0 0 1 22,-22" stroke-dasharray="0 7" stroke-width="3" opacity="0"/>
+<circle cx="84" cy="72" r="13" stroke-dasharray="4 5" stroke-width="2.2"/>
+<path d="M84,65.5 v13" stroke-width="1.8"/>
+<path d="M77.5,72 h13" stroke-width="1.8"/>
+<circle cx="26" cy="28" r="2.3" fill="#D8C4A0" stroke="none"/>
+<circle cx="100" cy="42" r="2.1" fill="#EFD3A2" stroke="none"/>
+<circle cx="28" cy="72" r="2" fill="#BFC9AF" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(101,94) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <h3>La zone à examiner</h3>
+        <p>Laissez-la aussi visible que possible : évitez maquillage, vernis ou produit couvrant sur la zone concernée.</p>
+      </article>
+    </div>
+
+    <div class="callout callout-warn">
+      <div class="c-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="WhatsApp ne convient pas aux urgences"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<path d="M38,37 h44 a8,8 0 0 1 8,8 v16 a8,8 0 0 1 -8,8 h-22 l-9,9 v-9 h-13 a8,8 0 0 1 -8,-8 v-16 a8,8 0 0 1 8,-8 z" fill="#FFFDF8"/>
+<path d="M60,45 v11"/>
+<circle cx="60" cy="62.5" r="2" fill="#DB957F" stroke="none"/>
+<path d="M90,30 l7,-7" stroke-width="2.1"/>
+<path d="M95,38 h8" stroke-width="2.1"/>
+<path d="M84,25 l3,-8" stroke-width="2.1"/>
+<circle cx="30" cy="84" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="94" cy="84" r="2.1" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(28,32) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+      <div>
+        <b>Important</b>
+        <p>Ne modifiez pas et n'arrêtez pas un traitement de votre propre initiative. Si une consigne particulière est nécessaire avant un geste, le cabinet vous la communiquera.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ Pensez également à… ══════════ -->
+  <section id="pensez" aria-labelledby="t-pensez">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Conseil simple"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<circle cx="60" cy="48" r="16" fill="#F3E1A4"/>
+<path d="M60,32 v-7"/>
+<path d="M49,37 l-5,-5"/><path d="M71,37 l5,-5"/>
+<path d="M44,48 h-7"/><path d="M76,48 h7"/>
+<path d="M56,51 q4,-7 8,0"/>
+<path d="M55,64 h10"/><path d="M55.5,69 h9"/>
+<path d="M56.5,74 a4,3 0 0 0 7,0"/>
+<circle cx="28" cy="40" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="98" cy="60" r="2.1" fill="#EFD3A2" stroke="none"/><circle cx="32" cy="84" r="2" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(92,76) scale(0.65)" fill="#E7C98F" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(34,26) scale(0.45)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">Bon à savoir</p>
+        <h2 id="t-pensez">Pensez également à…</h2>
+      </div>
+    </div>
+    <div class="card">
+      <ul class="checklist">
+        <li>Noter vos deux ou trois questions prioritaires.</li>
+        <li>Signaler au médecin vos allergies connues et, si cela est pertinent, une grossesse ou un allaitement.</li>
+        <li>Apporter des photos antérieures uniquement si elles montrent une évolution utile ou un épisode qui n'est plus visible le jour du rendez-vous.</li>
+        <li>Pour un enfant, apporter les informations de santé et traitements utiles, et prévoir la présence du responsable légal selon les règles du cabinet.</li>
+      </ul>
+    </div>
+    <div class="callout callout-sage">
+      <div class="c-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Après la consultation"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<path d="M36,35 h50 a8,8 0 0 1 8,8 v18 a8,8 0 0 1 -8,8 h-26 l-10,10 v-10 h-14 a8,8 0 0 1 -8,-8 v-18 a8,8 0 0 1 8,-8 z" fill="#FFFDF8"/>
+<circle cx="48" cy="52" r="2.7" fill="#D8C4A0" stroke="none"/>
+<circle cx="60" cy="52" r="2.7" fill="#BFC9AF" stroke="none"/>
+<circle cx="72" cy="52" r="2.7" fill="#EFD3A2" stroke="none"/>
+<path d="M84,68 l3,3 6,-6" stroke-width="2.2"/>
+<circle cx="28" cy="32" r="2.3" fill="#D8C4A0" stroke="none"/><circle cx="101" cy="40" r="2.1" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(100,84) scale(0.6)" fill="#E7C98F" stroke="none"/>
+<g transform="translate(18,102) rotate(-18) scale(1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-24 28 -11)"/></g>
+</g></svg></div>
+      <div>
+        <b>Recommandations générales</b>
+        <p>Ces recommandations sont générales. Les indications personnalisées données par le cabinet restent prioritaires.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ Préparer selon le motif ══════════ -->
+  <section id="motifs" aria-labelledby="t-motifs">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Peau, lésions et grains de beauté"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<path d="M38,42 C46,31 70,27 80,39 C90,51 88,71 74,78 C58,86 40,80 36,66 C33,56 31,50 38,42 Z" fill="#F6E4C4"/>
+<circle cx="50" cy="49" r="2.6" fill="#8F7A62" stroke="none"/>
+<circle cx="63" cy="59" r="3.4" fill="#8F7A62" stroke="none"/>
+<circle cx="70" cy="45" r="1.9" fill="#8F7A62" stroke="none"/>
+<circle cx="51" cy="67" r="1.7" fill="#8F7A62" stroke="none"/>
+<circle cx="85" cy="77" r="12.5" fill="rgba(255,253,248,0.6)"/>
+<path d="M93.5,86.5 l7,7"/>
+<circle cx="85" cy="77" r="4.5"/>
+<circle cx="26" cy="36" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="101" cy="50" r="2.1" fill="#BFC9AF" stroke="none"/><circle cx="30" cy="84" r="2" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(99,30) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">Selon votre situation</p>
+        <h2 id="t-motifs">Comment préparer votre rendez-vous selon le motif</h2>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <article class="card motif">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Peau, lésions et grains de beauté"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<path d="M38,42 C46,31 70,27 80,39 C90,51 88,71 74,78 C58,86 40,80 36,66 C33,56 31,50 38,42 Z" fill="#F6E4C4"/>
+<circle cx="50" cy="49" r="2.6" fill="#8F7A62" stroke="none"/>
+<circle cx="63" cy="59" r="3.4" fill="#8F7A62" stroke="none"/>
+<circle cx="70" cy="45" r="1.9" fill="#8F7A62" stroke="none"/>
+<circle cx="51" cy="67" r="1.7" fill="#8F7A62" stroke="none"/>
+<circle cx="85" cy="77" r="12.5" fill="rgba(255,253,248,0.6)"/>
+<path d="M93.5,86.5 l7,7"/>
+<circle cx="85" cy="77" r="4.5"/>
+<circle cx="26" cy="36" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="101" cy="50" r="2.1" fill="#BFC9AF" stroke="none"/><circle cx="30" cy="84" r="2" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(99,30) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div class="txt">
+          <h3>Peau, lésions et grains de beauté</h3>
+          <p>Évitez de couvrir la zone avec du maquillage ou un produit teinté. Apportez les anciennes photos, comptes rendus ou résultats disponibles. Pour une surveillance, signalez une modification récente.</p>
+        </div>
+      </article>
+      <article class="card motif">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Cheveux et cuir chevelu"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<path d="M22,38 C30,30 42,27 54,29 C64,31 70,37 78,36"/>
+<path d="M20,50 C28,41 40,38 52,40 C62,42 68,48 78,47"/>
+<path d="M20,62 C28,53 40,50 52,52 C62,54 70,60 80,59"/>
+<path d="M22,74 C30,65 42,62 54,64 C64,66 72,72 82,71"/>
+<g transform="rotate(-18 74 94)">
+  <rect x="56" y="88" width="36" height="11" rx="5.5" fill="#CBD3BA"/>
+  <path d="M62,99 v6"/><path d="M70,99 v6"/><path d="M78,99 v6"/><path d="M86,99 v3.5"/>
+  <path d="M56,93.5 h36" stroke-width="1.6"/>
+</g>
+<circle cx="98" cy="32" r="2.2" fill="#EFD3A2" stroke="none"/>
+<circle cx="30" cy="90" r="2.1" fill="#BFC9AF" stroke="none"/>
+<circle cx="103" cy="68" r="2" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(100,48) scale(0.55)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div class="txt">
+          <h3>Cheveux et cuir chevelu</h3>
+          <p>Préparez la liste des soins et traitements déjà essayés. Si possible, évitez le jour même les fibres de camouflage, huiles, gels ou coiffures qui masquent le cuir chevelu. Ne stoppez aucun traitement sans avis.</p>
+        </div>
+      </article>
+      <article class="card motif">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Ongles"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<rect x="44" y="56" width="27" height="27" rx="9" fill="#FFFDF8"/>
+<rect x="46" y="40" width="7.5" height="23" rx="3.75" fill="#FFFDF8"/>
+<rect x="55" y="34" width="7.5" height="29" rx="3.75" fill="#FFFDF8"/>
+<rect x="64" y="40" width="7.5" height="23" rx="3.75" fill="#FFFDF8"/>
+<rect x="37" y="59" width="8" height="17" rx="4" fill="#FFFDF8" transform="rotate(-30 41 67)"/>
+<rect x="56.7" y="36.5" width="4.6" height="7" rx="2.3" fill="#E9CFA2" stroke="none"/>
+<g transform="rotate(8 89 76)">
+  <rect x="83" y="66" width="13" height="17" rx="3" fill="#F1D8AC"/>
+  <rect x="86.5" y="57" width="6" height="10" rx="2" fill="#FFFDF8"/>
+  <circle cx="86.5" cy="72" r="1.3" fill="#FFFDF8" stroke="none"/>
+</g>
+<circle cx="30" cy="40" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="98" cy="42" r="2.2" fill="#EFD3A2" stroke="none"/><circle cx="34" cy="90" r="2" fill="#BFC9AF" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(99,92) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div class="txt">
+          <h3>Ongles</h3>
+          <p>Si possible, retirez vernis, gel ou faux ongles des ongles concernés. Si une infection est suspectée ou qu'un prélèvement est envisagé, contactez d'abord le cabinet avant de couper, limer ou appliquer un produit.</p>
+        </div>
+      </article>
+      <article class="card motif">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Muqueuses, zone génitale et IST"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<path d="M60,22 C68,27 78,30.5 88,32 C88,57 81,78 60,92 C39,78 32,57 32,32 C42,30.5 52,27 60,22 Z" fill="#FFFDF8"/>
+<path d="M60,66 C54,58 44,57 43,64 C42,70 50,74 60,82 C70,74 78,70 77,64 C76,57 66,58 60,66 Z" fill="#DB957F" stroke="#A28B70" stroke-width="2.2"/>
+<path d="M60,30 v-5"/><path d="M79,37 l3.5,-3.5"/><path d="M41,37 l-3.5,-3.5"/>
+<circle cx="26" cy="40" r="2.3" fill="#BFC9AF" stroke="none"/>
+<circle cx="97" cy="38" r="2.2" fill="#D8C4A0" stroke="none"/>
+<circle cx="29" cy="74" r="2" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(97,66) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div class="txt">
+          <h3>Muqueuses, zone génitale et IST</h3>
+          <p>La consultation se déroule avec discrétion et confidentialité. Apportez les prescriptions et résultats antérieurs utiles. Ne transmettez pas de photos intimes via un formulaire public.</p>
+        </div>
+      </article>
+      <article class="card motif">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Nourrisson, enfant ou adolescent"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<path d="M44,92 v-13 c0,-9 7,-16 16,-16 c9,0 16,7 16,16 v13" fill="#EFD9B0"/>
+<circle cx="45" cy="39" r="8.5" fill="#EFD9B0"/><circle cx="75" cy="39" r="8.5" fill="#EFD9B0"/>
+<circle cx="45" cy="39" r="4" fill="#FFFDF8"/><circle cx="75" cy="39" r="4" fill="#FFFDF8"/>
+<circle cx="60" cy="53" r="17" fill="#EFD9B0"/>
+<circle cx="53.5" cy="49" r="1.8" fill="#8F7A62" stroke="none"/>
+<circle cx="66.5" cy="49" r="1.8" fill="#8F7A62" stroke="none"/>
+<ellipse cx="60" cy="59" rx="8" ry="6" fill="#FFFDF8"/>
+<circle cx="60" cy="56.5" r="1.7" fill="#8F7A62" stroke="none"/>
+<path d="M57.5,60 q2.5,1.8 5,0"/>
+<circle cx="45.5" cy="80" r="5.5" fill="#EFD9B0"/>
+<circle cx="74.5" cy="80" r="5.5" fill="#EFD9B0"/>
+<circle cx="28" cy="32" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="99" cy="46" r="2.2" fill="#EFD3A2" stroke="none"/><circle cx="32" cy="64" r="2" fill="#BFC9AF" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(99,90) scale(0.55)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div class="txt">
+          <h3>Nourrisson, enfant ou adolescent</h3>
+          <p>Notez l'évolution, les traitements et les produits utilisés. Apportez les documents utiles et, si besoin, des photos d'un épisode passé. Préparez simplement l'enfant à l'examen, sans dramatiser.</p>
+        </div>
+      </article>
+      <article class="card motif">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Consultation de suivi"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<rect x="36" y="34" width="46" height="44" rx="7" fill="#FFFDF8"/>
+<path d="M36,41 a7,7 0 0 1 7,-7 h32 a7,7 0 0 1 7,7 v7 h-46 z" fill="#CBD3BA"/>
+<path d="M48,28 v9"/><path d="M70,28 v9"/>
+<circle cx="47" cy="57" r="1.7" fill="#D8C4A0" stroke="none"/>
+<circle cx="59" cy="57" r="1.7" fill="#D8C4A0" stroke="none"/>
+<circle cx="71" cy="57" r="1.7" fill="#D8C4A0" stroke="none"/>
+<circle cx="47" cy="67" r="1.7" fill="#D8C4A0" stroke="none"/>
+<path d="M56,67 l3,3.5 8,-8"/>
+<circle cx="88" cy="83" r="13" fill="#FFFDF8"/>
+<path d="M94,79 a8.5,8.5 0 1 1 -2.6,-4.2"/>
+<path d="M91.6,72.8 l0.4,3.4 3.4,-0.6"/>
+<circle cx="26" cy="48" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="102" cy="40" r="2.1" fill="#EFD3A2" stroke="none"/><circle cx="30" cy="88" r="2" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(101,66) scale(0.55)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div class="txt">
+          <h3>Consultation de suivi</h3>
+          <p>Apportez votre numéro de dossier si le cabinet vous l'a communiqué, l'ordonnance suivie, les résultats demandés et les points qui se sont améliorés, aggravés ou n'ont pas changé.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══════════ Photos + plusieurs motifs ══════════ -->
+  <section id="photos" aria-labelledby="t-photos">
+    <div class="grid-2">
+      <article class="card ico-card">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Photos : à quoi servent-elles ?"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<rect x="47" y="33" width="18" height="11" rx="4" fill="#FFFDF8"/>
+<rect x="69" y="36" width="11" height="5.5" rx="2.7" fill="#CBD3BA"/>
+<rect x="29" y="42" width="62" height="40" rx="9" fill="#FFFDF8"/>
+<circle cx="55" cy="62" r="13"/>
+<circle cx="55" cy="62" r="7" fill="#E9CFA2" stroke="none"/>
+<circle cx="58" cy="59" r="1.7" fill="#FFFDF8" stroke="none"/>
+<circle cx="80" cy="51" r="2.2" fill="#E9CFA2" stroke="none"/>
+<circle cx="26" cy="32" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="101" cy="52" r="2.1" fill="#BFC9AF" stroke="none"/><circle cx="32" cy="92" r="2" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(102,88) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div>
+          <h3>Photos : à quoi servent-elles ?</h3>
+          <p>Des photos datées peuvent aider à montrer une évolution. Elles ne remplacent pas l'examen clinique et ne permettent pas un diagnostic automatique à distance. Utilisez uniquement le canal indiqué par le cabinet.</p>
+        </div>
+      </article>
+      <article class="card ico-card">
+        <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Si vous avez plusieurs motifs"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<g transform="rotate(-9 59 57)"><rect x="43" y="36" width="34" height="42" rx="5" fill="#CBD3BA"/></g>
+<g transform="rotate(5 64 59)"><rect x="47" y="38" width="34" height="42" rx="5" fill="#E9CFA2"/></g>
+<g>
+  <rect x="41" y="41" width="34" height="42" rx="5" fill="#FFFDF8"/>
+  <path d="M48,53 h20"/><path d="M48,62 h16"/><path d="M48,71 h11"/>
+</g>
+<circle cx="86" cy="84" r="12" fill="#FFFDF8"/>
+<path d="M86,78.5 v11"/><path d="M80.5,84 h11"/>
+<circle cx="28" cy="36" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="99" cy="44" r="2.1" fill="#EFD3A2" stroke="none"/><circle cx="30" cy="84" r="2" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(100,96) scale(0.55)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+        <div>
+          <h3>Si vous avez plusieurs motifs</h3>
+          <p>Indiquez votre motif principal lors de la prise de rendez-vous. Le médecin priorisera avec vous ce qui peut être évalué correctement pendant le temps de consultation et organisera, si nécessaire, la suite de la prise en charge.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══════════ Contact ══════════ -->
+  <section id="contact" aria-labelledby="t-contact">
+    <div class="contact-strip">
+      <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Rendez-vous et contact administratif"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<rect x="64" y="24" width="39" height="33" rx="7" fill="#FFFDF8"/>
+<path d="M72,57 l-3.5,9 10,-9" fill="#FFFDF8"/>
+<path d="M64,33 h39"/>
+<circle cx="73" cy="43" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="83" cy="43" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="93" cy="43" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="73" cy="50" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="83" cy="50" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="94" cy="50" r="7.5" fill="#FFFDF8"/>
+<path d="M94,46 v4.5 l3,2"/>
+<path d="M37,72 c-5,-6 -5,-13 1,-19 l5,-5 c4,-4 9,-3 11,2 l3,6 c1,3 0,6 -3,8 l-4,3 c3,9 9,14 17,17 l3,-5 c2,-3 5,-4 8,-3 l6,3 c5,2 6,7 2,11 l-5,5 c-3,3 -9,4 -14,2 C56,92 43,83 37,72 Z" fill="#CBD3BA"/>
+<circle cx="30" cy="32" r="2.3" fill="#D8C4A0" stroke="none"/><circle cx="56" cy="102" r="2.1" fill="#EFD3A2" stroke="none"/>
+<g transform="translate(96,102) rotate(-6) scale(-1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(24 28 -11)"/></g>
+</g></svg></div>
+      <div class="c-body">
+        <p class="sec-kicker">Rendez-vous et contact administratif</p>
+        <h2 id="t-contact">Nous joindre</h2>
+        <div class="contact-lines">
+          <a class="contact-line" href="tel:+212539320407">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+            <span><small>Secrétariat</small>05 39 32 04 07</span>
+          </a>
+          <a class="contact-line" href="https://wa.me/212639320407" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.8L3 21l1.9-5.2a8.4 8.4 0 1 1 16.1-4.3Z"/><path d="M8.5 9.5c.6 2.7 3.3 5.4 6 6"/></svg>
+            <span><small>WhatsApp professionnel</small>+212 639 32 04 07</span>
+          </a>
+          <span class="contact-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><small>Adresse</small>39 avenue Prince Moulay Abdellah, Tanger</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ Chirurgie / lasers / esthétique ══════════ -->
+  <section id="actes" aria-labelledby="t-actes">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Chirurgie dermatologique, lasers et médecine esthétique"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<g transform="rotate(40 70 42)">
+  <rect x="60" y="14" width="20" height="38" rx="9" fill="#FFFDF8"/>
+  <path d="M60,26 h20"/>
+  <rect x="64" y="52" width="12" height="9" rx="3" fill="#E9CFA2"/>
+  <circle cx="70" cy="21" r="2.2" fill="#E9CFA2" stroke="none"/>
+</g>
+<path d="M47,72 l-14,12" stroke-dasharray="1 7" stroke-width="2.8"/>
+<circle cx="30" cy="87" r="7.5" fill="#F1D8AC"/>
+<circle cx="30" cy="87" r="2.4" fill="#A28B70" stroke="none"/>
+<path d="M44,52 l4,-4"/><path d="M88,60 l5,3"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(92,28) scale(0.85)" fill="#E7C98F" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(104,44) scale(0.5)" fill="#E7C98F" stroke="none"/>
+<circle cx="25" cy="40" r="2.2" fill="#D8C4A0" stroke="none"/>
+<circle cx="99" cy="76" r="2" fill="#EFD3A2" stroke="none"/>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">Actes techniques</p>
+        <h2 id="t-actes">Chirurgie dermatologique, lasers et médecine esthétique</h2>
+        <p class="sec-sub">La préparation dépend de l'acte, de la zone, de votre peau et de vos antécédents. Les consignes personnalisées transmises par le cabinet priment toujours sur les recommandations générales.</p>
+      </div>
+    </div>
+
+    <dl class="defs">
+      <div class="def">
+        <dt>À signaler</dt>
+        <dd>Médicaments et compléments, traitement anticoagulant ou antiagrégant, allergies, grossesse ou allaitement, antécédents d'herpès, cicatrices épaisses ou troubles pigmentaires si cela est pertinent.</dd>
+      </div>
+      <div class="def">
+        <dt>À ne pas faire seul</dt>
+        <dd>Ne pas arrêter un médicament, ne pas commencer une crème, ne pas jeûner et ne pas appliquer d'anesthésiant sans instruction explicite du médecin.</dd>
+      </div>
+      <div class="def">
+        <dt>Pour un laser</dt>
+        <dd>Informer le cabinet des expositions solaires récentes, produits ou traitements en cours. Suivre les consignes reçues pour la zone à traiter ; elles peuvent varier selon le laser et l'indication.</dd>
+      </div>
+      <div class="def">
+        <dt>Pour la chirurgie</dt>
+        <dd>Respecter la fiche personnalisée du cabinet concernant les médicaments, l'hygiène, l'accompagnement et les soins après le geste.</dd>
+      </div>
+      <div class="def">
+        <dt>Pour l'esthétique</dt>
+        <dd>Venir pour une évaluation médicale réaliste : objectifs, indications, alternatives, limites, risques et plan personnalisé sont discutés avant toute décision.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ══════════ Après la consultation ══════════ -->
+  <section id="apres" aria-labelledby="t-apres">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Après la consultation"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<path d="M36,35 h50 a8,8 0 0 1 8,8 v18 a8,8 0 0 1 -8,8 h-26 l-10,10 v-10 h-14 a8,8 0 0 1 -8,-8 v-18 a8,8 0 0 1 8,-8 z" fill="#FFFDF8"/>
+<circle cx="48" cy="52" r="2.7" fill="#D8C4A0" stroke="none"/>
+<circle cx="60" cy="52" r="2.7" fill="#BFC9AF" stroke="none"/>
+<circle cx="72" cy="52" r="2.7" fill="#EFD3A2" stroke="none"/>
+<path d="M84,68 l3,3 6,-6" stroke-width="2.2"/>
+<circle cx="28" cy="32" r="2.3" fill="#D8C4A0" stroke="none"/><circle cx="101" cy="40" r="2.1" fill="#EFD3A2" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(100,84) scale(0.6)" fill="#E7C98F" stroke="none"/>
+<g transform="translate(18,102) rotate(-18) scale(1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(-24 28 -11)"/></g>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">Suivi</p>
+        <h2 id="t-apres">Après la consultation</h2>
+      </div>
+    </div>
+
+    <div class="grid-3" style="align-items:start;">
+      <article class="card">
+        <h3>Rendez-vous</h3>
+        <p style="margin:8px 0 0; font-size:14.2px; color:var(--ink-soft);">Le WhatsApp professionnel peut servir à confirmer ou reporter un rendez-vous.</p>
+      </article>
+      <article class="card">
+        <h3>Explication demandée</h3>
+        <p style="margin:8px 0 0; font-size:14.2px; color:var(--ink-soft);">Après la consultation, envoyez un message vocal bref avec votre numéro de dossier et la question précise, selon le circuit défini par le cabinet. Envoyez une photo seulement si le médecin ou le cabinet vous l'a demandé, avec le numéro de dossier et le contexte utile.</p>
+      </article>
+      <article class="card">
+        <h3>Bilan ou radiologie</h3>
+        <p style="margin:8px 0 0; font-size:14.2px; color:var(--ink-soft);">Transmettez le document demandé avec le numéro de dossier et un message vocal bref. L'interprétation est faite dans le cadre de la prise en charge.</p>
+      </article>
+    </div>
+
+    <div class="callout callout-warn">
+      <div class="c-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="WhatsApp ne convient pas aux urgences"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<path d="M38,37 h44 a8,8 0 0 1 8,8 v16 a8,8 0 0 1 -8,8 h-22 l-9,9 v-9 h-13 a8,8 0 0 1 -8,-8 v-16 a8,8 0 0 1 8,-8 z" fill="#FFFDF8"/>
+<path d="M60,45 v11"/>
+<circle cx="60" cy="62.5" r="2" fill="#DB957F" stroke="none"/>
+<path d="M90,30 l7,-7" stroke-width="2.1"/>
+<path d="M95,38 h8" stroke-width="2.1"/>
+<path d="M84,25 l3,-8" stroke-width="2.1"/>
+<circle cx="30" cy="84" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="94" cy="84" r="2.1" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(28,32) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+      <div>
+        <b>WhatsApp n'est pas un service d'urgence</b>
+        <p>Il ne remplace ni l'examen médical ni les services d'urgence. En cas de réaction sévère, détresse respiratoire, malaise important, douleur aiguë ou aggravation rapide, contactez sans attendre les services médicaux d'urgence compétents.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ Questions pratiques ══════════ -->
+  <section id="faq" aria-labelledby="t-faq">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Questions pratiques"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<path d="M60,68 C50,62 40,62 33,64 V43 C40,41 50,41 60,47 C70,41 80,41 87,43 V64 C80,62 70,62 60,68 Z" fill="#FFFDF8"/>
+<path d="M60,47 V68"/>
+<path d="M39,50 h13"/><path d="M39,57 h11"/>
+<path d="M68,50 h13"/><path d="M68,57 h11"/>
+<rect x="34" y="20" width="24" height="18" rx="6" fill="#FFFDF8"/>
+<path d="M44,38 l-2,7 8,-7" fill="#FFFDF8"/>
+<text x="46" y="33.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="600" fill="#A28B70" stroke="none">&quest;</text>
+<circle cx="26" cy="36" r="2.2" fill="#D8C4A0" stroke="none"/><circle cx="99" cy="48" r="2.1" fill="#EFD3A2" stroke="none"/><circle cx="96" cy="84" r="2" fill="#BFC9AF" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(28,92) scale(0.55)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">FAQ</p>
+        <h2 id="t-faq">Questions pratiques avant la consultation</h2>
+      </div>
+    </div>
+
+    <div class="acc">
+      <details class="qa">
+        <summary><span class="qmark">?</span>Faut-il être à jeun ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">En règle générale, une consultation dermatologique ne nécessite pas d'être à jeun. Pour un acte particulier, suivez uniquement les consignes personnalisées du cabinet.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Dois-je arrêter mes médicaments ou mes crèmes ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Non, jamais de votre propre initiative. Préparez leur liste et demandez au cabinet si une adaptation est nécessaire avant un geste.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Puis-je venir maquillé(e) ou avec du vernis ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">La zone à examiner doit être visible. Évitez si possible le maquillage, les produits couvrants ou le vernis sur la zone concernée ; vous pouvez prévoir de quoi les retirer au cabinet.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Quels documents dois-je apporter ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Les ordonnances en cours, la liste des traitements et compléments, ainsi que les bilans, comptes rendus, résultats ou photos antérieures pertinents déjà disponibles.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Puis-je préparer mes questions ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Oui. Notez deux ou trois questions prioritaires, l'évolution du problème et ce qui a déjà été essayé. Cela aide à structurer l'échange sans remplacer l'examen.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Puis-je parler de plusieurs problèmes ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Indiquez votre motif principal au moment du rendez-vous. Le médecin évaluera avec vous ce qui peut être traité correctement pendant la consultation et proposera la suite si nécessaire.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Dois-je apporter des photos ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Seulement si elles montrent une évolution ou un épisode qui n'est plus visible. Gardez la date si possible et ne les envoyez que par le canal indiqué par le cabinet.</div>
+      </details>
+    </div>
+
+    <div class="callout callout-sage">
+      <div class="c-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Votre motif principal"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M34,86 C22,72 24,46 42,34 C60,22 86,26 96,42 C106,58 100,80 84,90 C68,100 46,100 34,86 Z" fill="#CBD3BA" stroke="none"/>
+<g transform="rotate(-5 57 59)">
+  <rect x="36" y="34" width="42" height="50" rx="5" fill="#FFFDF8"/>
+  <path d="M44,48 h22"/>
+  <path d="M44,58 h28"/>
+  <path d="M44,68 h16"/>
+</g>
+<g transform="rotate(38 88 64)">
+  <rect x="82" y="42" width="12" height="32" rx="2.5" fill="#F1D8AC"/>
+  <rect x="82" y="36" width="12" height="7" rx="3" fill="#FFFDF8"/>
+  <path d="M82,74 l6,11 6,-11 z" fill="#FFFDF8"/>
+  <path d="M86.5,81 l1.5,3.5"/>
+</g>
+<circle cx="28" cy="34" r="2.3" fill="#D8C4A0" stroke="none"/><circle cx="99" cy="44" r="2.1" fill="#EFD3A2" stroke="none"/><circle cx="24" cy="56" r="2" fill="#BFC9AF" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(99,84) scale(0.6)" fill="#E7C98F" stroke="none"/>
+<g transform="translate(88,110) rotate(-8) scale(-1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(24 28 -11)"/></g>
+</g></svg></div>
+      <div>
+        <b>Conseil simple</b>
+        <p>N'apportez pas un dossier volumineux sans tri : sélectionnez d'abord les documents liés au motif du rendez-vous. Le médecin pourra demander d'autres éléments si nécessaire.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ Situations particulières ══════════ -->
+  <section id="situations" aria-labelledby="t-situations">
+    <div class="sec-head">
+      <div class="sec-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="WhatsApp ne convient pas aux urgences"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<path d="M38,37 h44 a8,8 0 0 1 8,8 v16 a8,8 0 0 1 -8,8 h-22 l-9,9 v-9 h-13 a8,8 0 0 1 -8,-8 v-16 a8,8 0 0 1 8,-8 z" fill="#FFFDF8"/>
+<path d="M60,45 v11"/>
+<circle cx="60" cy="62.5" r="2" fill="#DB957F" stroke="none"/>
+<path d="M90,30 l7,-7" stroke-width="2.1"/>
+<path d="M95,38 h8" stroke-width="2.1"/>
+<path d="M84,25 l3,-8" stroke-width="2.1"/>
+<circle cx="30" cy="84" r="2.2" fill="#BFC9AF" stroke="none"/><circle cx="94" cy="84" r="2.1" fill="#D8C4A0" stroke="none"/>
+<path d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2 Z" transform="translate(28,32) scale(0.6)" fill="#E7C98F" stroke="none"/>
+</g></svg></div>
+      <div>
+        <p class="sec-kicker">FAQ</p>
+        <h2 id="t-situations">Après la consultation et situations particulières</h2>
+      </div>
+    </div>
+
+    <div class="acc">
+      <details class="qa">
+        <summary><span class="qmark">?</span>Puis-je obtenir un diagnostic par WhatsApp ou par photo ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Non. WhatsApp peut faciliter l'administratif et certains suivis définis après une consultation. Une photo isolée ne remplace pas l'examen médical.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Comment transmettre un bilan ou une radiologie demandée ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Utilisez le WhatsApp professionnel avec votre numéro de dossier, le document lisible et un message vocal bref. N'envoyez que ce qui a été demandé dans le cadre de votre suivi.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Comment demander une explication après la consultation ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Indiquez votre numéro de dossier et formulez une question précise dans un message vocal bref. Le canal ne garantit pas une réponse immédiate et ne convient pas aux urgences.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Comment confirmer ou reporter un rendez-vous ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Contactez le secrétariat par téléphone ou via le WhatsApp professionnel. Mentionnez votre nom et la date du rendez-vous, sans détailler publiquement votre problème médical.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Comment préparer la consultation d'un enfant ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">Apportez les informations et documents utiles, la liste des traitements et, si besoin, des photos antérieures. Expliquez simplement à l'enfant que le médecin va regarder sa peau, ses cheveux ou ses ongles.</div>
+      </details>
+      <details class="qa">
+        <summary><span class="qmark">?</span>Que faire si mon état s'aggrave rapidement ?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="a">WhatsApp n'est pas un service d'urgence. En cas de signes graves ou d'aggravation rapide, contactez immédiatement les services médicaux d'urgence compétents.</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ══════════ Contact final ══════════ -->
+  <section id="rdv" aria-labelledby="t-rdv">
+    <div class="contact-strip" style="margin-top:26px;">
+      <div class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Rendez-vous et contact administratif"><g stroke="#A28B70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M32,88 C18,74 20,46 38,34 C56,22 84,24 96,38 C108,52 104,76 88,88 C72,100 46,102 32,88 Z" fill="#F1D8AC" stroke="none"/>
+<rect x="64" y="24" width="39" height="33" rx="7" fill="#FFFDF8"/>
+<path d="M72,57 l-3.5,9 10,-9" fill="#FFFDF8"/>
+<path d="M64,33 h39"/>
+<circle cx="73" cy="43" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="83" cy="43" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="93" cy="43" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="73" cy="50" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="83" cy="50" r="1.8" fill="#D8C4A0" stroke="none"/>
+<circle cx="94" cy="50" r="7.5" fill="#FFFDF8"/>
+<path d="M94,46 v4.5 l3,2"/>
+<path d="M37,72 c-5,-6 -5,-13 1,-19 l5,-5 c4,-4 9,-3 11,2 l3,6 c1,3 0,6 -3,8 l-4,3 c3,9 9,14 17,17 l3,-5 c2,-3 5,-4 8,-3 l6,3 c5,2 6,7 2,11 l-5,5 c-3,3 -9,4 -14,2 C56,92 43,83 37,72 Z" fill="#CBD3BA"/>
+<circle cx="30" cy="32" r="2.3" fill="#D8C4A0" stroke="none"/><circle cx="56" cy="102" r="2.1" fill="#EFD3A2" stroke="none"/>
+<g transform="translate(96,102) rotate(-6) scale(-1,1)"><path d="M0,0 C10,-4 20,-8 31,-14" fill="none" stroke="#A8B394" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="8" cy="-3" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(38 8 -3)"/><ellipse cx="15" cy="-5.5" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(33 15 -5.5)"/><ellipse cx="22" cy="-8" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(28 22 -8)"/><ellipse cx="28" cy="-11" rx="4.6" ry="2.2" fill="#B9C4A4" stroke="none" transform="rotate(24 28 -11)"/></g>
+</g></svg></div>
+      <div class="c-body">
+        <p class="sec-kicker">Rendez-vous et contact administratif</p>
+        <h2 id="t-rdv">Prendre rendez-vous au cabinet</h2>
+        <div class="contact-lines">
+          <a class="contact-line" href="tel:+212539320407">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+            <span><small>Secrétariat</small>05 39 32 04 07</span>
+          </a>
+          <a class="contact-line" href="https://wa.me/212639320407" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.8L3 21l1.9-5.2a8.4 8.4 0 1 1 16.1-4.3Z"/><path d="M8.5 9.5c.6 2.7 3.3 5.4 6 6"/></svg>
+            <span><small>WhatsApp professionnel</small>+212 639 32 04 07</span>
+          </a>
+          <span class="contact-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><small>Adresse</small>39 avenue Prince Moulay Abdellah, Tanger</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dr Yassir Chaibi</b> — Dermatologie · 39 avenue Prince Moulay Abdellah, Tanger</div>
+    <div class="fine">Ces informations sont générales et ne remplacent pas une consultation médicale. Les consignes personnalisées du cabinet restent prioritaires.</div>
+  </div>
+</footer>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a678739f98d45ac6',t:'MTc5Njg2NTg4NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a678739f98d45ac6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
