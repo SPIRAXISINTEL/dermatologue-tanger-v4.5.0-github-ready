@@ -1,0 +1,305 @@
+{
+  "method": "Crop original supplied JPEGs; no generative edits; WebP export",
+  "images": [
+    {
+      "source": "esthetique.jpeg",
+      "crop": [
+        48,
+        240,
+        354,
+        530
+      ],
+      "asset": "src/assets/illustration-aesthetic-0.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "76e6aa0bab269c73dc1f8f2399684713a90cc77c3209962ded442c25173abac3"
+    },
+    {
+      "source": "esthetique.jpeg",
+      "crop": [
+        370,
+        240,
+        676,
+        530
+      ],
+      "asset": "src/assets/illustration-aesthetic-1.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "f30bb22708777831ab127dbc05f8adf4b3e31b65f6d24a194d185cb2642f9208"
+    },
+    {
+      "source": "esthetique.jpeg",
+      "crop": [
+        688,
+        240,
+        994,
+        530
+      ],
+      "asset": "src/assets/illustration-aesthetic-2.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "803a4c84a3702750566ca34f978d4075fcf2368639d2ecf7b599c9ec8288dcbf"
+    },
+    {
+      "source": "esthetique.jpeg",
+      "crop": [
+        1008,
+        240,
+        1314,
+        530
+      ],
+      "asset": "src/assets/illustration-aesthetic-3.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "fcb1d135535fc5620e60b3045c240fac043492fc14efdbf8f270fae153967640"
+    },
+    {
+      "source": "laser.jpeg",
+      "crop": [
+        48,
+        240,
+        354,
+        530
+      ],
+      "asset": "src/assets/illustration-laser-0.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "768fe6f0e5f6b8ef1f9069eb6ff567fba69155abd3f61378b0e433dde3eff692"
+    },
+    {
+      "source": "laser.jpeg",
+      "crop": [
+        370,
+        240,
+        676,
+        530
+      ],
+      "asset": "src/assets/illustration-laser-1.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "72f5371c1a5a7cbe60603640f92132d20f56e28d77da3e76884bb4c2407ea2be"
+    },
+    {
+      "source": "laser.jpeg",
+      "crop": [
+        688,
+        240,
+        994,
+        530
+      ],
+      "asset": "src/assets/illustration-laser-2.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "7947ad97ac4498856157c05ca05a27a1b7bc65ec4e495c63da5fd2c1bdddbd8e"
+    },
+    {
+      "source": "laser.jpeg",
+      "crop": [
+        1008,
+        240,
+        1314,
+        530
+      ],
+      "asset": "src/assets/illustration-laser-3.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "59f2bca87dc40ce50572eedb02c642412ee757ffeba6004425f9da789ae877dc"
+    },
+    {
+      "source": "pedo derma.jpeg",
+      "crop": [
+        48,
+        240,
+        354,
+        530
+      ],
+      "asset": "src/assets/illustration-child-0.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "03794b7c4db1f2a52099fe2a4487f8124c779221c5beb840398854e167d39eda"
+    },
+    {
+      "source": "pedo derma.jpeg",
+      "crop": [
+        370,
+        240,
+        676,
+        530
+      ],
+      "asset": "src/assets/illustration-child-1.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "2a559211c6ae73977145b1ac4fc17df5a1eb2e51d33def32f43720b1d51a7156"
+    },
+    {
+      "source": "pedo derma.jpeg",
+      "crop": [
+        688,
+        240,
+        994,
+        530
+      ],
+      "asset": "src/assets/illustration-child-2.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "8768f72f4f8f6a49a07b91ce284702cd287103c3d13b9d43f76a46a6a9f62f1b"
+    },
+    {
+      "source": "pedo derma.jpeg",
+      "crop": [
+        1008,
+        240,
+        1314,
+        530
+      ],
+      "asset": "src/assets/illustration-child-3.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "ded15b00407ab7db916a723637306023c313c19dd535aba7f0c600129ef9fa44"
+    },
+    {
+      "source": "chirurgie.jpeg",
+      "crop": [
+        48,
+        240,
+        354,
+        530
+      ],
+      "asset": "src/assets/illustration-surgery-0.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "cc397b75249cd4dc457f754d261baf40f20bcd7402a1ae70339fcd62aec8f19b"
+    },
+    {
+      "source": "chirurgie.jpeg",
+      "crop": [
+        370,
+        240,
+        676,
+        530
+      ],
+      "asset": "src/assets/illustration-surgery-1.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "c2bd7cc852e89ef3652ba9e96b9bdfad0a5bacb4d20a6d5239731f217ca975a7"
+    },
+    {
+      "source": "chirurgie.jpeg",
+      "crop": [
+        688,
+        240,
+        994,
+        530
+      ],
+      "asset": "src/assets/illustration-surgery-2.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "01f6cbb7a40157d5793a76852e4a1eb2013afd55262c5091adbb9029b969d45d"
+    },
+    {
+      "source": "chirurgie.jpeg",
+      "crop": [
+        1008,
+        240,
+        1314,
+        530
+      ],
+      "asset": "src/assets/illustration-surgery-3.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "c1102f55310e1e93c39d2542dcab592de7eac60031805d2d63b53dc61b6616af"
+    },
+    {
+      "source": "faq contact.jpeg",
+      "crop": [
+        48,
+        240,
+        354,
+        530
+      ],
+      "asset": "src/assets/illustration-faq-0.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "eef69491cc1177301af8d69894ce23eb41c4359cc096ae27f695eb3df5e40281"
+    },
+    {
+      "source": "faq contact.jpeg",
+      "crop": [
+        370,
+        240,
+        676,
+        530
+      ],
+      "asset": "src/assets/illustration-faq-1.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "1cc3e20e68223d1cfe0a49594f193f274d981dda9a9d39aa6c658601b3e11460"
+    },
+    {
+      "source": "faq contact.jpeg",
+      "crop": [
+        688,
+        240,
+        994,
+        530
+      ],
+      "asset": "src/assets/illustration-faq-2.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "0cb7869bd1567f1f9b3368b8efe09374b30001cbf3fb63bd1c3d15cef5361e67"
+    },
+    {
+      "source": "faq contact.jpeg",
+      "crop": [
+        1008,
+        240,
+        1314,
+        530
+      ],
+      "asset": "src/assets/illustration-faq-3.webp",
+      "dimensions": [
+        306,
+        290
+      ],
+      "sha256": "dabdd0257730fc7b7ed6b23dbcb1623330ee904f0e178245f7836ce6130c2e2e"
+    }
+  ]
+}

@@ -51,3 +51,31 @@ html[dir=rtl] .content-page .cards li{text-align:right}
 @media(max-width:900px){.content-page main .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.content-page .contact{gap:35px}}
 @media(max-width:600px){.content-page .floating-header{padding:12px 4%;gap:8px}.content-page main{padding:25px 6vw 45px}.content-page.advice-index main{padding:25px 6vw 45px}.content-page main .cards{grid-template-columns:1fr;gap:34px}.content-page .contact{grid-template-columns:1fr;gap:30px;padding-top:40px;padding-bottom:40px}.content-page .contact .contact-phone{font-size:25px}.content-page footer .footer-top{align-items:flex-start;gap:20px}.content-page footer .legal-links{gap:13px}}
 @media(prefers-reduced-motion:reduce){.content-page main .guide-image-link img{transition:none}}
+
+/* v069 — unified full-width floating bar, matching supplied menu reference. */
+@media(min-width:1360px){
+ .floating-header,.content-page .floating-header{display:flex;flex-wrap:nowrap;gap:10px;margin:15px 12px;padding:11px 15px;width:calc(100% - 24px);height:auto;min-height:70px;background:#fff;border:1px solid #edf0e7;border-radius:999px;box-shadow:0 6px 24px #294b3c09}
+ .floating-header .identity-pill{padding:0;gap:9px;background:transparent;box-shadow:none;border:0;flex-shrink:0}
+ .floating-header .identity-pill>img{width:35px;height:40px}
+ .floating-header .identity-pill strong{font-size:15px;letter-spacing:-.3px}
+ .floating-header .identity-pill small{font-size:6px;letter-spacing:1px;margin-top:5px}
+ .floating-header .navigation-pill{order:0;flex:1;width:auto;min-width:0;flex-wrap:nowrap;gap:0;padding:0;background:transparent;box-shadow:none;border:0;justify-content:center}
+ .floating-header .navigation-pill a,html[dir=rtl] .floating-header .navigation-pill a{padding:10px 7px;font-size:10.5px;gap:5px;white-space:nowrap}
+ .floating-header .navigation-pill a svg{width:17px;height:17px}
+ .floating-header .utilities-pill{margin:0;padding:0;background:transparent;box-shadow:none;border:0;gap:3px;flex-shrink:0}
+ .floating-header .nav-icon{width:25px;height:30px}.floating-header .nav-icon svg{width:18px;height:18px}
+ .floating-header .doctor-access img{width:29px;height:29px}.floating-header .country-button>svg{width:27px;height:27px}
+ .floating-header .social-media-bar{padding-inline-start:4px;margin-inline-start:2px;gap:1px}.floating-header .social-media-bar .social-link,.floating-header .social-media-bar summary{width:25px;height:29px;padding:3px}
+ html[dir=rtl] .floating-header .identity-pill{padding:0}html[dir=rtl] .floating-header .identity-pill strong{font-size:14px}html[dir=rtl] .floating-header .identity-pill small{font-size:7px;letter-spacing:0}
+}
+@media(min-width:601px) and (max-width:1359px){.floating-header,.content-page .floating-header{border-radius:26px;background:#fff;margin:12px;width:calc(100% - 24px);padding:12px 18px;height:auto}.floating-header .navigation-pill{width:100%;order:3;flex-wrap:wrap;justify-content:center;background:transparent;box-shadow:none}.floating-header .identity-pill,.floating-header .utilities-pill{background:transparent;box-shadow:none}}
+@media(max-width:600px){.floating-header,.content-page .floating-header{margin:7px;width:calc(100% - 14px);border-radius:22px;background:#fff;padding:10px 12px;height:auto}.floating-header .identity-pill,.floating-header .utilities-pill{background:transparent;box-shadow:none}}
+
+/* Individual supplied illustrations sit alongside the relevant text, not in a composite banner. */
+.content-page main .section-illustration{float:inline-end;max-width:31%;width:160px;margin:0 0 18px 24px}
+.content-page main .section-illustration img{display:block;width:100%;height:auto;border-radius:12px}
+.content-page main .body{display:flow-root}
+.content-page main .body h2{clear:both}
+.content-page main .body .related-services{clear:both}
+html[dir=rtl] .content-page main .section-illustration{margin:0 24px 18px 0}
+@media(max-width:600px){.content-page main .section-illustration{width:112px;margin:0 0 14px 14px}html[dir=rtl] .content-page main .section-illustration{margin:0 14px 14px 0}}

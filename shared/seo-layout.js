@@ -1,3 +1,4 @@
+import {illustratePage} from './section-illustrations.js';
 import {activeForPage} from './navigation-state.js';
 import {publicChrome} from './public-chrome.generated.js';
 import {articleImages,imageForPath} from './article-images.js';
@@ -128,7 +129,7 @@ export function renderEntry({origin, lang, e, altPaths}) {
     ? `<p class="meta">${esc(t.author)}${e.updated ? ` · <time datetime="${esc(e.updated)}">${t.updated} ${esc(fmtDate(e.updated, L))}</time>` : ''}${e.reviewedAt ? ` · ${t.reviewed} ${esc(fmtDate(e.reviewedAt, L))}` : ''}</p>` : '';
   const sources = e.sources?.length ? `<section><h2>${t.sources}</h2><ul>${e.sources.map(s => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}</li>`).join('')}</ul></section>` : '';
   const related = e.related?.length ? `<section><h2>${t.related}</h2><ul>${e.related.map(r => `<li><a href="${esc(r.path)}">${esc(r.title)}</a></li>`).join('')}</ul></section>` : '';
-  const body = `${crumbHtml(crumbs, t)}<article><h1>${esc(e.title)}</h1>${meta}${articleImages[e.slug]?`<figure class="article-hero"><img src="${articleImages[e.slug]}" alt="${esc(e.title)}" width="1143" height="516" fetchpriority="high" decoding="async"></figure>`:''}<div class="body">${e.html}</div></article>${sources}${related}<div class="cta"><p><strong>${t.book}</strong></p><p><a class="btn" href="tel:${site.phone}">${esc(site.phoneDisplay)}</a> <a href="${homePath(L)}#rendez-vous">${t.book} →</a></p></div><aside class="disc">${t.disclaimer}</aside>`;
+  const body = `${crumbHtml(crumbs, t)}<article><h1>${esc(e.title)}</h1>${meta}${articleImages[e.slug]?`<figure class="article-hero"><img src="${articleImages[e.slug]}" alt="${esc(e.title)}" width="1143" height="516" fetchpriority="high" decoding="async"></figure>`:''}<div class="body">${e.kind==='page'?illustratePage(e.html,e.slug,L):e.html}</div></article>${sources}${related}<div class="cta"><p><strong>${t.book}</strong></p><p><a class="btn" href="tel:${site.phone}">${esc(site.phoneDisplay)}</a> <a href="${homePath(L)}#rendez-vous">${t.book} →</a></p></div><aside class="disc">${t.disclaimer}</aside>`;
   return chrome({origin, lang: L, e, path, alt: altPaths, title, description: e.description, jsonld: ldjson(graph), body, type: e.kind === 'article' ? 'article' : 'website', modified: e.updated});
 }
 

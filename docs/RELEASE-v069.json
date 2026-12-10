@@ -1,0 +1,30 @@
+{
+  "version": "0.6.9",
+  "baseline": "0.6.8",
+  "deployment_performed": false,
+  "dns_changes": false,
+  "remote_database_writes": false,
+  "results": {
+    "unit_tests": 104,
+    "unit_failures": 0,
+    "static_http_pages": 30,
+    "browser_cases": 52,
+    "viewports": [
+      1440,
+      1366,
+      768,
+      390
+    ],
+    "supplied_individual_illustrations": 20,
+    "illustrated_pages_fr_ar": 12,
+    "illustrations_per_target_page": 4,
+    "seo_pages_checked": 38,
+    "sitemap_urls": 32,
+    "seo_blocking_errors": 0,
+    "links": 1359,
+    "unnamed_links": 0,
+    "worker_dry_run": "PASS",
+    "agenda_sqlite": "PASS",
+    "clinical_sqlite": "PASS"
+  }
+}

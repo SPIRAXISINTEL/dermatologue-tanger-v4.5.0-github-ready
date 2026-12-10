@@ -91,3 +91,22 @@ html[dir=rtl] .social-directory-panel{right:auto;left:0}
 [hidden]{display:none!important}.link-context{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 @media(max-width:600px){.nav-popover.language-popover,.nav-popover.info-popover{top:155px}}
+
+/* v069 — unified full-width floating bar, matching supplied menu reference. */
+@media(min-width:1360px){
+ .floating-header,.content-page .floating-header{display:flex;flex-wrap:nowrap;gap:10px;margin:15px 12px;padding:11px 15px;width:calc(100% - 24px);height:auto;min-height:70px;background:#fff;border:1px solid #edf0e7;border-radius:999px;box-shadow:0 6px 24px #294b3c09}
+ .floating-header .identity-pill{padding:0;gap:9px;background:transparent;box-shadow:none;border:0;flex-shrink:0}
+ .floating-header .identity-pill>img{width:35px;height:40px}
+ .floating-header .identity-pill strong{font-size:15px;letter-spacing:-.3px}
+ .floating-header .identity-pill small{font-size:6px;letter-spacing:1px;margin-top:5px}
+ .floating-header .navigation-pill{order:0;flex:1;width:auto;min-width:0;flex-wrap:nowrap;gap:0;padding:0;background:transparent;box-shadow:none;border:0;justify-content:center}
+ .floating-header .navigation-pill a,html[dir=rtl] .floating-header .navigation-pill a{padding:10px 7px;font-size:10.5px;gap:5px;white-space:nowrap}
+ .floating-header .navigation-pill a svg{width:17px;height:17px}
+ .floating-header .utilities-pill{margin:0;padding:0;background:transparent;box-shadow:none;border:0;gap:3px;flex-shrink:0}
+ .floating-header .nav-icon{width:25px;height:30px}.floating-header .nav-icon svg{width:18px;height:18px}
+ .floating-header .doctor-access img{width:29px;height:29px}.floating-header .country-button>svg{width:27px;height:27px}
+ .floating-header .social-media-bar{padding-inline-start:4px;margin-inline-start:2px;gap:1px}.floating-header .social-media-bar .social-link,.floating-header .social-media-bar summary{width:25px;height:29px;padding:3px}
+ html[dir=rtl] .floating-header .identity-pill{padding:0}html[dir=rtl] .floating-header .identity-pill strong{font-size:14px}html[dir=rtl] .floating-header .identity-pill small{font-size:7px;letter-spacing:0}
+}
+@media(min-width:601px) and (max-width:1359px){.floating-header,.content-page .floating-header{border-radius:26px;background:#fff;margin:12px;width:calc(100% - 24px);padding:12px 18px;height:auto}.floating-header .navigation-pill{width:100%;order:3;flex-wrap:wrap;justify-content:center;background:transparent;box-shadow:none}.floating-header .identity-pill,.floating-header .utilities-pill{background:transparent;box-shadow:none}}
+@media(max-width:600px){.floating-header,.content-page .floating-header{margin:7px;width:calc(100% - 14px);border-radius:22px;background:#fff;padding:10px 12px;height:auto}.floating-header .identity-pill,.floating-header .utilities-pill{background:transparent;box-shadow:none}}
