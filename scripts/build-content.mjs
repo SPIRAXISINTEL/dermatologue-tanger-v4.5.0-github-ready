@@ -1,3 +1,4 @@
+import {serviceChapters,splitServiceHtml} from '../shared/service-chapters.js';
 import {serviceReleaseApproved} from '../content/service-release.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -88,6 +89,7 @@ export async function buildContentPages({domain, dist = 'dist', strict = process
     for (const lang of e.langs) {
       const r = bySlug(e, lang);
       await write(entryPath(e, lang), renderEntry({origin: domain, lang, e: {...r, alternateTitle: titleOf(e,lang==='ar'?'fr':'ar'), related: relatedFor(e, lang)}, altPaths: alt}));
+      if(serviceChapters[e.slug])for(const chapter of splitServiceHtml(r.html,e.slug,lang).chapters)await write(entryPath(e,lang)+chapter.id+'/',renderEntry({origin:domain,lang,e:{...r,alternateTitle:titleOf(e,lang==='ar'?'fr':'ar'),related:relatedFor(e,lang)},altPaths:null,popupChapter:chapter}));
     }
     manifest.push({alt, paths: Object.fromEntries(e.langs.map(l => [l, entryPath(e, l)])), lastmod: e.updated});
   }

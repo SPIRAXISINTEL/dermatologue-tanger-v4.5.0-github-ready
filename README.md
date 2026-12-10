@@ -1,3 +1,7 @@
+# v0.7.0 — Grilles et fenêtres de lecture
+
+Voir **LIRE-EN-PREMIER-v070.md** et `docs/*v070*` pour la livraison actuelle. Les rapports v069/v068 sont historiques. Aucun déploiement.
+
 > **Version actuelle 0.6.9 : [LIRE-EN-PREMIER-v069.md](LIRE-EN-PREMIER-v069.md). Menu homogène et illustrations individuelles. Aucun déploiement distant.**
 
 > **Version actuelle : 0.6.8 — Lire [LIRE-EN-PREMIER-v068.md](LIRE-EN-PREMIER-v068.md). Habillage commun, illustrations originales, aucun déploiement distant.**

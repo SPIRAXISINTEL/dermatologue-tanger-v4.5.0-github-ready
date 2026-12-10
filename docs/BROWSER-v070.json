@@ -1,0 +1,394 @@
+{
+  "result": "PASS",
+  "cases": 81,
+  "checks": [
+    {
+      "width": 1440,
+      "lang": "fr",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "fr",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "fr",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "fr",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "slug": "dermatologie-pediatrique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "slug": "lasers-medicaux-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "slug": "chirurgie-dermatologique-tanger",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "slug": "medecine-esthetique-tanger",
+      "result": "PASS"
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "result": "PASS"
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/enfant-peau/",
+      "result": "PASS"
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "result": "PASS"
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "result": "PASS"
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "result": "PASS"
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/questions-parents/",
+      "result": "PASS"
+    },
+    {
+      "path": "/lasers-medicaux-tanger/evaluation-laser/",
+      "result": "PASS"
+    },
+    {
+      "path": "/lasers-medicaux-tanger/epilation-diode/",
+      "result": "PASS"
+    },
+    {
+      "path": "/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "result": "PASS"
+    },
+    {
+      "path": "/lasers-medicaux-tanger/led-medicale/",
+      "result": "PASS"
+    },
+    {
+      "path": "/lasers-medicaux-tanger/parcours-laser/",
+      "result": "PASS"
+    },
+    {
+      "path": "/lasers-medicaux-tanger/questions-laser/",
+      "result": "PASS"
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "result": "PASS"
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "result": "PASS"
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "result": "PASS"
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "result": "PASS"
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "result": "PASS"
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "result": "PASS"
+    },
+    {
+      "path": "/medecine-esthetique-tanger/evaluation-esthetique/",
+      "result": "PASS"
+    },
+    {
+      "path": "/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "result": "PASS"
+    },
+    {
+      "path": "/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "result": "PASS"
+    },
+    {
+      "path": "/medecine-esthetique-tanger/injections-esthetiques/",
+      "result": "PASS"
+    },
+    {
+      "path": "/medecine-esthetique-tanger/parcours-precautions/",
+      "result": "PASS"
+    },
+    {
+      "path": "/medecine-esthetique-tanger/questions-esthetique/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/enfant-peau/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/questions-parents/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/evaluation-laser/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/epilation-diode/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/led-medicale/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/parcours-laser/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/questions-laser/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/evaluation-esthetique/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/injections-esthetiques/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/parcours-precautions/",
+      "result": "PASS"
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/questions-esthetique/",
+      "result": "PASS"
+    },
+    {
+      "javascript": false,
+      "result": "PASS"
+    }
+  ]
+}

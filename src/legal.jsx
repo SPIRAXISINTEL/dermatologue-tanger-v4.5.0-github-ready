@@ -1,3 +1,4 @@
+import {initServicePopups} from './service-popups.js';
 import React from 'react';
 import {hydrateRoot} from 'react-dom/client';
 import SiteHeader from './SiteHeader.jsx';
@@ -5,3 +6,5 @@ import './styles.css';
 const lang=document.documentElement.lang.startsWith('ar')?'ar':'fr';
 const legalPage=location.pathname.replace(/^\/ar\//,'/').replace(/^\//,'').replace(/\.html$/,'');
 hydrateRoot(document.getElementById('legal-menu'),<SiteHeader lang={lang} legalPage={legalPage} alternateTitle={document.getElementById('legal-menu').dataset.alternateTitle||''}/>);
+
+initServicePopups();
