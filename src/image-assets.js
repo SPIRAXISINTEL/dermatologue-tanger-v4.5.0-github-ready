@@ -9,6 +9,7 @@ export const expertise2 = '/img/content/expertise-2.a38a76b2623b.webp';
 export const expertise3 = '/img/content/expertise-3.854108d51eca.webp';
 export const expertise4 = '/img/content/expertise-4.7e106d2ba35b.webp';
 export const expertise5 = '/img/content/expertise-5.951f0b0f18ea.webp';
+export const flowBackground = '/img/content/flow-background.3b5506381d8a.webp';
 export const guide0 = '/img/content/guide-0.929c18c89c72.webp';
 export const guide1 = '/img/content/guide-1.040365907b02.webp';
 export const guide2 = '/img/content/guide-2.40a02748572c.webp';

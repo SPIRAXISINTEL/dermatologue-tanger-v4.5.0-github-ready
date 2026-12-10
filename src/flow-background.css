@@ -1,0 +1,13 @@
+/* Decorative flow layer. The original medical content, portrait and opaque readers remain intact. */
+body.has-flow-background{isolation:isolate;background:#fafbf7}
+#cabinet-flow{position:fixed;inset:0;width:100%;height:100dvh;z-index:-1;pointer-events:none;opacity:.14;contain:strict}
+.has-flow-background #root{background:transparent}
+.has-flow-background.content-page{background:transparent}
+.has-flow-background.content-page #legal-menu{background:transparent}
+.has-flow-background .hero{background:transparent}
+.has-flow-background .hero-copy{background:#fafbf78c;border-radius:18px;padding:18px;margin:-18px}
+.has-flow-background.content-page main{background:#fafbf7c9}
+.flow-pause{position:fixed;inset-inline-end:16px;bottom:16px;z-index:30;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1px solid #ccd4c6;background:#fafbf7f2;color:#244d43;font-size:17px;line-height:1;box-shadow:0 3px 12px #244d4312;cursor:pointer}
+.flow-pause:hover{background:#e9edde}.flow-pause:focus-visible{outline:2px solid #244d43;outline-offset:3px}
+@media(max-width:600px){#cabinet-flow{opacity:.10}.flow-pause{bottom:12px;inset-inline-end:12px}.has-flow-background .hero-copy{padding:12px;margin:-12px}}
+@media print{#cabinet-flow,.flow-pause{display:none!important}.has-flow-background.content-page main{background:white}}

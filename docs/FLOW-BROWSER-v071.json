@@ -1,0 +1,226 @@
+{
+  "result": "PASS",
+  "cases": 37,
+  "checks": [
+    {
+      "width": 1440,
+      "lang": "fr",
+      "path": "/",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "fr",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "fr",
+      "path": "/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "path": "/ar/",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "lang": "ar",
+      "path": "/ar/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "path": "/",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "fr",
+      "path": "/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "path": "/ar/",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "lang": "ar",
+      "path": "/ar/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "fr",
+      "path": "/",
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "fr",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "fr",
+      "path": "/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "ar",
+      "path": "/ar/",
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "ar",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1214,
+      "lang": "ar",
+      "path": "/ar/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "lang": "fr",
+      "path": "/",
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "lang": "fr",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "lang": "fr",
+      "path": "/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "lang": "ar",
+      "path": "/ar/",
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "lang": "ar",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "lang": "ar",
+      "path": "/ar/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "path": "/",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "fr",
+      "path": "/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "path": "/ar/",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "lang": "ar",
+      "path": "/ar/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "path": "/",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "fr",
+      "path": "/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "path": "/ar/",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "lang": "ar",
+      "path": "/ar/mentions-legales.html",
+      "result": "PASS"
+    },
+    {
+      "reducedMotion": "static until explicitly started; stops when preference changes",
+      "result": "PASS"
+    }
+  ]
+}

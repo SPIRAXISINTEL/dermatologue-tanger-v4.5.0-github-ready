@@ -30,6 +30,6 @@ try{
  }
  assert.equal(new Set(results.map(r=>r.sha256)).size,cases.length,'Duplicated response bodies');
  for(const url of ['/inexistant-test-v066/','/ar/inexistant-test-v066/','/dermatologie-pediatrique-tanger/rubrique-inconnue/','/ar/lasers-medicaux-tanger/rubrique-inconnue/'])assert.equal((await fetch(origin+url,{redirect:'manual'})).status,404,'Missing URL must not become homepage');
- fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/STATIC-HTTP-v070.json',JSON.stringify({result:'PASS',method:'HTTP server reads dist files only; byte equality with disk; no application router',missing_urls_status:404,pages:results},null,2)+'\n');
+ fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/STATIC-HTTP-v071.json',JSON.stringify({result:'PASS',method:'HTTP server reads dist files only; byte equality with disk; no application router',missing_urls_status:404,pages:results},null,2)+'\n');
  console.log('PASS static dist HTTP: 78 distinct pages, exact titles/languages/RTL, served bytes match disk; unknown FR/AR paths =404.');
 }finally{await new Promise(resolve=>server.close(resolve));}

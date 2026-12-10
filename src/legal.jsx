@@ -1,3 +1,4 @@
+import {initFlowBackground} from './flow-background.js';
 import {initServicePopups} from './service-popups.js';
 import React from 'react';
 import {hydrateRoot} from 'react-dom/client';
@@ -8,3 +9,5 @@ const legalPage=location.pathname.replace(/^\/ar\//,'/').replace(/^\//,'').repla
 hydrateRoot(document.getElementById('legal-menu'),<SiteHeader lang={lang} legalPage={legalPage} alternateTitle={document.getElementById('legal-menu').dataset.alternateTitle||''}/>);
 
 initServicePopups();
+
+initFlowBackground();

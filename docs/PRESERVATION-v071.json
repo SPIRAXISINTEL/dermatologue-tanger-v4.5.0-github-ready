@@ -1,0 +1,146 @@
+{
+  "result": "PASS",
+  "baseline": "v070",
+  "files": [
+    {
+      "path": "content/pages/contact.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/docteur.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/contact.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/dermatologie-medicale-tanger.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/lasers-medicaux-tanger.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/medecine-esthetique-tanger.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/medecine-esthetique-tanger.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/chirurgie-dermatologique-tanger.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/faq-preparer-consultation.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/faq-preparer-consultation.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/dermatologie-pediatrique-tanger.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/dermatologie-medicale-tanger.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/docteur.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/chirurgie-dermatologique-tanger.ar.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/lasers-medicaux-tanger.fr.html",
+      "identical": true
+    },
+    {
+      "path": "content/pages/dermatologie-pediatrique-tanger.ar.html",
+      "identical": true
+    },
+    {
+      "path": "worker/index.js",
+      "identical": true
+    },
+    {
+      "path": "functions/sitemap.xml.js",
+      "identical": true
+    },
+    {
+      "path": "functions/_middleware.js",
+      "identical": true
+    },
+    {
+      "path": "functions/conseils/[[path]].js",
+      "identical": true
+    },
+    {
+      "path": "functions/_lib/security.js",
+      "identical": true
+    },
+    {
+      "path": "functions/_lib/clinical.js",
+      "identical": true
+    },
+    {
+      "path": "functions/_lib/notifications.js",
+      "identical": true
+    },
+    {
+      "path": "functions/_lib/agenda.js",
+      "identical": true
+    },
+    {
+      "path": "functions/api/[[path]].js",
+      "identical": true
+    },
+    {
+      "path": "functions/ar/conseils/[[path]].js",
+      "identical": true
+    },
+    {
+      "path": "migrations/0004_clinical_workspace.sql",
+      "identical": true
+    },
+    {
+      "path": "migrations/0001_initial.sql",
+      "identical": true
+    },
+    {
+      "path": "migrations/0005_reference_catalogs.sql",
+      "identical": true
+    },
+    {
+      "path": "migrations/0003_appointment_details.sql",
+      "identical": true
+    },
+    {
+      "path": "migrations/0002_agenda.sql",
+      "identical": true
+    },
+    {
+      "path": "wrangler.jsonc",
+      "identical": true
+    },
+    {
+      "path": "shared/service-chapters.js",
+      "identical": true
+    },
+    {
+      "path": "src/service-popups.js",
+      "identical": true
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "identical": true
+    }
+  ]
+}

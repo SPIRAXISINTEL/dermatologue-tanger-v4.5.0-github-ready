@@ -1,3 +1,4 @@
+import {initFlowBackground} from './flow-background.js';
 import {cabinetHome} from '../content/cabinet-release.mjs';
 const homeContent=cabinetHome.fr;
 import {doctor480,doctor768,logo,doctor,guide0,guide1,guide2,guide3,guide4,guide5,expertise0,expertise1,expertise2,expertise3,expertise4,expertise5} from './image-assets.js';
@@ -78,3 +79,5 @@ export function App() {
 if (typeof document !== 'undefined' && !window.__CABINET_MANUAL_MOUNT__) { const root = document.getElementById('root'); const app = <React.StrictMode><App/></React.StrictMode>; if (root.hasChildNodes()) hydrateRoot(root, app); else createRoot(root).render(app); }
 
 export {SiteHeader};
+
+if(typeof document!=='undefined'&&!window.__CABINET_MANUAL_MOUNT__)initFlowBackground();

@@ -1,3 +1,7 @@
+# v0.7.1 — Menu et fond Flow
+
+Voir **LIRE-EN-PREMIER-v071.md** et `docs/*v071*` pour la livraison actuelle. Rapports v070 et antérieurs historiques. Aucun déploiement.
+
 # v0.7.0 — Grilles et fenêtres de lecture
 
 Voir **LIRE-EN-PREMIER-v070.md** et `docs/*v070*` pour la livraison actuelle. Les rapports v069/v068 sont historiques. Aucun déploiement.

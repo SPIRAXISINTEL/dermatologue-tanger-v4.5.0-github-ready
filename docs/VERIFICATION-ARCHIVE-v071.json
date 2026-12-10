@@ -1,0 +1,69 @@
+{
+  "result": "PASS",
+  "scope": "Local final build; not remote deployment",
+  "pages": [
+    {
+      "url": "/dermatologie-medicale-tanger/",
+      "file": "dist/dermatologie-medicale-tanger/index.html",
+      "title": "Dermatologie médicale à Tanger | Dr Yassir Chaibi",
+      "h1": "Dermatologie médicale à Tanger",
+      "main_words": 1124,
+      "sha256": "043dd10da2fa884f51f1686924d2011d4960ccb77bee91f2d69fdad20a2062c2",
+      "canonical": "https://dermatologue-tanger.com/dermatologie-medicale-tanger/"
+    },
+    {
+      "url": "/chirurgie-dermatologique-tanger/",
+      "file": "dist/chirurgie-dermatologique-tanger/index.html",
+      "title": "Chirurgie dermatologique à Tanger | Dr Yassir Chaibi",
+      "h1": "Chirurgie dermatologique à Tanger",
+      "main_words": 1148,
+      "sha256": "56ff12dcb5136d9637450521a31a6b0d2f43608fcb94c577fb05b40efeca7504",
+      "canonical": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/"
+    },
+    {
+      "url": "/medecine-esthetique-tanger/",
+      "file": "dist/medecine-esthetique-tanger/index.html",
+      "title": "Médecine esthétique à Tanger | Dr Yassir Chaibi",
+      "h1": "Médecine esthétique à Tanger : une approche médicale et personnalisée",
+      "main_words": 1505,
+      "sha256": "31a809fc41acd2de3b51f97cec1d7e3d7a86e53e5531623e38e075e9143248a5",
+      "canonical": "https://dermatologue-tanger.com/medecine-esthetique-tanger/"
+    },
+    {
+      "url": "/ar/dermatologie-medicale-tanger/",
+      "file": "dist/ar/dermatologie-medicale-tanger/index.html",
+      "title": "طب الأمراض الجلدية بطنجة | الدكتور ياسر الشعيبي",
+      "h1": "استشارات الأمراض الجلدية بطنجة",
+      "main_words": 943,
+      "sha256": "7cf5ba846fa1ac51bc70bbcb3d29ff778f91bd93fd89a2b21dbeab91762c74ad",
+      "canonical": "https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/"
+    },
+    {
+      "url": "/ar/chirurgie-dermatologique-tanger/",
+      "file": "dist/ar/chirurgie-dermatologique-tanger/index.html",
+      "title": "الجراحة الجلدية بطنجة | د. ياسر الشعيبي",
+      "h1": "الجراحة الجلدية بطنجة",
+      "main_words": 930,
+      "sha256": "f41ec829dc1af766ba7d912ff9915e4bf7538c361592d190186b27d76d1c8b8a",
+      "canonical": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/"
+    },
+    {
+      "url": "/ar/medecine-esthetique-tanger/",
+      "file": "dist/ar/medecine-esthetique-tanger/index.html",
+      "title": "الطب التجميلي بطنجة | د. ياسر الشعيبي",
+      "h1": "الطب التجميلي بطنجة: مقاربة طبية وشخصية",
+      "main_words": 1023,
+      "sha256": "162eae8799fdeed99f11ecd13e39818ae8205ae5dd91cf1f1be147ffd2d29bdb",
+      "canonical": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/"
+    },
+    {
+      "url": "/ar/conseils/",
+      "file": "dist/ar/conseils/index.html",
+      "title": "نصائح للعناية بالبشرة | عيادة الدكتور ياسر الشعيبي",
+      "h1": "نصائح للعناية بالبشرة",
+      "main_words": 851,
+      "sha256": "1fe20d7c190022506cde48fecb044ce03830372634a117486101dd8bb81f4993",
+      "canonical": "https://dermatologue-tanger.com/ar/conseils/"
+    }
+  ]
+}
