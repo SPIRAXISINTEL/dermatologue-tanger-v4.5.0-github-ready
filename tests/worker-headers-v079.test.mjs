@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+test('Cloudflare generated asset header rules remain below 100',()=>{const h=fs.readFileSync('dist/_headers','utf8');const rules=h.split(/\r?\n/).filter(l=>l.startsWith('/'));assert.ok(rules.length<=100,`Cloudflare limit exceeded: ${rules.length}`);assert.ok(h.includes('X-Content-Type-Options: nosniff'));assert.ok(h.includes('X-Robots-Tag: noindex'));});

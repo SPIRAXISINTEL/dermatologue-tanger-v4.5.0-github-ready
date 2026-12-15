@@ -1,0 +1,7 @@
+
+> dr-chaibi-site@0.7.9 seo:check
+> node scripts/seo-check.mjs
+
+Sitemap : 82 adresses (hors articles D1).
+88 pages contrôlées.
+✓ Aucun problème bloquant.

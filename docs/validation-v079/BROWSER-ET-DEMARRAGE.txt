@@ -1,0 +1,3 @@
+PASS: Wrangler startup parsed 89 valid header rules; no rule-limit warning.
+PASS: 96 service popup scenarios and 32 menu destinations via actual local Worker.
+PASS: 4 full UI form flows with mocked API/Turnstile, no real submission.

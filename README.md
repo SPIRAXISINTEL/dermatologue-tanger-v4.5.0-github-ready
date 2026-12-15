@@ -1,3 +1,7 @@
+# Livraison courante : v0.7.9 — Worker testé en HTTP local
+
+Commencer par **LIRE-AVANT-DEPLOIEMENT-v079.md**. Les notes suivantes sont historiques.
+
 # Livraison courante : v0.7.8
 
 Lire **LIRE-AVANT-DEPLOIEMENT-v078.md** en priorité. Les notes ci-dessous sont historiques.

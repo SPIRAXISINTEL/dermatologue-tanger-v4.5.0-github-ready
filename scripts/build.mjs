@@ -97,7 +97,7 @@ for(const file of await htmlFiles('dist')){
  const policy=await scriptHashPolicy(html);
  if(!policy.includes("'sha256-"))continue;
  const relative='/'+path.relative('dist',file).split(path.sep).join('/');
- const routes=relative.endsWith('/index.html')?[relative,relative.slice(0,-10)]:[relative];
+ const routes=relative.endsWith('/index.html')?[relative.slice(0,-10)]:[relative];
  for(const route of routes)hashRules+=route+'\n  Content-Security-Policy-Report-Only: '+policy+'\n';
 }
 await fs.appendFile('dist/_headers',hashRules);
