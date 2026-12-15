@@ -15,7 +15,7 @@ export async function finalizeReaders(domain){
   const oldH1=html.match(/<h1[^>]*>[\s\S]*?<\/h1>/)?.[0]||'<h1>'+esc(e.title)+'</h1>';
   html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,'<main><article>'+(isSurveillance?'<h1>'+esc(e.title)+'</h1>':oldH1)+'<div class="body">'+e.body+'</div></article><aside class="disc">'+(e.lang==='ar'?'هذه المعلومات العامة لا تغني عن الاستشارة الطبية.':'Ces informations générales ne remplacent pas une consultation médicale.')+'</aside></main>');
   if(isSurveillance){
-   html=html.replace(/<title>[\s\S]*?<\/title>/,'<title>'+esc(e.title)+' | Dr Yassir Chaibi</title>');
+   html=html.replace(/<title>[\s\S]*?<\/title>/,'<title>'+esc(e.title)+' | '+(e.lang==='ar'?'د. ياسر شعيبي':'Dr Yassir Chaibi')+'</title>');
    const description=e.lang==='ar'?'معلومات حول مراقبة الشامات والآفات الجلدية ومتى تستشيرون طبيب الجلد، مع د. ياسر شعيبي بطنجة.':'Surveillance des grains de beauté et lésions cutanées : repères pour préparer votre consultation avec le Dr Yassir Chaibi à Tanger.';
    html=html.replace(/<meta name="description" content="[^"]*"\s*\/?\s*>/,'<meta name="description" content="'+esc(description)+'">');
    html=html.replace(/<link rel="canonical" href="[^"]*"\s*\/?\s*>/,'<link rel="canonical" href="'+domain+url+'">');

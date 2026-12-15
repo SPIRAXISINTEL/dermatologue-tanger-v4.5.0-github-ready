@@ -1,3 +1,7 @@
+# Livraison courante : v0.7.8
+
+Lire **LIRE-AVANT-DEPLOIEMENT-v078.md** en priorité. Les notes ci-dessous sont historiques.
+
 # v0.7.7 — même UX Conseils en FR et AR
 
 Correction de `/ar/conseils/` : même structure de gabarit que `/conseils/` — fil d’Ariane, titre, courte introduction, six cartes illustrées, avertissement. Plus de long article avant la grille arabe. RTL et traductions conservés ; liens, routes autonomes, canonical/hreflang et lecture en popup inchangés. Le texte long reste dans les sources éditoriales, sans être injecté dans l’index.

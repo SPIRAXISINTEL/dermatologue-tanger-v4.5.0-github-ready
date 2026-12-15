@@ -1,0 +1,11 @@
+
+> dr-chaibi-site@0.7.8 check:deployment
+> node scripts/check-deployment.mjs
+
+PASS local configuration: Worker name, D1 UUID and asset binding.
+No account access: database ownership, migration state, secrets and production activation remain to be checked in Cloudflare.
+BOOKING_ENABLED=false
+AGENDA_ENABLED=true
+LEGAL_READY=false
+PUBLIC_BOOKING_REVIEWED=false
+Secrets required: TURNSTILE_SECRET_KEY, RATE_LIMIT_SALT. Public variable required: TURNSTILE_SITE_KEY. No secret values are printed.

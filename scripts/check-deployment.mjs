@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const w=JSON.parse(fs.readFileSync('wrangler.jsonc','utf8'));
+assert.equal(w.name,'dermatologue-tanger-v4-5-0-github-ready','Worker name does not match Cloudflare CI');
+assert.match(w.d1_databases?.find(x=>x.binding==='DB')?.database_id||'',/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i,'D1 UUID missing');
+assert.equal(w.assets.binding,'ASSETS');
+console.log('PASS local configuration: Worker name, D1 UUID and asset binding.');
+console.log('No account access: database ownership, migration state, secrets and production activation remain to be checked in Cloudflare.');
+for(const k of ['BOOKING_ENABLED','AGENDA_ENABLED','LEGAL_READY','PUBLIC_BOOKING_REVIEWED'])console.log(k+'='+w.vars[k]);
+console.log('Secrets required: TURNSTILE_SECRET_KEY, RATE_LIMIT_SALT. Public variable required: TURNSTILE_SITE_KEY. No secret values are printed.');

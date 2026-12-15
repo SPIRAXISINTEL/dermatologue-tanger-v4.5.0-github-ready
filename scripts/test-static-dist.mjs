@@ -23,7 +23,7 @@ try{
   const r=await fetch(origin+url,{redirect:'manual'});assert.equal(r.status,200,url);const bytes=Buffer.from(await r.arrayBuffer());const html=bytes.toString('utf8');
   assert.equal(html.match(/<title>(.*?)<\/title>/s)?.[1],title.replaceAll('&','&amp;').replaceAll("'",'&#39;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),url+' wrong title');assert.ok(html.includes('lang="'+lang+'"'),url+' wrong language');
   if(lang==='ar-MA')assert.ok(html.includes('dir="rtl"'),url+' not RTL');
-  if(noindex){assert.match(html,/<meta name="robots" content="noindex, follow">/);assert.ok(!/rel="canonical"/.test(html));assert.equal((html.match(/data-chapter="[^"]+"[^>]* open>/g)||[]).length,1);}
+  if(noindex){assert.ok(!/<meta name="robots"[^>]*noindex/.test(html));assert.ok(html.includes('rel="canonical" href="https://dermatologue-tanger.com'+url+'"'));assert.equal((html.match(/data-chapter="[^"]+"[^>]* open>/g)||[]).length,1);}
   const disk=fs.readFileSync(path.join(root,url,'index.html'));assert.equal(sha(bytes),sha(disk),url+' served different file');
   const h1s=[...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)];assert.equal(h1s.length,1,url+' H1 count');
   results.push({url,status:r.status,title,lang,h1:h1s[0][1].replace(/<[^>]+>/g,''),sha256:sha(bytes)});

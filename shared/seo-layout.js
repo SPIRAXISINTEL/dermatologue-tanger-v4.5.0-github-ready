@@ -116,6 +116,7 @@ const crumbHtml = (items, t) => `<nav class="crumbs" aria-label="${esc(t.crumbs)
 export function renderEntry({origin, lang, e, altPaths, popupChapter=null}) {
   const L = lang === 'ar' ? 'ar' : 'fr', t = strings(L), basePath=entryPath(e,L), path=popupChapter?basePath+popupChapter.id+'/':basePath, url = origin + path;
   const title = popupChapter?popupChapter[L]+' | '+site.name[L]:e.seoTitle || `${e.title} | ${site.name[L]}, ${L === 'ar' ? 'طنجة' : 'Tanger'}`;
+  if(popupChapter)e={...e,title:popupChapter[L],description:popupChapter.body.replace(/<[^>]*>/g,' ').replace(/&#(?:x([0-9a-f]+)|(\d+));/gi,(_,h,d)=>String.fromCodePoint(parseInt(h||d,h?16:10))).replace(/&(?:amp|quot|apos|lt|gt);/g,' ').replace(/\s+/g,' ').trim().slice(0,125)};
   const crumbs = [[t.home, homePath(L)], ...(e.kind === 'article' ? [[t.advice, indexPath(L)]] : []), [e.title, path]];
   const page = {
     '@type': e.schemaType ? e.schemaType : ['Article', 'MedicalWebPage'], '@id': url + '#webpage', url, name: e.title, headline: e.title, description: e.description,
@@ -134,8 +135,8 @@ export function renderEntry({origin, lang, e, altPaths, popupChapter=null}) {
   const practical=e.kind==='page'&&practicalSlugs.includes(e.slug);
   const illustrated=practical?renderPracticalPage(e.html,e.slug,L):e.kind==='page'?illustratePage(e.html,e.slug,L):e.html;
   const service=e.kind==='page'&&serviceChapters[e.slug]?splitServiceHtml(illustrated,e.slug,L):null;
-  const body = `${crumbHtml(crumbs, t)}<article><h1>${esc(e.title)}</h1>${meta}${articleImages[e.slug]?`<figure class="article-hero"><img src="${articleImages[e.slug]}" alt="${esc(e.title)}" width="1143" height="516" fetchpriority="high" decoding="async"></figure>`:''}<div class="body">${service?renderServiceHub({service,slug:e.slug,lang:L,title:e.seoTitle||`${e.title} | ${site.name[L]}`,selected:popupChapter?.id||''}):illustrated}</div></article>${sources}${related}<div class="cta"><p><strong>${t.book}</strong></p><p><a class="btn" href="tel:${site.phone}">${esc(site.phoneDisplay)}</a> <a href="${homePath(L)}#rendez-vous">${t.book} →</a></p></div><aside class="disc">${t.disclaimer}</aside>`;
-  return chrome({origin, lang: L, e, path, alt: altPaths, title, description: e.description, jsonld: popupChapter?'':ldjson(graph), body, noindex:!!popupChapter, serviceHub:!!service, practical, type: e.kind === 'article' ? 'article' : 'website', modified: e.updated});
+  const body = `${crumbHtml(crumbs, t)}<article><h1>${esc(e.title)}</h1>${meta}${articleImages[e.slug]?`<figure class="article-hero"><img src="${articleImages[e.slug]}" alt="${esc(e.title)}" width="1143" height="516" fetchpriority="high" decoding="async"></figure>`:''}<div class="body">${service?renderServiceHub({service:popupChapter?{...service,intro:'',tail:''}:service,slug:e.slug,lang:L,title:e.seoTitle||`${e.title} | ${site.name[L]}`,selected:popupChapter?.id||''}):illustrated}</div></article>${sources}${related}<div class="cta"><p><strong>${t.book}</strong></p><p><a class="btn" href="tel:${site.phone}">${esc(site.phoneDisplay)}</a> <a href="${homePath(L)}#rendez-vous">${t.book} →</a></p></div><aside class="disc">${t.disclaimer}</aside>`;
+  return chrome({origin, lang: L, e, path, alt: altPaths, title, description: e.description, jsonld: ldjson(graph), body, noindex:false, serviceHub:!!service, practical, type: e.kind === 'article' ? 'article' : 'website', modified: e.updated});
 }
 
 /** Page /conseils/ (et /ar/conseils/) : liste des articles publiés. */

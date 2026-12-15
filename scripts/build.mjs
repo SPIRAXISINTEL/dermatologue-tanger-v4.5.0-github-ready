@@ -79,6 +79,9 @@ await fs.writeFile('dist/robots.txt',`User-agent: *\nContent-Signal: search=yes,
 console.log('Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.');
 
 await (await import('./finalize-v074.mjs')).finalizeReaders(domain);
+// Use the finalized manifest for the downloadable static sitemap as well as the Worker.
+const sitemapResponse=await (await import('../functions/sitemap.xml.js')).onRequestGet({request:new Request(domain+'/sitemap.xml'),env:{SITE_URL:domain,ASSETS:{fetch:async()=>new Response(await fs.readFile('dist/seo-manifest.json','utf8'),{headers:{'Content-Type':'application/json'}})}}});
+await fs.writeFile('dist/sitemap.xml',await sitemapResponse.text());
 
 // Exact hashes after prerender, legal injection and content generation.
 async function htmlFiles(dir){let out=[];for(const entry of await fs.readdir(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())out.push(...await htmlFiles(p));else if(p.endsWith('.html'))out.push(p);}return out;}

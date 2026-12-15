@@ -1,0 +1,14 @@
+# Résultats v0.7.8
+- Build production et vérification HTML finale : PASS.
+- 125 tests Node : PASS.
+- 88 pages contrôlées SEO, 82 URL dans le sitemap : aucun problème bloquant.
+- 48 chapitres publics FR/AR : canonical propre, indexable, hreflang, JSON-LD, sitemap.
+- HTTP statique : 78 pages distinctes ; inconnues = 404.
+- Worker dry-run : PASS ; aucune publication distante.
+- 96 scénarios popups de services FR/AR, ordinateur/mobile : PASS.
+- 32 destinations menu FR/AR, ordinateur/mobile : PASS.
+- 4 parcours complets du formulaire avec API et Turnstile simulés : PASS ; aucun envoi réel.
+- Menu accueil/interne : mêmes dimensions calculées FR/AR à 1440 px.
+- Chapitre FR/AR lisible sans JS : PASS.
+- Vérification D1 : UUID local renseigné ; existence, permissions et migrations distantes NON vérifiées.
+- Relecture médicale et validation juridique NON attestées.

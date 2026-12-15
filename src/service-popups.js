@@ -1,6 +1,7 @@
 // Progressive enhancement: real links and prerendered direct routes work without JavaScript.
 export function initServicePopups(){
  const hub=document.querySelector('[data-service-hub]');if(!hub||hub.dataset.enhanced)return;hub.dataset.enhanced='true';
+ for(const t of hub.querySelectorAll('template[data-chapter-template]'))t.replaceWith(t.content.cloneNode(true));
  const dialogs=[...hub.querySelectorAll('dialog[data-chapter]')],base=hub.dataset.base,hubTitle=hub.dataset.hubTitle;
  let active=null,returnFocus=null,originalOverflow='',timer=null;
  const dialogForPath=()=>dialogs.find(d=>new URL(d.dataset.url,location.origin).pathname===location.pathname);
