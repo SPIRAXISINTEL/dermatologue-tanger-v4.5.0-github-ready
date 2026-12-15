@@ -7,7 +7,8 @@ export async function finalizeReaders(domain){
  for(const [url,e] of Object.entries(readers)){
   const isSurveillance=url.includes('/surveillance-grains-de-beaute/');
   // Existing independent pages and their metadata remain in place. New PDF prose is also served without JS.
-  const usePdf=e.lang==='fr'&&e.source?.startsWith('PDF fourni');
+  // Keep service chapter hubs intact: only medical (no chapter hub) uses a full-page PDF replacement.
+  const usePdf=e.lang==='fr'&&url==='/dermatologie-medicale-tanger/'&&e.source?.startsWith('PDF fourni');
   if(!isSurveillance&&!usePdf)continue;
   const base=e.lang==='ar'?'/ar/dermatologie-medicale-tanger/':'/dermatologie-medicale-tanger/';
   const dest=path.join('dist',url,'index.html');let html=await fs.readFile(path.join('dist',isSurveillance?base:url,'index.html'),'utf8');

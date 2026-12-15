@@ -1,11 +1,11 @@
 
-> dr-chaibi-site@0.7.5 check:worker
+> dr-chaibi-site@0.7.6 check:worker
 > wrangler deploy --dry-run --outdir .worker-check
 
 
  ⛅️ wrangler 4.170.0 (update available 4.173.1)
 ───────────────────────────────────────────────
-✨ Read 240 files from the assets directory /home/user/dr-chaibi-v075-form-menu/dist
+✨ Read 240 files from the assets directory /home/user/dr-chaibi-v076-service-cards/dist
 Total Upload: 269.43 KiB / gzip: 64.06 KiB
 Your Worker has access to the following bindings:
 Binding                                                              Resource                  

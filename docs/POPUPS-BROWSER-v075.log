@@ -1,1 +1,0 @@
-PASS: 48 popup scenarios FR/AR desktop/mobile; native paths; Escape restores hub; footer logo absent/header logo retained; sticky navigation; no overflow or JS errors. Three standalone routes verified without JS.

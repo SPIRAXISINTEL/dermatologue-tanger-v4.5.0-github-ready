@@ -1,4 +1,13 @@
-# Dr Yassir Chaibi — v0.7.5
+# Correction v0.7.6 — cartes de rubriques et publications retirées
+
+- Pédia-dermato, Lasers, Esthétique : introduction + six cartes illustrées, à l’identique du fonctionnement de Chirurgie, FR/AR.
+- Chaque carte ouvre son article dans un popup accessible ; href et route autonome conservés pour accès direct et SEO.
+- Correction : la finalisation du build ne remplace plus ces trois grilles par un bloc de texte intégral. Les textes PDF des fenêtres d’accueil restent conservés ; les cartes internes utilisent les chapitres médicaux existants.
+- Suppression de la section dynamique « ARTICLES VALIDÉS — Les publications du cabinet » sur les accueils FR/AR. Les six conseils, leurs pages et les articles administrables ne sont pas supprimés.
+- Menu/ancres v0.7.5, formulaire complet visible, logo du footer retiré et protections d’activation conservés.
+- Aucun déploiement. Lire les conditions d’activation du formulaire ci-dessous.
+
+# Dr Yassir Chaibi — v0.7.6
 
 Sources Git + build Cloudflare Workers / Static Assets / D1. Aucun déploiement, push Git, changement DNS ou migration distante effectué pour cette livraison.
 
@@ -13,7 +22,7 @@ Sources Git + build Cloudflare Workers / Static Assets / D1. Aucun déploiement,
 - Texte public français des quatre chapitres du PDF intégré (médical, pédiatrique, lasers, esthétique). Notes d’agence exclues des lecteurs. Arabe existant conservé pour relecture ; chirurgie et surveillance issus du contenu existant. Cette intégration ne constitue pas une validation médicale.
 - FAQ et Contact à onglets conservés ; logo du footer supprimé.
 
-## Formulaire réel restauré — v0.7.5
+## Formulaire réel restauré — v0.7.6
 
 Le formulaire complet FR/AR est maintenant **visible dans le site généré**, avec nom, téléphone, email, motif, message facultatif, créneau et vérification. Il ne disparaît plus lorsque le service est inactif : un avis explique le statut et l’envoi reste bloqué.
 
@@ -21,7 +30,7 @@ Les API existantes d’agenda et d’enregistrement D1 sont reconnectées dans l
 
 **Activation distante non effectuée.** Pour accepter des demandes réelles, les conditions suivantes sont toutes nécessaires : DB correctement liée/migrée, `BOOKING_ENABLED=true`, `AGENDA_ENABLED=true`, `LEGAL_READY=true`, **`PUBLIC_BOOKING_REVIEWED=true`**, clés Turnstile réelles et `RATE_LIMIT_SALT` secret. Le nouveau flag reste false dans le ZIP : il empêche qu’une ancienne configuration active la collecte par inadvertance. La validation juridique/médicale, les accès, les règles de conservation et le domaine Turnstile doivent être vérifiés avant cette bascule. Le simple fait de copier le ZIP ne suffit pas à activer la collecte.
 
-`validation/Validation-Finale-Sans-Logo-Footer.html` conserve l’aperçu autonome de comparaison, avec formulaire de démonstration sans envoi. Ce fichier n’est pas le site de production et n’est pas déployé dans dist.
+`validation/Validation-v076-Cartes-Rubriques.html` conserve l’aperçu autonome de comparaison, avec formulaire de démonstration sans envoi. Ce fichier n’est pas le site de production et n’est pas déployé dans dist.
 
 ## Menu et ancres corrigés
 
@@ -52,7 +61,7 @@ Le ZIP ne contient ni `.git`, ni `node_modules`, ni credentials. `.gitignore` ex
 ```sh
 git init
 git add .
-git commit -m "Release v0.7.5 — popups, SEO, sticky menu, footer"
+git commit -m "Release v0.7.6 — popups, SEO, sticky menu, footer"
 # Ajouter ensuite votre propre URL de dépôt : git remote add origin ...
 # Puis pousser vers la branche souhaitée.
 ```

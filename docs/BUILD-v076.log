@@ -1,10 +1,10 @@
 
-> dr-chaibi-site@0.7.5 build:production
+> dr-chaibi-site@0.7.6 build:production
 > SITE_URL=https://dermatologue-tanger.com node scripts/build.mjs && node scripts/verify-release.mjs
 
 vite v6.4.6 building for production...
 transforming...
-✓ 1905 modules transformed.
+✓ 1904 modules transformed.
 rendering chunks...
 computing gzip size...
 dist/legal-shell.html                           0.45 kB │ gzip:   0.26 kB
@@ -17,10 +17,10 @@ dist/assets/appointment-fields-ChylAEPP.js      1.78 kB │ gzip:   1.02 kB
 dist/assets/insurance-pdf-Cy4cJvXw.js           3.51 kB │ gzip:   1.89 kB
 dist/assets/clinical-pdf-BQAB-Y2l.js            3.81 kB │ gzip:   2.00 kB
 dist/assets/legal-CLQSYsCf.js                   4.64 kB │ gzip:   1.89 kB
-dist/assets/main-XTK3erIO.js                   13.40 kB │ gzip:   4.57 kB
-dist/assets/arabic-DDh8hyXI.js                 14.82 kB │ gzip:   4.77 kB
+dist/assets/main-BEEXLLpK.js                   13.37 kB │ gzip:   4.56 kB
+dist/assets/arabic-OnusBj1d.js                 14.79 kB │ gzip:   4.76 kB
 dist/assets/admin-Do7Gln2U.js                  46.15 kB │ gzip:  13.99 kB
-dist/assets/PublishedArticles-LU5a4gI1.js      63.03 kB │ gzip:  19.87 kB
+dist/assets/AppointmentRequest-Cfpe0CE6.js     62.10 kB │ gzip:  19.56 kB
 dist/assets/SiteHeader-CRdRF14r.js            173.08 kB │ gzip:  50.10 kB
 dist/assets/client-C-Vm6rwM.js                226.40 kB │ gzip:  70.34 kB
 dist/assets/JsBarcode-wF8oyTK7.js           1,217.10 kB │ gzip: 523.28 kB
@@ -29,19 +29,19 @@ dist/assets/JsBarcode-wF8oyTK7.js           1,217.10 kB │ gzip: 523.28 kB
 - Using dynamic import() to code-split the application
 - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 5.22s
+✓ built in 4.49s
 vite v6.4.6 building SSR bundle for production...
 transforming...
-✓ 22 modules transformed.
+✓ 21 modules transformed.
 rendering chunks...
-.prerender/fr/main.js  251.98 kB
-✓ built in 213ms
+.prerender/fr/main.js  250.44 kB
+✓ built in 319ms
 vite v6.4.6 building SSR bundle for production...
 transforming...
-✓ 22 modules transformed.
+✓ 21 modules transformed.
 rendering chunks...
-.prerender/ar/main-ar.js  258.12 kB
-✓ built in 188ms
+.prerender/ar/main-ar.js  256.58 kB
+✓ built in 171ms
 SEO ⚠ article/acne-adulte: pas de date de relecture du docteur (reviewedBy non publié)
 SEO ⚠ article/acne-adulte: aucune source médicale
 SEO ⚠ article/chute-de-cheveux: pas de date de relecture du docteur (reviewedBy non publié)
