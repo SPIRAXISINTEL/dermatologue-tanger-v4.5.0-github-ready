@@ -13,13 +13,13 @@ const guide = (key, o) => ({kind: 'article', source: 'guide', key, slug: guideSl
 export const entries = [
   guide('acne', {related: ['cicatrices-acne', 'preparer-rendez-vous-dermatologue'],
     fr: {category: 'Acné', description: 'Acné, rosacée, marques : ce que permet la consultation de dermatologie à Tanger, ce qu’il faut apporter et les soins à discuter.'},
-    ar: {category: 'حب الشباب', description: 'حب الشباب والوردية وآثارهما: ما تتيحه استشارة طب الجلد في طنجة مع الدكتور ياسر الشعيبي، وما ينبغي إحضاره إلى الموعد.'}}),
+    ar: {category: 'حب الشباب', description: 'حب الشباب والوردية وآثارهما: ما تتيحه استشارة طب الجلد في طنجة مع د. ياسر شعيبي، وما ينبغي إحضاره إلى الموعد.'}}),
   guide('cheveux', {related: ['preparer-rendez-vous-dermatologue'],
     fr: {category: 'Cheveux', description: 'Chute diffuse, par plaques, pellicules : les situations où consulter un dermatologue à Tanger et comment la cause est recherchée.'},
     ar: {category: 'الشعر', description: 'تساقط الشعر المنتشر أو بالبقع والقشرة: متى تستشيرون طبيب الجلد بطنجة، وكيف يُبحث عن السبب خلال الفحص.'}}),
   guide('taches', {related: ['protection-solaire', 'preparer-rendez-vous-dermatologue'],
     fr: {seoTitle: 'Taches pigmentaires | Dr Yassir Chaibi, Tanger', title: 'Taches pigmentaires : comprendre sa peau', category: 'Pigmentation', description: 'Mélasma, vitiligo et autres troubles de la pigmentation : pourquoi le diagnostic précède tout traitement, chez le dermatologue à Tanger.'},
-    ar: {title: 'البقع الصبغية وتغيرات لون البشرة', category: 'التصبغ', description: 'الكلف والبهاق وسائر اضطرابات التصبغ: لماذا يسبق التشخيصُ أي علاج، مع الدكتور ياسر الشعيبي طبيب الجلد بطنجة.'}}),
+    ar: {title: 'البقع الصبغية وتغيرات لون البشرة', category: 'التصبغ', description: 'الكلف والبهاق وسائر اضطرابات التصبغ: لماذا يسبق التشخيصُ أي علاج، مع د. ياسر شعيبي طبيب الجلد بطنجة.'}}),
   guide('soleil', {related: ['taches-pigmentaires', 'preparer-rendez-vous-dermatologue'],
     fr: {category: 'Prévention', description: 'Soleil et peau : repères pour comprendre les situations où le soleil intervient et adapter votre protection avec votre dermatologue à Tanger.'},
     ar: {title: 'الشمس وحماية البشرة في الحياة اليومية', category: 'الوقاية', description: 'الشمس والبشرة: معالم لفهم الحالات التي تتدخل فيها الشمس وكيفية تكييف الوقاية مع طبيب الجلد بطنجة.'}}),
@@ -39,19 +39,19 @@ export const entries = [
   ...[
     ['docteur', 'ProfilePage',
       {title: 'Votre dermatologue à Tanger', description: 'Présentation du Dr Yassir Chaibi, dermatologue à Tanger : domaines de consultation, langues parlées, adresse et horaires du cabinet.'},
-      {seoTitle: 'الدكتور ياسر الشعيبي | طبيب الجلد بطنجة', title: 'الدكتور ياسر الشعيبي، طبيب الجلد بطنجة', description: 'تعريف بالدكتور ياسر الشعيبي، طبيب الأمراض الجلدية بطنجة: مجالات الاستشارة واللغات وعنوان العيادة وأوقات العمل.'}],
+      {seoTitle: 'د. ياسر شعيبي | طبيب الجلد بطنجة', title: 'د. ياسر شعيبي، طبيب الجلد بطنجة', description: 'تعريف بد. ياسر شعيبي، طبيب الأمراض الجلدية بطنجة: مجالات الاستشارة واللغات وعنوان العيادة وأوقات العمل.'}],
     ['contact', 'ContactPage',
       {title: 'Contact et horaires du cabinet', description: 'Adresse, téléphone, WhatsApp et horaires du cabinet du Dr Yassir Chaibi, dermatologue au 39 avenue Prince Moulay Abdellah, Tanger.'},
-      {title: 'الاتصال وأوقات العمل', description: 'عنوان وهاتف وواتساب وأوقات عمل عيادة الدكتور ياسر الشعيبي، طبيب الجلد في 39 شارع الأمير مولاي عبد الله بطنجة.'}],
+      {title: 'الاتصال وأوقات العمل', description: 'عنوان وهاتف وواتساب وأوقات عمل عيادة د. ياسر شعيبي، طبيب الجلد في 39 شارع الأمير مولاي عبد الله بطنجة.'}],
     ['dermatologie-medicale-tanger', 'MedicalWebPage',
       {title: 'Dermatologie médicale à Tanger', description: 'Acné, eczéma, psoriasis, cheveux, taches, grains de beauté : consultation de dermatologie médicale chez le Dr Yassir Chaibi à Tanger.'},
-      {title: 'طب الجلد بطنجة: البشرة والشعر والأظافر', description: 'حب الشباب والإكزيما والصدفية والشعر والبقع والشامات: استشارة في طب الجلد عند الدكتور ياسر الشعيبي بطنجة.'}],
+      {title: 'طب الجلد بطنجة: البشرة والشعر والأظافر', description: 'حب الشباب والإكزيما والصدفية والشعر والبقع والشامات: استشارة في طب الجلد عند د. ياسر شعيبي بطنجة.'}],
     ['chirurgie-dermatologique-tanger', 'MedicalWebPage',
       {title: 'Chirurgie dermatologique à Tanger', description: 'Exérèse de lésions cutanées et prélèvements : la chirurgie dermatologique commence par une consultation chez le Dr Yassir Chaibi, à Tanger.'},
-      {title: 'الجراحة الجلدية بطنجة', description: 'استئصال الآفات الجلدية وأخذ العينات: تبدأ الجراحة الجلدية باستشارة عند الدكتور ياسر الشعيبي، طبيب الجلد بطنجة.'}],
+      {title: 'الجراحة الجلدية بطنجة', description: 'استئصال الآفات الجلدية وأخذ العينات: تبدأ الجراحة الجلدية باستشارة عند د. ياسر شعيبي، طبيب الجلد بطنجة.'}],
     ['medecine-esthetique-tanger', 'MedicalWebPage',
       {title: 'Médecine esthétique à Tanger', description: 'Médecine esthétique à Tanger : consultation, examen de la peau et explications avant tout acte, au cabinet du Dr Yassir Chaibi.'},
-      {title: 'الطب التجميلي: الاستشارة قبل الإجراء', description: 'الطب التجميلي بطنجة: استشارة وفحص للبشرة وشرح قبل أي إجراء، في عيادة الدكتور ياسر الشعيبي طبيب الجلد.'}]
+      {title: 'الطب التجميلي: الاستشارة قبل الإجراء', description: 'الطب التجميلي بطنجة: استشارة وفحص للبشرة وشرح قبل أي إجراء، في عيادة د. ياسر شعيبي طبيب الجلد.'}]
   ].map(([slug, schemaType, fr, ar]) => ({kind: 'page', slug, langs: ['fr', 'ar'], schemaType, status: 'published', published: undefined, updated: undefined, reviewedAt: null, sources: [], related: [], fr, ar}))
   ,...['lasers-medicaux-tanger','dermatologie-pediatrique-tanger','faq-preparer-consultation'].map(slug=>({kind:'page',slug,langs:['fr','ar'],schemaType:'MedicalWebPage',status:'published',sources:[],related:[],reviewedAt:null,...serviceMetadata[slug]}))
 ].map(e => serviceMetadata[e.slug] ? {...e, fr:{...e.fr,...serviceMetadata[e.slug].fr}, ar:{...e.ar,...serviceMetadata[e.slug].ar}} : e);

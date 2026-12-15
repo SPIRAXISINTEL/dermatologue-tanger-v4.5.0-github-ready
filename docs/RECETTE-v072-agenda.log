@@ -1,1 +1,0 @@
-PASS: API + actual in-memory SQLite: availability, pending coexistence, persisted hour, idempotency, Turnstile rejection, confirmed exclusion, 409 conflict, cancellation release, no public patient details.

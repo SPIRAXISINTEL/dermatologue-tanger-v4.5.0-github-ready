@@ -1,0 +1,42 @@
+/* Sticky compact menu: toolbar scrolls away, public menu stays visible. */
+.floating-header{position:sticky!important;top:10px!important;z-index:60!important}
+#legal-menu{position:sticky!important;top:0!important;z-index:60!important}
+#legal-menu .floating-header{position:relative!important;top:auto!important}
+.dermatology-reader-card{cursor:pointer;text-decoration:none}
+.dermatology-reader-card:focus-visible{outline:2px solid #14304F;outline-offset:7px}
+.treatment-grid{scroll-margin-top:105px}
+.derma-reader{inset:0;width:min(940px,94vw);max-width:94vw;max-height:calc(100dvh - 36px);padding:0;margin:auto;border:1px solid #D9D4C9;border-radius:17px;background:#FFFCF6;color:#14304F;box-shadow:0 25px 95px #14304F40;overflow:hidden;animation:derma-reader-in .18s ease-out}
+.derma-reader[open]{display:flex;flex-direction:column}
+.derma-reader::backdrop{background:#14304F9c;backdrop-filter:blur(4px)}
+.derma-reader-head{display:flex;align-items:flex-start;gap:20px;justify-content:space-between;padding:23px 30px 18px;background:#FFFCF6;border-bottom:1px solid #D9D4C9;flex-shrink:0}
+.derma-reader-eyebrow{font:10px/1.5 Arial,sans-serif;letter-spacing:1.5px;margin:0 0 9px;color:#5B6877}
+.derma-reader-title{font:400 30px/1.25 Georgia,serif;color:#14304F;letter-spacing:-.6px;margin:0}
+.derma-reader-title:focus{outline:none}
+.derma-reader-close{width:40px;height:40px;flex-shrink:0;display:grid;place-items:center;border:1px solid #D9D4C9;border-radius:50%;color:#14304F;background:#F4F1EA;font:26px/1 Arial,sans-serif;cursor:pointer}
+.derma-reader-scroll{overflow-y:auto;overscroll-behavior:contain;padding:27px 35px 30px;scrollbar-gutter:stable}
+.derma-reader-hero{float:inline-end;width:185px;height:105px;object-fit:cover;border-radius:12px;margin:0 0 18px 22px}
+.derma-reader[dir=rtl] .derma-reader-hero{margin:0 22px 18px 0}
+.derma-reader-copy{display:flow-root;font:15px/1.95 Arial,sans-serif;color:#304963}
+.derma-reader-copy h2{font:400 27px/1.35 Georgia,serif;letter-spacing:-.4px;color:#14304F;margin:26px 0 14px;clear:both}
+.derma-reader-copy h3{font:500 17px/1.6 Arial,sans-serif;letter-spacing:0;color:#14304F;margin:23px 0 10px}
+.derma-reader-copy p{font:15px/1.95 Arial,sans-serif;margin:0 0 16px;color:#304963}
+.derma-reader-copy .reader-bullet{padding-inline-start:21px;margin:6px 0}
+.derma-reader-copy li{font:15px/1.9 Arial,sans-serif}
+.derma-reader-copy a{color:#14304F;text-decoration:underline;text-underline-offset:3px}
+.derma-reader-copy>p:first-child{font-size:16px}
+.derma-reader-actions{display:flex;gap:10px;flex-wrap:wrap;padding-top:22px;margin-top:25px;border-top:1px solid #D9D4C9;clear:both}
+.derma-reader-actions button,.derma-reader-actions a{padding:12px 16px;min-height:44px;border:1px solid #14304F;border-radius:6px;background:#14304F;color:white;text-decoration:none;font:12px/1.5 Arial,sans-serif;cursor:pointer}
+.derma-reader-actions .secondary{background:#F4F1EA;color:#14304F;border-color:#D9D4C9}
+.derma-reader-seo{padding:15px 30px;background:#F4F1EA;border-top:1px solid #D9D4C9;flex-shrink:0;font:11px/1.6 Arial,sans-serif;color:#40556B}
+.derma-reader-seo label{font:11px/1.6 Arial,sans-serif;display:block;margin-bottom:5px}
+.derma-reader-seo-row{display:flex;gap:8px;align-items:center}
+.derma-reader-seo input{min-width:0;flex:1;display:block;padding:8px 10px;border:1px solid #D9D4C9;background:#FFFCF6;color:#14304F;font:11px/1.5 monospace;direction:ltr;border-radius:5px}
+.derma-reader-seo button{flex-shrink:0;padding:9px 12px;background:#14304F;color:white;border:0;border-radius:5px;cursor:pointer;font-size:11px}
+.derma-reader[dir=rtl] .derma-reader-title,.derma-reader[dir=rtl] .derma-reader-copy h2{font-family:Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.6}
+.derma-reader[dir=rtl] .derma-reader-copy,.derma-reader[dir=rtl] .derma-reader-copy p{font-family:Tahoma,Arial,sans-serif}
+@keyframes derma-reader-in{from{opacity:.5;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.floating-header{top:5px!important}.derma-reader{width:96vw;max-width:96vw;max-height:calc(100dvh - 16px);border-radius:12px}.derma-reader-head{padding:20px 17px 15px;gap:12px}.derma-reader-title{font-size:25px}.derma-reader-scroll{padding:20px 20px 25px}.derma-reader-copy,.derma-reader-copy p,.derma-reader-copy li{font-size:16px;line-height:1.9}.derma-reader-copy h2{font-size:25px}.derma-reader-hero{width:125px;height:82px;margin-inline-start:14px}.derma-reader-seo{padding:12px 16px}.derma-reader-seo-row{align-items:stretch}.derma-reader-seo button{padding:8px}.derma-reader-seo input{font-size:10px}.derma-reader-close{width:37px;height:37px}}
+@media(prefers-reduced-motion:reduce){.derma-reader{animation:none}}
+
+footer.section .footer-top{justify-content:flex-end!important;min-height:0!important}footer.section .back-top{margin-inline-start:auto}
+.derma-reader-copy .disc{display:block;clear:both;margin-top:24px;padding-top:15px;border-top:1px solid #D9D4C9;font:12px/1.8 Arial,sans-serif}

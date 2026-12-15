@@ -25,3 +25,7 @@ private-exports/
 
 /sauvegarde-privee-avant-v05.sql
 /sauvegarde-*.sql
+
+/validation/
+/artifacts/
+*.zip

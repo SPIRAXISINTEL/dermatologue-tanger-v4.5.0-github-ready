@@ -5,7 +5,7 @@ import {checkOrigin,escapeHTML,readBody,permit} from '../functions/_lib/security
 const env={DB:{},SITE_URL:'https://dermatologue-tanger.com'};
 const run=(route,method='GET',body,extra={},headers={})=>onRequest({request:new Request(env.SITE_URL+'/api/'+route,{method,headers,body:body===undefined?undefined:JSON.stringify(body)}),env:{...env,...extra},waitUntil(){}});
 test('Booking is disabled by default',async()=>{const r=await run('config');assert.equal((await r.json()).bookingEnabled,false);});
-test('Cross-origin booking rejected',async()=>{const r=await run('appointments','POST',{}, {},{'Origin':'https://attacker.example','Content-Type':'application/json'});assert.equal(r.status,403);});
+test('Cross-origin booking fails closed while public collection is suspended',async()=>{const r=await run('appointments','POST',{}, {},{'Origin':'https://attacker.example','Content-Type':'application/json'});assert.equal(r.status,503);});
 test('Same-origin disabled booking fails closed',async()=>{const r=await run('appointments','POST',{}, {},{'Origin':env.SITE_URL,'Content-Type':'application/json'});assert.equal(r.status,503);});
 test('Admin without Access configuration is unavailable',async()=>{const r=await run('admin/appointments');assert.equal(r.status,503);});
 test('Admin rejects missing signed identity even with supplied user email',async()=>{const r=await run('admin/appointments','GET',undefined,{CF_ACCESS_ISSUER:'https://cabinet.cloudflareaccess.com',CF_ACCESS_AUD:'configured-aud'},{'Cf-Access-Authenticated-User-Email':'doctor@example.com'});assert.equal(r.status,401);});

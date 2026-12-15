@@ -1,105 +1,78 @@
-# v0.7.2 — FAQ et Contact à onglets
+# Dr Yassir Chaibi — v0.7.4
 
-Voir **LIRE-EN-PREMIER-v072.md** et `docs/*v072*` pour la livraison actuelle. Les rapports v071 et antérieurs sont historiques. Aucun déploiement.
+Sources Git + build Cloudflare Workers / Static Assets / D1. Aucun déploiement, push Git, changement DNS ou migration distante effectué pour cette livraison.
 
-# v0.7.1 — Menu et fond Flow
+## Modifications intégrées
 
-Voir **LIRE-EN-PREMIER-v071.md** et `docs/*v071*` pour la livraison actuelle. Rapports v070 et antérieurs historiques. Aucun déploiement.
+- Identité FR/AR corrigée, logo officiel du menu et favicon conservés dans leurs couleurs d’origine.
+- Palette marine #14304F, ivoire #F4F1EA, or décoratif #C9A227, sans texte doré.
+- Menu compact centré et sticky ; recherche, langues et réseaux conservés ; accès professionnel public et vidéos de démonstration retirés.
+- Six rubriques Dermatologie et six conseils en fenêtres internes accessibles, bilingues/RTL, fermeture Échap, focus restauré et historique du navigateur.
+- Vrais liens `href` internes : clic ordinaire = popup ; ouverture dans un nouvel onglet et accès direct = page HTML autonome. Les articles ne dépendent pas du JavaScript pour être lus. Les routes possèdent canonical et métadonnées ; leur publication/indexation n’est pas attestée.
+- Nouvelle route FR/AR : `/dermatologie-medicale-tanger/surveillance-grains-de-beaute/`, ajoutée au sitemap et au manifeste SEO.
+- Texte public français des quatre chapitres du PDF intégré (médical, pédiatrique, lasers, esthétique). Notes d’agence exclues des lecteurs. Arabe existant conservé pour relecture ; chirurgie et surveillance issus du contenu existant. Cette intégration ne constitue pas une validation médicale.
+- FAQ et Contact à onglets conservés ; logo du footer supprimé.
 
-# v0.7.0 — Grilles et fenêtres de lecture
+## Réservation : distinction importante
 
-Voir **LIRE-EN-PREMIER-v070.md** et `docs/*v070*` pour la livraison actuelle. Les rapports v069/v068 sont historiques. Aucun déploiement.
+`validation/Validation-Finale-Sans-Logo-Footer.html` est l’aperçu autonome approuvé, avec formulaire RDV de démonstration (motif/message), sans envoi ni stockage.
 
-> **Version actuelle 0.6.9 : [LIRE-EN-PREMIER-v069.md](LIRE-EN-PREMIER-v069.md). Menu homogène et illustrations individuelles. Aucun déploiement distant.**
+**Le site généré pour Cloudflare conserve le contact téléphonique/WhatsApp et la collecte publique suspendue.** Les API publiques de réservation restent bloquées même avec d’anciens flags distants. Le formulaire de démonstration n’est volontairement pas mis en production. Les modules d’administration/agenda/dossier clinique restent dans les sources ; leurs connexions et sécurités doivent être configurées et vérifiées séparément. Aucun accès professionnel n’est affiché dans le menu public.
 
-> **Version actuelle : 0.6.8 — Lire [LIRE-EN-PREMIER-v068.md](LIRE-EN-PREMIER-v068.md). Habillage commun, illustrations originales, aucun déploiement distant.**
+## Installation et tests
 
-> **Livraison actuelle : v0.6.7. Lire [LIRE-EN-PREMIER-v067.md](LIRE-EN-PREMIER-v067.md) avant toute manipulation. Aucun déploiement distant effectué. Aucune migration D1 requise.**
+Node.js **24** (voir `.nvmrc`). Depuis la racine extraite :
 
-# Dr Chaibi — v0.6.6 : sources + dist testés via HTTP statique
-
-Commencer par [LIRE-EN-PREMIER-v066.md](LIRE-EN-PREMIER-v066.md).
-
-Le build vérifie obligatoirement les fichiers générés ET neuf réponses HTTP issues uniquement de dist. Aucun serveur de développement. Tests et listing inclus.
-
-```bash
+```sh
 npm ci
-npm test
 npm run build:production
-npm run seo:check
-```
-
-Aucun déploiement distant effectué. Le catch-all signalé n’est pas reproduit sur le domaine public au dernier contrôle. Conserver les réglages de production.
-
----
-## Documentation précédente
-# Dr Yassir Chaibi — v0.6.5 : archive vérifiée, sources + dist de production
-
-**Commencer par [LIRE-EN-PREMIER-v065.md](LIRE-EN-PREMIER-v065.md).**
-
-95 tests réussis. Le build contrôle désormais obligatoirement les sept fichiers HTML finaux et échoue en cas de mapping incorrect, contenu dupliqué ou cible interne manquante.
-
-```bash
-npm ci
 npm test
-npm run build:production
 npm run seo:check
+npm run check:worker
 ```
 
-Le dist fourni cible https://dermatologue-tanger.com. Conserver la configuration et les secrets réels de production ; aucun déploiement distant effectué.
+Le build crée `dist/`, les routes autonomes, sitemap, manifeste et hashes CSP, puis exécute ses vérifications d’artefacts et son contrôle HTTP statique. Les tests doivent être lancés **après le build** car ils contrôlent ses fichiers.
 
----
-## Documentation de la version précédente
-# Dr Yassir Chaibi — v0.6.4 : sept contenus validés intégrés
+Résultats de cette livraison dans `docs/` : 118 tests automatisés passés ; 48 scénarios de popups FR/AR desktop/mobile passés ; trois accès directs testés sans JavaScript ; audit SEO de 88 pages sans blocage ; compilation Worker à blanc réussie. Les tests historiques ont été adaptés pour retirer l’attente d’une section vidéo supprimée et attendre le refus 503 de la réservation suspendue. Aucun test distant du compte Cloudflare, d’Access, D1 ou des notifications n’a été effectué.
 
-Projet complet React + Cloudflare Workers/Pages, D1, FR/AR. Agenda, dossiers, PDF et référentiels conservés. Aucun déploiement distant effectué.
+L’audit signale encore les dates de relecture médicale et sources bibliographiques manquantes pour certains conseils. À compléter avant publication définitive. L’absence de blocage technique n’est pas une certification juridique, médicale ou de sécurité.
 
-**Commencer par [LIRE-EN-PREMIER-v064.md](LIRE-EN-PREMIER-v064.md).** Les anciennes notices restent dans docs/historique.
+## Git
 
-## Choix respectés
-- Contenus publics indexables en production ; préproductions workers.dev/pages.dev noindex.
-- Six pages légales préparatoires conservées noindex et hors sitemap, avec leurs canoniques retirés selon votre choix.
-- CSP stricte uniquement Report-Only ; CSP minimale existante conservée. Pas d'activation stricte avant test navigateur/Turnstile.
-- Aucun DNS, cookie Cloudflare, secret ou donnée D1 modifié.
+Le ZIP ne contient ni `.git`, ni `node_modules`, ni credentials. `.gitignore` exclut dépendances, build, données privées, exports et aperçu autonome.
 
-## Ajouts v064
-- Sept contenus autorisés intégrés : six services FR/AR et index arabe enrichi, tous >700 mots.
-- Métadonnées et H1 uniques, maillage interservices et guides, canoniques de production contrôlées.
-- Construire explicitement avec SITE_URL=https://dermatologue-tanger.com pour la production.
-
-## Historique v063 (brouillons alors non autorisés)
-- Liens légaux directs, index conseils ciblés FR/AR, préparation spécifique cheveux et suppression du lien CIOC signalé.
-- Sept propositions éditoriales conservées hors publication dans editorial/a-valider/. Aucun remplissage pour atteindre 500 mots ni score de 100 % promis.
-
-## Acquis v062
-- Coordonnées fournies, sameAs sur Physician/Person, alternateName bilingues et identifiants communs.
-- Liens contextuels, ProfilePage nettoyée et inventaire des liens sans ancres accessibles manquantes.
-- Exports JSON-LD FR/AR pour le domaine public sous exports/jsonld/.
-
-## Acquis v061
-- noopener explicite, security.txt, CORS applicatif same-origin, thème public clair, politique cookies explicite.
-- Recherche patient POST sans nom/CIN dans l’URL ; hashes exacts des scripts dans la CSP Report-Only.
-- Cookies Cloudflare et alerte de suivi à attribuer sur le déploiement : voir la notice, sans garantie artificielle de score.
-
-## Acquis v060
-- Barre Instagram/Facebook après les langues, menu de cinq annuaires, FR/AR, sans widget ni suivi.
-
-## Acquis conservés
-- Images portrait adaptées aux écrans et miniature d'en-tête.
-- llms.txt public optionnel, limité aux pages et guides existants, sans fausse promesse de classement.
-- En-têtes de sécurité cohérents sous Worker ET Pages Functions ; protection serveur de l'HTML admin sous Pages.
-- Correctif de routage Pages v058 conservé.
-
-## Validation
-95 tests unitaires, build Node 24, SEO, intégrations agenda/clinique et dry-run Worker réussis. Recette HTTP Pages locale réalisée sur v059 : 26 pages publiques, six pages légales noindex sans canonical, CSP Report-Only, llms.txt et refus de l'admin sans identité.
-
-## Construire
+```sh
+git init
+git add .
+git commit -m "Release v0.7.4 — popups, SEO, sticky menu, footer"
+# Ajouter ensuite votre propre URL de dépôt : git remote add origin ...
+# Puis pousser vers la branche souhaitée.
 ```
-npm ci
-npm test
-npm run build
-npm run seo:check
-```
-Pour un site v063 déjà configuré, préférer le ZIP de mise à jour sans configuration : il ne remplace ni wrangler.jsonc ni shared/site-config.js. Pour l'archive complète, conserver/adapter explicitement votre SITE_URL réel et vos bindings avant tout déploiement ; ne pas remettre les valeurs de modèle à la place d'une configuration de production correcte.
 
-**Aucun SQL nécessaire. Pas de garantie d'indexation, de vitesse LCP réelle ou de positionnement.**
+Le workflow GitHub Actions inclus valide le projet sous Node 24 sur push/PR. **Il ne déploie pas.** Aucun dépôt n’a été créé ou modifié à distance.
+
+## Cloudflare — configuration obligatoire avant déploiement
+
+L’architecture est **Workers avec Static Assets + D1**, et non un simple upload de `dist/` dans Pages. Utiliser seulement Pages statique ne reprendrait pas l’administration et les API protégées du Worker.
+
+1. Dans `wrangler.jsonc`, choisir un nom de Worker adapté et **remplacer `REPLACE_WITH_YOUR_D1_DATABASE_ID` par l’ID réel de votre base autorisée**. Le binding doit rester `DB`. Aucun ancien ID de base n’est repris dans la configuration de livraison.
+2. Vérifier `vars.SITE_URL` (origine HTTPS, sans slash final) et la variable d’environnement de build `SITE_URL`. Le défaut est le domaine du projet, sans attester de son raccordement actuel. `node scripts/configure-target.mjs https://VOTRE-WORKER.VOTRE-SOUS-DOMAINE.workers.dev` change uniquement la configuration locale.
+3. Les valeurs livrées sont `BOOKING_ENABLED=false`, `NOTIFICATIONS_ENABLED=false`, `LEGAL_READY=false`. L’activation légale et des fonctionnalités privées ne doit intervenir qu’après vos vérifications réelles. Ces changements sont préparés localement, non appliqués au compte.
+4. Pour un **nouvel environnement vide uniquement**, créer une base avec `npx wrangler d1 create NOM`, reporter l’ID retourné puis appliquer les migrations après examen. Sur une base existante, vérifier les migrations et sauvegarder avant toute action. **Ne pas recréer ni réinitialiser une base de production.** Les scripts `maintenance/` ne sont jamais exécutés automatiquement.
+5. Configurer Cloudflare Access pour `/admin*` et `/api/admin*` avec les véritables issuer/audience, rôles et utilisateurs. Définir les secrets côté Cloudflare (`wrangler secret put ...`), jamais dans Git. Le fichier `.dev.vars.example` contient uniquement des exemples. Ne pas activer les notifications ou la collecte publique par simple copie de credentials.
+6. Sur Workers Builds connecté à votre dépôt : Node 24, build `npm run build:production && npm test && npm run seo:check`, déploiement `npx wrangler deploy`. Ou depuis une machine autorisée, après tous les contrôles : `npm run deploy:full`. **Ces commandes de publication ne sont pas exécutées dans cette livraison.**
+7. Vérifier ensuite les routes, Access, API, D1, headers, domaine, HTTPS, noindex des previews, sitemap et protections avant raccordement DNS. Les changements ne sont pas en ligne tant que vous n’avez pas déployé.
+
+Pour la prévisualisation locale complète : copier `.dev.vars.example` vers `.dev.vars`, remplacer les exemples utiles, puis `npm run preview`. Ne jamais committer `.dev.vars`. Les previews `workers.dev` gardent une protection noindex côté Worker.
+
+## Organisation
+
+- `src/readers-v074.js` : amélioration progressive des liens en fenêtres internes.
+- `content/readers-v074.json` : textes et provenance des 24 lecteurs FR/AR.
+- `shared/readers-v074.css` : styles validés, sticky et footer.
+- `scripts/finalize-v074.mjs` : routes et contenu PDF autonomes, sitemap et manifeste après génération standard.
+- `src/`, `shared/`, `content/`, `functions/`, `worker/`, `migrations/` : projet complet.
+- `dist/` : build précompilé fourni dans le ZIP, reproductible et ignoré par Git.
+- `validation/` : aperçu autonome pour comparaison, ignoré par Git.
+- `docs/` : rapports locaux de cette livraison.
+- `SHA256SUMS.txt` : contrôle d’intégrité des fichiers livrés.

@@ -1,3 +1,5 @@
+import './readers-v074.js';
+import '../shared/brand-v073.css';
 import {initPracticalTabs} from './practical-tabs.js';
 import {initFlowBackground} from './flow-background.js';
 import {initServicePopups} from './service-popups.js';

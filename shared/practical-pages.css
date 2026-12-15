@@ -1,13 +1,13 @@
 /* v072 — styles scoped to the FAQ/contact content. Header, flow and footer unchanged. */
 .content-page.practical-layout main{max-width:1160px;padding:35px 35px 65px}
-.content-page main .practical-page{--practical-line:#dce1d7;--practical-sage:#e7ebdd;--practical-peach:#f7e9cc;color:#263c35}
+.content-page main .practical-page{--practical-line:#D9D4C9;--practical-sage:#E9E5DC;--practical-peach:#f7e9cc;color:#14304F}
 .content-page main .practical-page>p{max-width:850px;font-size:14px;line-height:1.9}
-.content-page main .practical-intro-title{color:#647560;font-size:11px;letter-spacing:.4px;margin-bottom:14px}
-.content-page main .practical-tabs{position:static;display:flex;flex-wrap:nowrap;align-items:stretch;gap:6px;overflow-x:auto;padding:7px;margin:28px 0 30px;background:#edf0e5;border:1px solid #dce1d7;border-radius:17px;box-shadow:none;scrollbar-width:thin}
-.content-page main .practical-tab{display:flex;flex:1;justify-content:center;align-items:center;gap:9px;padding:14px 13px;white-space:nowrap;color:#52694e;font-size:12px;font-weight:500;text-decoration:none;border:0;border-radius:11px;transition:background .15s,color .15s;min-height:50px}
+.content-page main .practical-intro-title{color:#40556B;font-size:11px;letter-spacing:.4px;margin-bottom:14px}
+.content-page main .practical-tabs{position:static;display:flex;flex-wrap:nowrap;align-items:stretch;gap:6px;overflow-x:auto;padding:7px;margin:28px 0 30px;background:#EEE9DE;border:1px solid #D9D4C9;border-radius:17px;box-shadow:none;scrollbar-width:thin}
+.content-page main .practical-tab{display:flex;flex:1;justify-content:center;align-items:center;gap:9px;padding:14px 13px;white-space:nowrap;color:#304963;font-size:12px;font-weight:500;text-decoration:none;border:0;border-radius:11px;transition:background .15s,color .15s;min-height:50px}
 .content-page main .practical-tab svg{width:20px;height:20px;flex-shrink:0}
-.content-page main .practical-tab:hover{background:#fffdf8}
-.content-page main .practical-tab[aria-selected=true]{background:#244d43;color:#fffdf8;box-shadow:0 2px 7px #173a3015}
+.content-page main .practical-tab:hover{background:#FFFCF6}
+.content-page main .practical-tab[aria-selected=true]{background:#14304F;color:#FFFCF6;box-shadow:0 2px 7px #10284015}
 .content-page main .practical-tab:focus-visible{outline:2px solid #8a7154;outline-offset:-3px}
 .content-page main .practical-panel{position:relative;padding:8px 0 12px;display:flow-root;scroll-margin-top:110px;animation:practical-panel-in .17s ease-out}
 .content-page main .practical-panel[hidden]{display:none!important}
@@ -15,41 +15,41 @@
 .content-page main .practical-section-head{display:flex;align-items:center;gap:16px;min-height:66px;margin:5px 130px 28px 0}
 html[dir=rtl] .content-page main .practical-section-head{margin:5px 0 28px 130px}
 .content-page main .practical-section-head h2{font-size:30px;line-height:1.3;letter-spacing:-.7px;margin:0}
-.practical-icon{display:grid;place-items:center;width:52px;height:52px;flex-shrink:0;background:#f1d8ac77;border:1px solid #d8c9af;border-radius:16px;color:#806745}
+.practical-icon{display:grid;place-items:center;width:52px;height:52px;flex-shrink:0;background:#f1d8ac77;border:1px solid #d8c9af;border-radius:16px;color:#14304F}
 .content-page main .practical-illustration{position:absolute;inset-inline-end:4px;top:0;width:100px;height:95px;object-fit:contain;mix-blend-mode:multiply}
 .content-page main .practical-grid{display:grid;gap:17px;clear:both;margin:22px 0}
 .content-page main .grid-four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .content-page main .grid-three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .content-page main .grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.content-page main .practical-card{position:relative;background:#fffdf8;border:1px solid #dce1d7;border-radius:19px;padding:25px 22px;box-shadow:0 1px 2px #503c2309,0 8px 28px #503c2307;overflow-wrap:anywhere;color:inherit;text-decoration:none}
+.content-page main .practical-card{position:relative;background:#FFFCF6;border:1px solid #D9D4C9;border-radius:19px;padding:25px 22px;box-shadow:0 1px 2px #503c2309,0 8px 28px #503c2307;overflow-wrap:anywhere;color:inherit;text-decoration:none}
 .content-page main a.practical-card:hover{border-color:#a9b096;background:#f5f7ee}
-.content-page main .practical-card h3{font:400 21px/1.35 Georgia,serif;letter-spacing:-.2px;margin:18px 0 12px;color:#244d43}
-.content-page main .practical-card p{font-size:13px;line-height:1.85;margin:10px 0 0;color:#596552}
-.practical-card-icon{display:flex;color:#826c4c;margin:0 0 13px;width:40px;height:40px;align-items:center;justify-content:center;border-radius:12px;background:#f7e9cc8c;flex-shrink:0}
+.content-page main .practical-card h3{font:400 21px/1.35 Georgia,serif;letter-spacing:-.2px;margin:18px 0 12px;color:#14304F}
+.content-page main .practical-card p{font-size:13px;line-height:1.85;margin:10px 0 0;color:#40556B}
+.practical-card-icon{display:flex;color:#14304F;margin:0 0 13px;width:40px;height:40px;align-items:center;justify-content:center;border-radius:12px;background:#f7e9cc8c;flex-shrink:0}
 .practical-number{position:absolute;inset-inline-end:18px;top:16px;color:#a7ae9b;font:400 24px/1 Georgia,serif}
 .content-page main .practical-callout{display:flex;align-items:flex-start;gap:16px;margin:25px 0;padding:20px 23px;background:#f8edda;border:1px solid #e7d8be;border-radius:15px;clear:both}
 .content-page main .practical-callout p{font-size:13px;line-height:1.8;margin:0 0 7px}
-.content-page main .practical-callout p:first-child{font-weight:600;color:#71593b}
+.content-page main .practical-callout p:first-child{font-weight:600;color:#14304F}
 .content-page main .practical-wide{margin:24px 0;background:#f4f6ed;clear:both}
 .content-page main .practical-wide h2{font-size:28px;margin:28px 0 15px}
 .content-page main .practical-wide h3:first-child{margin-top:0}
 .content-page main .practical-coordinates .practical-label{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#7b806d;margin-bottom:10px}
-.content-page main .practical-coordinates .practical-value{font-size:16px;line-height:1.55;color:#244d43;margin-bottom:10px}
+.content-page main .practical-coordinates .practical-value{font-size:16px;line-height:1.55;color:#14304F;margin-bottom:10px}
 .practical-card-arrow{position:absolute;inset-inline-end:15px;top:18px;font-size:17px;color:#64765d}
 .content-page main .practical-mapbar{display:flex;align-items:center;gap:18px;padding:20px 23px;border:1px solid #d5ddca;background:#eef1e5;border-radius:15px;margin:24px 0}
 .content-page main .practical-mapbar>svg{color:#7c8b67;flex-shrink:0}
 .content-page main .practical-mapbar p{font-size:12px;margin:0;line-height:1.8}
-.content-page main .practical-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;min-height:44px;border:1px solid #244d43;border-radius:8px;background:#244d43;color:#fffdf8;white-space:normal;flex-shrink:0;font-size:12px;line-height:1.5;text-decoration:none}
+.content-page main .practical-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;min-height:44px;border:1px solid #14304F;border-radius:8px;background:#14304F;color:#FFFCF6;white-space:normal;flex-shrink:0;font-size:12px;line-height:1.5;text-decoration:none}
 .content-page main .practical-button svg{width:18px;height:18px}
-.content-page main .practical-button:hover{background:#396453}
-.content-page main .practical-button.secondary{background:#fffdf8;color:#244d43;border-color:#c4cfba}
+.content-page main .practical-button:hover{background:#23466B}
+.content-page main .practical-button.secondary{background:#FFFCF6;color:#14304F;border-color:#c4cfba}
 .practical-actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 12px}
 .content-page main .practical-yes{background:#f0f4e9;border-color:#cbd6be}
 .content-page main .practical-no{background:#fbf1e5;border-color:#e6d3b9}
-.content-page main .practical-accordion{border:1px solid #dce1d7;border-radius:17px;overflow:hidden;clear:both;margin:22px 0;background:#fffdf8}
+.content-page main .practical-accordion{border:1px solid #D9D4C9;border-radius:17px;overflow:hidden;clear:both;margin:22px 0;background:#FFFCF6}
 .content-page main .practical-accordion details{border-bottom:1px solid #e1e5d7;padding:0}
 .content-page main .practical-accordion details:last-child{border-bottom:0}
-.content-page main .practical-accordion summary{list-style:none;display:flex;align-items:center;gap:14px;padding:21px 23px;cursor:pointer;font-size:14px;font-weight:500;color:#244d43;line-height:1.6}
+.content-page main .practical-accordion summary{list-style:none;display:flex;align-items:center;gap:14px;padding:21px 23px;cursor:pointer;font-size:14px;font-weight:500;color:#14304F;line-height:1.6}
 .content-page main .practical-accordion summary::-webkit-details-marker{display:none}
 .practical-qmark{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;border:1px solid #ccd7be;background:#edf2e3;font:14px/1 Georgia,serif;flex-shrink:0}
 .practical-plus{margin-inline-start:auto;font-size:22px;font-weight:300;flex-shrink:0;transition:transform .15s}

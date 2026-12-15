@@ -36,4 +36,4 @@ export const illustrationSurgery0 = '/img/content/illustration-surgery-0.cc397b7
 export const illustrationSurgery1 = '/img/content/illustration-surgery-1.c2bd7cc852e8.webp';
 export const illustrationSurgery2 = '/img/content/illustration-surgery-2.01f6cbb7a401.webp';
 export const illustrationSurgery3 = '/img/content/illustration-surgery-3.c1102f55310e.webp';
-export const logo = '/img/content/logo.71d397acc1f3.png';
+export const logo = '/img/content/logo.60fee4e387bb.png';

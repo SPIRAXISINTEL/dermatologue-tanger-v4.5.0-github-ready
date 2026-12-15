@@ -1,6 +1,6 @@
 {
-  "name": "cms-cms",
-  "version": "0.7.2",
+  "name": "dr-chaibi-site",
+  "version": "0.7.4",
   "private": true,
   "type": "module",
   "scripts": {
@@ -20,7 +20,8 @@
     "predev": "node scripts/prepare-images.mjs",
     "verify:release": "node scripts/verify-release.mjs",
     "build:production": "SITE_URL=https://dermatologue-tanger.com node scripts/build.mjs && node scripts/verify-release.mjs",
-    "test:static-dist": "node scripts/test-static-dist.mjs"
+    "test:static-dist": "node scripts/test-static-dist.mjs",
+    "test:release": "node --test tests/validation-v073.test.mjs tests/release-v074.test.mjs"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",

@@ -1,2 +1,0 @@
-no _redirects
-no _routes.json

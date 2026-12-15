@@ -1,1 +1,0 @@
-PASS: clinical D1 adapter integration: permissions, dates, duplicate CIN, patient links, arrival/start, secretary clinical denial, optimistic concurrency, validation, frozen snapshots, PDF payload privacy, coverages/beneficiaries, revision history and audit.

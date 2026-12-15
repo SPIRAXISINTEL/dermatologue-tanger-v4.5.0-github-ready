@@ -1,8 +1,8 @@
 // Source unique des informations du cabinet pour le SEO (JSON-LD, pages, sitemap).
 // Tout champ vide est ignoré : rien n'est publié tant qu'il n'est pas renseigné.
 export const site = {
-  name: { fr: 'Dr Yassir Chaibi', ar: 'الدكتور ياسر الشعيبي' },
-  clinicName: { fr: 'Cabinet du Dr Yassir Chaibi', ar: 'عيادة الدكتور ياسر الشعيبي' },
+  name: { fr: 'Dr Yassir Chaibi', ar: 'د. ياسر شعيبي' },
+  clinicName: { fr: 'Cabinet du Dr Yassir Chaibi', ar: 'عيادة د. ياسر شعيبي' },
   tagline: { fr: 'Dermatologie & esthétique · Tanger', ar: 'طب الجلد والتجميل · طنجة' },
   phone: '+212539320407', phoneDisplay: '05 39 32 04 07',
   whatsapp: '+212639320407', // distinct du fixe : à indiquer comme tel partout

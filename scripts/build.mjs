@@ -43,7 +43,7 @@ for(const lang of ['fr','ar']){
  const footerHTML=body.match(/<section id="contact"[\s\S]*?<\/section>/)?.[0]+body.match(/<footer class="section">[\s\S]*?<\/footer>/)?.[0];
  if(!footerHTML || footerHTML.includes('undefined'))throw Error('Homepage contact/footer missing');
  const chromeFooter=footerHTML.replace(/href="(mentions-legales|confidentialite|cookies)"/g,(_,slug)=>'href="'+(lang==='ar'?'/ar/':'/')+slug+'"');
- publicChrome[lang]={header:renderToString(React.createElement(SiteHeader,{lang,legalPage:'__PAGE__',alternateTitle:'__ALTERNATE_TITLE__'})).replace(/<link rel="preload" as="image"[^>]*?\/>/g,''),footer:chromeFooter,assets:legalAssets,css:(await fs.readFile('shared/public-chrome.css','utf8'))+'\n'+(await fs.readFile('shared/practical-pages.css','utf8'))};
+ publicChrome[lang]={header:renderToString(React.createElement(SiteHeader,{lang,legalPage:'__PAGE__',alternateTitle:'__ALTERNATE_TITLE__'})).replace(/<link rel="preload" as="image"[^>]*?\/>/g,''),footer:chromeFooter,assets:legalAssets,css:(await fs.readFile('shared/public-chrome.css','utf8'))+'\n'+(await fs.readFile('shared/practical-pages.css','utf8'))+'\n'+(await fs.readFile('shared/brand-v073.css','utf8'))};
 
  for(const slug of ['mentions-legales','confidentialite','cookies']){
   const legalDest='dist/'+(lang==='ar'?'ar/':'')+slug+'.html';
@@ -78,11 +78,20 @@ await fs.copyFile('seo/404.html','dist/404.html');
 await fs.writeFile('dist/robots.txt',`User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: ${domain}/sitemap.xml\n`);
 console.log('Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.');
 
+await (await import('./finalize-v074.mjs')).finalizeReaders(domain);
+
 // Exact hashes after prerender, legal injection and content generation.
 async function htmlFiles(dir){let out=[];for(const entry of await fs.readdir(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())out.push(...await htmlFiles(p));else if(p.endsWith('.html'))out.push(p);}return out;}
 let hashRules='\n# Generated CSP hashes: diagnostic only. Rebuild after editing inline scripts.\n';
 for(const file of await htmlFiles('dist')){
- const html=await fs.readFile(file,'utf8'),policy=await scriptHashPolicy(html);
+ let html=await fs.readFile(file,'utf8');
+ if(!file.includes('/admin/')&&!file.endsWith('/404.html')){
+  if(!/name="theme-color"/.test(html))html=html.replace('</head>','<meta name="theme-color" content="#14304F"></head>');
+  if(!/rel="icon"/.test(html))html=html.replace('</head>','<link rel="icon" type="image/png" href="/img/favicon.png"></head>');
+  if(!/property="og:image"/.test(html))html=html.replace('</head>',`<meta property="og:image" content="${domain}/img/social-logo.png"></head>`);
+  await fs.writeFile(file,html);
+ }
+ const policy=await scriptHashPolicy(html);
  if(!policy.includes("'sha256-"))continue;
  const relative='/'+path.relative('dist',file).split(path.sep).join('/');
  const routes=relative.endsWith('/index.html')?[relative,relative.slice(0,-10)]:[relative];

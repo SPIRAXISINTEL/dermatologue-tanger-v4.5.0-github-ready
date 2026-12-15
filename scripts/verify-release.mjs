@@ -32,5 +32,5 @@ for(const [i,url] of targets.entries()){
 }
 for(const f of ['public/_redirects','dist/_redirects'])if(fs.existsSync(f))assert.ok(!/\/\*\s+\/(?:ar\/)?(?:index\.html|dermatologie-medicale-tanger)/.test(fs.readFileSync(f,'utf8')),'Catch-all fallback');
 assert.ok(fs.existsSync('dist/404.html'),'Missing 404 protection');
-fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/VERIFICATION-ARCHIVE-v072.json',JSON.stringify({result:'PASS',scope:'Local final build; not remote deployment',pages:rows},null,2)+'\n');
+fs.mkdirSync('docs',{recursive:true});fs.writeFileSync('docs/VERIFICATION-ARCHIVE-v073.json',JSON.stringify({result:'PASS',scope:'Local final build; not remote deployment',pages:rows},null,2)+'\n');
 console.log('PASS: seven distinct final HTML artefacts, correct H1/title/canonical/JSON-LD, 700+ words and existing internal link targets.');
