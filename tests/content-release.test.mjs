@@ -8,7 +8,7 @@ test('six approved service bodies contain 700+ words and meaningful links, witho
   const html=fs.readFileSync(`content/pages/${slug}.${lang}.html`,'utf8');assert.ok(words(html)>=700,`${slug}.${lang}`);assert.ok(!/<h1\b/.test(html));assert.ok((html.match(/<h2>/g)||[]).length>=5);assert.ok((html.match(/href="\/(?:ar\/)?(?:dermatologie-medicale-tanger|chirurgie-dermatologique-tanger|medecine-esthetique-tanger)\//g)||[]).length>=2);assert.ok(meta[lang].description.length>=70);assert.ok(meta[lang].seoTitle);
  }
 });
-test('approved Arabic advice hub has complete content, collection cards and no local title targeting',()=>{
+test('Arabic advice hub renders a short lead, preserves collection metadata and keeps long editorial source off the grid',()=>{
  assert.ok(words(arabicHubHTML)>=700);assert.ok(!/طنجة/.test(arabicHubMetadata.title+arabicHubMetadata.seoTitle));
- const html=renderIndex({origin:'https://example.org',lang:'ar',items:[],altPaths:{fr:'/conseils/',ar:'/ar/conseils/'}});assert.ok(html.includes(arabicHubHTML));assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('CollectionPage'));assert.ok(!html.includes('407 320 539 212+'));
+ const html=renderIndex({origin:'https://example.org',lang:'ar',items:[],altPaths:{fr:'/conseils/',ar:'/ar/conseils/'}});assert.ok(!html.includes(arabicHubHTML));assert.match(html,/<p class="lead">/);assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('CollectionPage'));assert.ok(!html.includes('407 320 539 212+'));
 });

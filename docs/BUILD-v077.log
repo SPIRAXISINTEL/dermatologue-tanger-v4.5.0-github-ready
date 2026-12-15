@@ -1,5 +1,5 @@
 
-> dr-chaibi-site@0.7.6 build:production
+> dr-chaibi-site@0.7.7 build:production
 > SITE_URL=https://dermatologue-tanger.com node scripts/build.mjs && node scripts/verify-release.mjs
 
 vite v6.4.6 building for production...
@@ -29,19 +29,19 @@ dist/assets/JsBarcode-wF8oyTK7.js           1,217.10 kB │ gzip: 523.28 kB
 - Using dynamic import() to code-split the application
 - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 4.49s
+✓ built in 4.48s
 vite v6.4.6 building SSR bundle for production...
 transforming...
 ✓ 21 modules transformed.
 rendering chunks...
 .prerender/fr/main.js  250.44 kB
-✓ built in 319ms
+✓ built in 169ms
 vite v6.4.6 building SSR bundle for production...
 transforming...
 ✓ 21 modules transformed.
 rendering chunks...
 .prerender/ar/main-ar.js  256.58 kB
-✓ built in 171ms
+✓ built in 172ms
 SEO ⚠ article/acne-adulte: pas de date de relecture du docteur (reviewedBy non publié)
 SEO ⚠ article/acne-adulte: aucune source médicale
 SEO ⚠ article/chute-de-cheveux: pas de date de relecture du docteur (reviewedBy non publié)
@@ -57,6 +57,6 @@ SEO ⚠ article/preparer-rendez-vous-dermatologue: aucune source médicale
 SEO : 28 pages de contenu, 16 groupes au sitemap.
 Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.
 v0.7.4: PDF prose, standalone surveillance routes, manifest and sitemap finalized.
-PASS: seven distinct final HTML artefacts, correct H1/title/canonical/JSON-LD, 700+ words and existing internal link targets.
+PASS: seven distinct final HTML artefacts, correct H1/title/canonical/JSON-LD, substantive service pages, concise six-card advice hub and existing internal link targets.
 PASS static dist HTTP: 78 distinct pages, exact titles/languages/RTL, served bytes match disk; unknown FR/AR paths =404.
-PASS: seven distinct final HTML artefacts, correct H1/title/canonical/JSON-LD, 700+ words and existing internal link targets.
+PASS: seven distinct final HTML artefacts, correct H1/title/canonical/JSON-LD, substantive service pages, concise six-card advice hub and existing internal link targets.

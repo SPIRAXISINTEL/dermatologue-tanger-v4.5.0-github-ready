@@ -4,7 +4,7 @@ import {illustratePage} from './section-illustrations.js';
 import {activeForPage} from './navigation-state.js';
 import {publicChrome} from './public-chrome.generated.js';
 import {articleImages,imageForPath} from './article-images.js';
-import {arabicHubHTML,arabicHubMetadata} from '../content/service-release.mjs';
+import {arabicHubMetadata} from '../content/service-release.mjs';
 import {cabinetGeo,keepIdentityURL} from './identity-config.js';
 import {renderSocialBar,socialBarCSS,identityLinks} from './social-links.js';
 // Gabarit HTML + JSON-LD partagé entre le build (Node) et le Worker (D1). Aucune dépendance Node.
@@ -147,6 +147,6 @@ export function renderIndex({origin, lang, items, altPaths}) {
      mainEntity: {'@type': 'ItemList', itemListElement: items.map((i, n) => ({'@type': 'ListItem', position: n + 1, url: origin + i.path, name: i.title}))}},
     {...crumbList(crumbs, origin), '@id': url + '#breadcrumb'}, ...entityNodes(origin, L)]};
   const cards = items.map(i => {const image=imageForPath(i.path);return `<li class="guide"><a class="guide-image-link" href="${esc(i.path)}" aria-label="${esc(i.title)}">${image?`<img src="${image}" alt="${esc(i.title)}" width="381" height="172" loading="lazy" decoding="async">`:''}<span class="guide-arrow" aria-hidden="true">↗</span></a><small>${esc(i.category || '')}</small><h2><a href="${esc(i.path)}">${esc(i.title)}</a></h2><a class="guide-read" href="${esc(i.path)}">${t.read}<span aria-hidden="true">→</span><span class="link-context"> — ${esc(i.title)}</span></a></li>`;}).join('');
-  const body = `${crumbHtml(crumbs, t)}<h1>${t.indexTitle}</h1>${L==='ar'?arabicHubHTML:`<p class="lead">${t.indexIntro}</p>`}<ul class="cards">${cards}</ul><aside class="disc">${t.disclaimer}</aside>`;
+  const body = `${crumbHtml(crumbs, t)}<h1>${t.indexTitle}</h1><p class="lead">${t.indexIntro}</p><ul class="cards">${cards}</ul><aside class="disc">${t.disclaimer}</aside>`;
   return chrome({origin, lang: L, path, alt: altPaths, title: L==='ar'?arabicHubMetadata.seoTitle:`${t.indexTitle} | ${site.name[L]}`, description: t.indexDesc, jsonld: ldjson(graph), body, type: 'website'});
 }

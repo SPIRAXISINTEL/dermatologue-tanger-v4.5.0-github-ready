@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "scenarios": 24,
+  "metrics": [
+    {
+      "width": 1440,
+      "ar": false,
+      "columns": 3,
+      "dir": "ltr",
+      "top": 369.5
+    },
+    {
+      "width": 1440,
+      "ar": true,
+      "columns": 3,
+      "dir": "rtl",
+      "top": 357.265625
+    },
+    {
+      "width": 390,
+      "ar": false,
+      "columns": 1,
+      "dir": "ltr",
+      "top": 470.625
+    },
+    {
+      "width": 390,
+      "ar": true,
+      "columns": 1,
+      "dir": "rtl",
+      "top": 415.1875
+    }
+  ]
+}
