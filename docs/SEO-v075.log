@@ -1,5 +1,5 @@
 
-> dr-chaibi-site@0.7.4 seo:check
+> dr-chaibi-site@0.7.5 seo:check
 > node scripts/seo-check.mjs
 
 Sitemap : 34 adresses (hors articles D1).

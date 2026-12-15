@@ -17,8 +17,9 @@ export async function onRequest(context){
  const {request,env}=context;
  try{
   const url=new URL(request.url),path=url.pathname.replace(/^\/api\/?/,'').replace(/\/$/,'');const method=request.method;
-  if(path==='config'&&method==='GET')return json({bookingEnabled:false,agendaEnabled:false,turnstileSiteKey:''});
-  if((path==='appointments'&&method==='POST')||(path==='availability'&&method==='GET'))fail('Les demandes en ligne sont suspendues. Appelez le cabinet.',503);
+  const bookingReady=!!env.DB&&env.BOOKING_ENABLED==='true'&&env.AGENDA_ENABLED==='true'&&env.LEGAL_READY==='true'&&env.PUBLIC_BOOKING_REVIEWED==='true'&&!!env.TURNSTILE_SITE_KEY&&!!env.TURNSTILE_SECRET_KEY&&!!env.RATE_LIMIT_SALT;
+  if(path==='config'&&method==='GET')return json({bookingEnabled:bookingReady,agendaEnabled:bookingReady,turnstileSiteKey:bookingReady?env.TURNSTILE_SITE_KEY:''});
+  if(((path==='appointments'&&method==='POST')||(path==='availability'&&method==='GET'))&&!bookingReady)fail('Le service n’est pas activé. Appelez le cabinet.',503);
   if(!env.DB)fail('Database unavailable',503);
   if(path==='availability'&&method==='GET'){
    if(env.AGENDA_ENABLED!=='true'||env.BOOKING_ENABLED!=='true'||env.LEGAL_READY!=='true')fail('Agenda non activé. Appelez le cabinet.',503);

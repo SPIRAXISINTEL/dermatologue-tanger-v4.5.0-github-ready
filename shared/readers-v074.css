@@ -40,3 +40,5 @@
 
 footer.section .footer-top{justify-content:flex-end!important;min-height:0!important}footer.section .back-top{margin-inline-start:auto}
 .derma-reader-copy .disc{display:block;clear:both;margin-top:24px;padding-top:15px;border-top:1px solid #D9D4C9;font:12px/1.8 Arial,sans-serif}
+
+html{scroll-padding-top:100px}section[id]{scroll-margin-top:100px}.booking-service-notice{padding:14px;border:1px solid #D9D4C9;border-radius:8px;color:#14304F;background:#F4F1EA;font:13px/1.8 Arial,sans-serif}

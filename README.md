@@ -1,4 +1,4 @@
-# Dr Yassir Chaibi — v0.7.4
+# Dr Yassir Chaibi — v0.7.5
 
 Sources Git + build Cloudflare Workers / Static Assets / D1. Aucun déploiement, push Git, changement DNS ou migration distante effectué pour cette livraison.
 
@@ -13,11 +13,19 @@ Sources Git + build Cloudflare Workers / Static Assets / D1. Aucun déploiement,
 - Texte public français des quatre chapitres du PDF intégré (médical, pédiatrique, lasers, esthétique). Notes d’agence exclues des lecteurs. Arabe existant conservé pour relecture ; chirurgie et surveillance issus du contenu existant. Cette intégration ne constitue pas une validation médicale.
 - FAQ et Contact à onglets conservés ; logo du footer supprimé.
 
-## Réservation : distinction importante
+## Formulaire réel restauré — v0.7.5
 
-`validation/Validation-Finale-Sans-Logo-Footer.html` est l’aperçu autonome approuvé, avec formulaire RDV de démonstration (motif/message), sans envoi ni stockage.
+Le formulaire complet FR/AR est maintenant **visible dans le site généré**, avec nom, téléphone, email, motif, message facultatif, créneau et vérification. Il ne disparaît plus lorsque le service est inactif : un avis explique le statut et l’envoi reste bloqué.
 
-**Le site généré pour Cloudflare conserve le contact téléphonique/WhatsApp et la collecte publique suspendue.** Les API publiques de réservation restent bloquées même avec d’anciens flags distants. Le formulaire de démonstration n’est volontairement pas mis en production. Les modules d’administration/agenda/dossier clinique restent dans les sources ; leurs connexions et sécurités doivent être configurées et vérifiées séparément. Aucun accès professionnel n’est affiché dans le menu public.
+Les API existantes d’agenda et d’enregistrement D1 sont reconnectées dans le code. Une requête valide enregistre une **demande en attente**, pas un rendez-vous confirmé. Le motif/message ne sont pas ajoutés aux notifications externes génériques. Tests locaux avec D1/Turnstile simulés : payload complet, enregistrement et référence pending vérifiés. Aucun appel de réservation réel effectué.
+
+**Activation distante non effectuée.** Pour accepter des demandes réelles, les conditions suivantes sont toutes nécessaires : DB correctement liée/migrée, `BOOKING_ENABLED=true`, `AGENDA_ENABLED=true`, `LEGAL_READY=true`, **`PUBLIC_BOOKING_REVIEWED=true`**, clés Turnstile réelles et `RATE_LIMIT_SALT` secret. Le nouveau flag reste false dans le ZIP : il empêche qu’une ancienne configuration active la collecte par inadvertance. La validation juridique/médicale, les accès, les règles de conservation et le domaine Turnstile doivent être vérifiés avant cette bascule. Le simple fait de copier le ZIP ne suffit pas à activer la collecte.
+
+`validation/Validation-Finale-Sans-Logo-Footer.html` conserve l’aperçu autonome de comparaison, avec formulaire de démonstration sans envoi. Ce fichier n’est pas le site de production et n’est pas déployé dans dist.
+
+## Menu et ancres corrigés
+
+Le menu reprend exactement les destinations du HTML joint : Cabinet → `#docteur`, Dermatologie → `#dermatologie`, puis Pédia-dermato, Lasers, Chirurgie, Esthétique, Conseils et FAQ → leurs pages respectives. Sur les pages internes, les ancres reviennent à la bonne page d’accueil FR/AR. **Les liens du menu ne sont plus interceptés par le gestionnaire de popups** : Chirurgie ouvre bien la page de chirurgie ; seules les cartes et liens de lecture concernés ouvrent les lecteurs. Logo, recherche, informations et langues conservés. Footer sans logo.
 
 ## Installation et tests
 
@@ -33,7 +41,7 @@ npm run check:worker
 
 Le build crée `dist/`, les routes autonomes, sitemap, manifeste et hashes CSP, puis exécute ses vérifications d’artefacts et son contrôle HTTP statique. Les tests doivent être lancés **après le build** car ils contrôlent ses fichiers.
 
-Résultats de cette livraison dans `docs/` : 118 tests automatisés passés ; 48 scénarios de popups FR/AR desktop/mobile passés ; trois accès directs testés sans JavaScript ; audit SEO de 88 pages sans blocage ; compilation Worker à blanc réussie. Les tests historiques ont été adaptés pour retirer l’attente d’une section vidéo supprimée et attendre le refus 503 de la réservation suspendue. Aucun test distant du compte Cloudflare, d’Access, D1 ou des notifications n’a été effectué.
+Résultats de cette livraison dans `docs/` : 120 tests automatisés passés ; 48 scénarios de popups FR/AR desktop/mobile passés ; 32 destinations du menu et 4 parcours complets du formulaire testés ; trois accès directs testés sans JavaScript ; audit SEO de 88 pages sans blocage ; compilation Worker à blanc réussie. Les tests historiques ont été adaptés pour retirer l’attente d’une section vidéo supprimée et attendre le refus 503 de la réservation suspendue. Aucun test distant du compte Cloudflare, d’Access, D1 ou des notifications n’a été effectué.
 
 L’audit signale encore les dates de relecture médicale et sources bibliographiques manquantes pour certains conseils. À compléter avant publication définitive. L’absence de blocage technique n’est pas une certification juridique, médicale ou de sécurité.
 
@@ -44,7 +52,7 @@ Le ZIP ne contient ni `.git`, ni `node_modules`, ni credentials. `.gitignore` ex
 ```sh
 git init
 git add .
-git commit -m "Release v0.7.4 — popups, SEO, sticky menu, footer"
+git commit -m "Release v0.7.5 — popups, SEO, sticky menu, footer"
 # Ajouter ensuite votre propre URL de dépôt : git remote add origin ...
 # Puis pousser vers la branche souhaitée.
 ```
@@ -57,7 +65,7 @@ L’architecture est **Workers avec Static Assets + D1**, et non un simple uploa
 
 1. Dans `wrangler.jsonc`, choisir un nom de Worker adapté et **remplacer `REPLACE_WITH_YOUR_D1_DATABASE_ID` par l’ID réel de votre base autorisée**. Le binding doit rester `DB`. Aucun ancien ID de base n’est repris dans la configuration de livraison.
 2. Vérifier `vars.SITE_URL` (origine HTTPS, sans slash final) et la variable d’environnement de build `SITE_URL`. Le défaut est le domaine du projet, sans attester de son raccordement actuel. `node scripts/configure-target.mjs https://VOTRE-WORKER.VOTRE-SOUS-DOMAINE.workers.dev` change uniquement la configuration locale.
-3. Les valeurs livrées sont `BOOKING_ENABLED=false`, `NOTIFICATIONS_ENABLED=false`, `LEGAL_READY=false`. L’activation légale et des fonctionnalités privées ne doit intervenir qu’après vos vérifications réelles. Ces changements sont préparés localement, non appliqués au compte.
+3. Les valeurs livrées sont `BOOKING_ENABLED=false`, `NOTIFICATIONS_ENABLED=false`, `LEGAL_READY=false`, `PUBLIC_BOOKING_REVIEWED=false`. L’activation légale et des fonctionnalités privées ne doit intervenir qu’après vos vérifications réelles. Ces changements sont préparés localement, non appliqués au compte.
 4. Pour un **nouvel environnement vide uniquement**, créer une base avec `npx wrangler d1 create NOM`, reporter l’ID retourné puis appliquer les migrations après examen. Sur une base existante, vérifier les migrations et sauvegarder avant toute action. **Ne pas recréer ni réinitialiser une base de production.** Les scripts `maintenance/` ne sont jamais exécutés automatiquement.
 5. Configurer Cloudflare Access pour `/admin*` et `/api/admin*` avec les véritables issuer/audience, rôles et utilisateurs. Définir les secrets côté Cloudflare (`wrangler secret put ...`), jamais dans Git. Le fichier `.dev.vars.example` contient uniquement des exemples. Ne pas activer les notifications ou la collecte publique par simple copie de credentials.
 6. Sur Workers Builds connecté à votre dépôt : Node 24, build `npm run build:production && npm test && npm run seo:check`, déploiement `npx wrangler deploy`. Ou depuis une machine autorisée, après tous les contrôles : `npm run deploy:full`. **Ces commandes de publication ne sont pas exécutées dans cette livraison.**

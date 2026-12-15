@@ -20,6 +20,7 @@ export function initReaders(){
  function requestClose(){if(history.state?.cabinetReader)history.go(-(history.state.readerDepth||1));else{close();history.replaceState(null,'',base);routeEvent();}}
  // Track nested related links so closing always returns to the original page.
  document.addEventListener('click',ev=>{const a=ev.target.closest('a');if(!a||ev.defaultPrevented||ev.button!==0||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||a.target||a.hasAttribute('download'))return;
+ if(a.closest('.floating-header,footer,.crumbs'))return;
  const url=new URL(a.href,location.href);if(url.origin!==location.origin||url.search||url.hash||!readers[url.pathname])return;
  // Keep existing service chapter dialogs independent; enhance article links and the home cards.
  ev.preventDefault();ev.stopPropagation();const depth=d.open?(history.state?.readerDepth||1)+1:1;open(url.pathname,true,a);history.replaceState({...history.state,readerDepth:depth},'',url.pathname);

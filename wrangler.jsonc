@@ -27,6 +27,7 @@
     "AGENDA_ENABLED": "true",
     "CLINICAL_ENABLED": "true",
     "LEGAL_READY": "false",
-    "NOTIFICATIONS_ENABLED": "false"
+    "NOTIFICATIONS_ENABLED": "false",
+    "PUBLIC_BOOKING_REVIEWED": "false"
   }
 }
