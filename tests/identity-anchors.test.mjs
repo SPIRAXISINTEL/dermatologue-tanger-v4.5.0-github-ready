@@ -17,7 +17,7 @@ test('FR/AR identity graph shares IDs, exact supplied coordinates and root entit
 });
 test('home graph uses actual supplied metadata without an invented future modification date',()=>{
  const raw=homeJsonLd(origin,'ar',{title:'عنوان مطابق',description:'وصف مطابق'});
- const graph=JSON.parse(raw.replace(/^<script[^>]*>/,'').replace(/<\/script>$/,''))['@graph'];
+ const graph=JSON.parse(raw.replace(/^<script\b[^>]*>/i,'').replace(/<\/script\s*>$/i,''))['@graph'];
  assert.equal(graph[0].name,'عنوان مطابق');assert.equal(graph[0].description,'وصف مطابق');assert.equal(graph[0].dateModified,site.homeUpdated);
 });
 test('ProfilePage retains Person mainEntity and has no article-only mainEntityOfPage',()=>{
