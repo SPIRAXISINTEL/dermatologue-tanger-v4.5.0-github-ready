@@ -18,8 +18,22 @@ export async function onRequest(context){
  try{
   const url=new URL(request.url),path=url.pathname.replace(/^\/api\/?/,'').replace(/\/$/,'');const method=request.method;
   const bookingReady=!!env.DB&&env.BOOKING_ENABLED==='true'&&env.AGENDA_ENABLED==='true'&&env.LEGAL_READY==='true'&&env.PUBLIC_BOOKING_REVIEWED==='true'&&!!env.TURNSTILE_SITE_KEY&&!!env.TURNSTILE_SECRET_KEY&&!!env.RATE_LIMIT_SALT;
-  if(path==='config'&&method==='GET')return json({serviceStatus:bookingReady?'ready':'not_activated',bookingEnabled:bookingReady,agendaEnabled:bookingReady,turnstileSiteKey:bookingReady?env.TURNSTILE_SITE_KEY:''});
+  if(path==='config'&&method==='GET')return json({serviceStatus:bookingReady?'ready':(['BOOKING_ENABLED','AGENDA_ENABLED','LEGAL_READY','PUBLIC_BOOKING_REVIEWED'].every(k=>env[k]==='true')?'configuration_required':'not_activated'),bookingEnabled:bookingReady,agendaEnabled:bookingReady,turnstileSiteKey:bookingReady?env.TURNSTILE_SITE_KEY:''});
   if(((path==='appointments'&&method==='POST')||(path==='availability'&&method==='GET'))&&!bookingReady)fail('Le service n’est pas activé. Appelez le cabinet.',503);
+  if(path==='admin/booking-readiness'&&method==='GET'){
+   const user=await authenticate(request,env);permit(user,['doctor']);
+   const checks=Object.fromEntries(['BOOKING_ENABLED','AGENDA_ENABLED','LEGAL_READY','PUBLIC_BOOKING_REVIEWED'].map(k=>[k,env[k]==='true']));
+   for(const k of ['TURNSTILE_SITE_KEY','TURNSTILE_SECRET_KEY','RATE_LIMIT_SALT'])checks[k]=!!env[k];
+   checks.DB=!!env.DB;checks.schema=false;
+   if(env.DB)try{
+    await env.DB.prepare('SELECT id,preferred_time,consultation_reason,patient_message FROM appointments LIMIT 0').all();
+    await env.DB.prepare('SELECT starts_at,ends_at FROM calendar_blocks LIMIT 0').all();
+    await env.DB.prepare('SELECT key,count,expires_at FROM rate_limits LIMIT 0').all();
+    await env.DB.prepare('SELECT id,appointment_id,event,channel FROM notification_jobs LIMIT 0').all();
+    checks.schema=true;
+   }catch{}
+   return json({ready:Object.values(checks).every(Boolean),checks});
+  }
   if(!env.DB)fail('Database unavailable',503);
   if(path==='availability'&&method==='GET'){
    if(env.AGENDA_ENABLED!=='true'||env.BOOKING_ENABLED!=='true'||env.LEGAL_READY!=='true')fail('Agenda non activé. Appelez le cabinet.',503);

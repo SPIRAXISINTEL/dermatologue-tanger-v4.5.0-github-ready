@@ -14,7 +14,7 @@ for(const [i,url] of targets.entries()){
  const html=fs.readFileSync(file,'utf8');
  const h1=[...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];assert.equal(h1.length,1,file+' needs one H1');assert.equal(clean(h1[0][1]),i<6?cabinetMetadata[slugs[i%3]][i<3?'fr':'ar'].title:expected[i],file+' wrong page');
  const title=html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];assert.ok(title);assert.ok(!titles.has(title),'Duplicate title');titles.add(title);
- const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];assert.ok(main);const words=clean(main).split(/\s+/).length;if(i===6){assert.match(main,/<p class="lead">/);assert.equal((main.match(/<li class="guide">/g)||[]).length,6,file+' needs six advice cards');assert.ok(words<400,file+' advice hub must remain concise');}else assert.ok(words>=700,file+' too short');
+ const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];assert.ok(main);const words=clean(main).split(/\s+/).length;if(i===6){assert.match(main,/<p class="lead">/);assert.equal((main.match(/<li class="guide">/g)||[]).length,6,file+' needs six advice cards');assert.ok(words<400,file+' advice hub must remain concise');}else if(/data-service-hub/.test(main))assert.equal((main.match(/data-chapter-open=/g)||[]).length,6);else assert.ok(words>=700,file+' too short');
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];assert.ok(canonical?.endsWith(url),'Wrong canonical '+file);
  if(i===6)assert.ok(!/طنجة/.test(title+clean(h1[0][1])),'Local keyword in informational hub title');
  const jsons=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];assert.equal(jsons.length,1);JSON.parse(jsons[0][1]);

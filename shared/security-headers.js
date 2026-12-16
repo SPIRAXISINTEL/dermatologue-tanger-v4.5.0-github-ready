@@ -1,3 +1,4 @@
+import {inlineScripts} from './html-scripts.js';
 // The stricter policy is diagnostic ONLY. Do not promote it without browser tests.
 export const enforcedCSP = "object-src 'none'; base-uri 'self'; frame-ancestors 'self'";
 export const reportOnlyCSP = "default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'";
@@ -25,9 +26,9 @@ export function securityHeaders(response,request){
 // External modules/Turnstile retain their explicit sources. Enforced CSP is unchanged.
 export async function scriptHashPolicy(html){
  const hashes=new Set();
- for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)){
-  if(/\bsrc\s*=/i.test(m[1])||!m[2].trim())continue;
-  const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(m[2]));
+ for(const script of inlineScripts(html)){
+  if(script.external||!script.text.trim())continue;
+  const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(script.text));
   hashes.add("'sha256-"+btoa(String.fromCharCode(...new Uint8Array(bytes)))+"'");
  }
  return reportOnlyCSP.replace("script-src 'self'", "script-src 'self'"+(hashes.size?' '+[...hashes].join(' '):''));

@@ -40,7 +40,7 @@ export function illustratePage(html,slug,lang){
   // Some source translations use H2 where French uses H3; no heading is rewritten.
   html=html.replace(/<(h2|h3|p)>([\s\S]*?)<\/\1>/g,(all,tag,text)=>{
    if(done||!text.startsWith(r[lang]))return all;done=true;
-   return all+`<figure class="section-illustration" data-illustration="${r.key}-${r.index}" aria-hidden="true"><img src="${src}" width="306" height="290" alt="" loading="lazy" decoding="async"></figure>`;
+   return all+`<figure class="section-illustration" data-illustration="${r.key}-${r.index}"><img src="${src}" width="306" height="290" alt="${lang==='ar'?'رسم توضيحي: ':'Illustration : '}${r[lang]}" loading="lazy" decoding="async"></figure>`;
   });
  }
  return html;

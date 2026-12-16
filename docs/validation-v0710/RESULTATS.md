@@ -1,0 +1,14 @@
+# Résultats v0.7.10
+- 130 tests Node : PASS.
+- Build production, 88 pages SEO, 82 URL sitemap : PASS, aucun problème bloquant du contrôleur local.
+- HTTP réel Wrangler/workerd, 82 URL : PASS.
+- 96 scénarios popups FR/AR ordinateur/mobile : PASS, avec chargement différé et URL/Escape corrects.
+- 32 destinations menu FR/AR ordinateur/mobile : PASS.
+- 4 parcours formulaire avec API/Turnstile simulés : PASS.
+- API + véritable SQLite en mémoire : disponibilité, persistance motif/message et téléphone normalisé, idempotence, demandes pending, refus anti-spam, conflits de créneau et annulation : PASS. Vérification Turnstile simulée dans ce test.
+- Véritable D1 local migré + Worker : flags true + présence de paramètres locaux fictifs donnent bookingEnabled=true et des créneaux ; absence de paramètres => configuration_required. Aucune soumission de patient et aucun test Turnstile réel à distance.
+- Worker dry-run : PASS. 90 règles _headers au démarrage local.
+- 48 corps de chapitres distincts ; aucun article complet dans les hubs ; un seul chapitre par URL ; aucun titre principal dupliqué dans les pages publiques : PASS.
+- Audit npm production : 0 vulnérabilité.
+- CodeQL distant : NON exécuté. Les cinq motifs fournis ont été modifiés ; réanalyse GitHub nécessaire.
+- Déploiement / migrations distantes / contrôle des secrets de production : NON effectués.

@@ -1,0 +1,108 @@
+
+> dr-chaibi-site@0.7.10 db:local
+> wrangler d1 migrations apply DB --local
+
+
+ ⛅️ wrangler 4.170.0
+────────────────────
+Resource location: local 
+
+Use --remote if you want to access the remote instance.
+
+Migrations to be applied:
+┌──────────────────────────────┐
+│ name                         │
+├──────────────────────────────┤
+│ 0001_initial.sql             │
+├──────────────────────────────┤
+│ 0002_agenda.sql              │
+├──────────────────────────────┤
+│ 0003_appointment_details.sql │
+├──────────────────────────────┤
+│ 0004_clinical_workspace.sql  │
+├──────────────────────────────┤
+│ 0005_reference_catalogs.sql  │
+└──────────────────────────────┘
+? About to apply 5 migration(s)
+Your database may not be available to serve requests during the migration, continue?
+🤖 Using fallback value in non-interactive context: yes
+🌀 Executing on local database DB (f66b8595-d025-44e5-bc89-a32f69909509) from .wrangler/state/v3/d1:
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+🚣 8 commands executed successfully.
+┌──────────────────────────────┬────────┐
+│ name                         │ status │
+├──────────────────────────────┼────────┤
+│ 0001_initial.sql             │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0002_agenda.sql              │ 🕒️    │
+├──────────────────────────────┼────────┤
+│ 0003_appointment_details.sql │ 🕒️    │
+├──────────────────────────────┼────────┤
+│ 0004_clinical_workspace.sql  │ 🕒️    │
+├──────────────────────────────┼────────┤
+│ 0005_reference_catalogs.sql  │ 🕒️    │
+└──────────────────────────────┴────────┘
+🌀 Executing on local database DB (f66b8595-d025-44e5-bc89-a32f69909509) from .wrangler/state/v3/d1:
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+🚣 8 commands executed successfully.
+┌──────────────────────────────┬────────┐
+│ name                         │ status │
+├──────────────────────────────┼────────┤
+│ 0001_initial.sql             │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0002_agenda.sql              │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0003_appointment_details.sql │ 🕒️    │
+├──────────────────────────────┼────────┤
+│ 0004_clinical_workspace.sql  │ 🕒️    │
+├──────────────────────────────┼────────┤
+│ 0005_reference_catalogs.sql  │ 🕒️    │
+└──────────────────────────────┴────────┘
+🌀 Executing on local database DB (f66b8595-d025-44e5-bc89-a32f69909509) from .wrangler/state/v3/d1:
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+🚣 3 commands executed successfully.
+┌──────────────────────────────┬────────┐
+│ name                         │ status │
+├──────────────────────────────┼────────┤
+│ 0001_initial.sql             │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0002_agenda.sql              │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0003_appointment_details.sql │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0004_clinical_workspace.sql  │ 🕒️    │
+├──────────────────────────────┼────────┤
+│ 0005_reference_catalogs.sql  │ 🕒️    │
+└──────────────────────────────┴────────┘
+🌀 Executing on local database DB (f66b8595-d025-44e5-bc89-a32f69909509) from .wrangler/state/v3/d1:
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+🚣 18 commands executed successfully.
+┌──────────────────────────────┬────────┐
+│ name                         │ status │
+├──────────────────────────────┼────────┤
+│ 0001_initial.sql             │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0002_agenda.sql              │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0003_appointment_details.sql │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0004_clinical_workspace.sql  │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0005_reference_catalogs.sql  │ 🕒️    │
+└──────────────────────────────┴────────┘
+🌀 Executing on local database DB (f66b8595-d025-44e5-bc89-a32f69909509) from .wrangler/state/v3/d1:
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+🚣 6108 commands executed successfully.
+┌──────────────────────────────┬────────┐
+│ name                         │ status │
+├──────────────────────────────┼────────┤
+│ 0001_initial.sql             │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0002_agenda.sql              │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0003_appointment_details.sql │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0004_clinical_workspace.sql  │ ✅     │
+├──────────────────────────────┼────────┤
+│ 0005_reference_catalogs.sql  │ ✅     │
+└──────────────────────────────┴────────┘

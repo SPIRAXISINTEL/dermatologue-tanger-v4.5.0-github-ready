@@ -7,7 +7,7 @@ import {onRequest as pages} from '../functions/_middleware.js';
 test('exact inline script hashes apply to report-only, not enforced CSP',async()=>{
  const body='console.log("test")';const hash=createHash('sha256').update(body).digest('base64');
  const policy=await scriptHashPolicy(`<script>${body}</script><script src="/assets/test.js"></script>`);
- assert.ok(policy.includes(`'sha256-${hash}'`));assert.ok(policy.includes('https://challenges.cloudflare.com'));assert.ok(!enforcedCSP.includes('script-src'));
+ assert.ok(policy.includes(`'sha256-${hash}'`));assert.ok(policy.split(';').map(x=>x.trim().split(/\s+/)).find(x=>x[0]==='script-src').slice(1).some(token=>token==='https://challenges.cloudflare.com'));assert.ok(!enforcedCSP.includes('script-src'));
  assert.notEqual(await scriptHashPolicy(`<script>${body} </script>`),policy);
 });
 test('Pages response hashes match served HTML and does not create cookies',async()=>{

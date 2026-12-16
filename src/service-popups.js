@@ -1,7 +1,6 @@
 // Progressive enhancement: real links and prerendered direct routes work without JavaScript.
 export function initServicePopups(){
  const hub=document.querySelector('[data-service-hub]');if(!hub||hub.dataset.enhanced)return;hub.dataset.enhanced='true';
- for(const t of hub.querySelectorAll('template[data-chapter-template]'))t.replaceWith(t.content.cloneNode(true));
  const dialogs=[...hub.querySelectorAll('dialog[data-chapter]')],base=hub.dataset.base,hubTitle=hub.dataset.hubTitle;
  let active=null,returnFocus=null,originalOverflow='',timer=null;
  const dialogForPath=()=>dialogs.find(d=>new URL(d.dataset.url,location.origin).pathname===location.pathname);
@@ -12,7 +11,17 @@ export function initServicePopups(){
   document.body.style.overflow=originalOverflow;document.title=hubTitle;
   if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});returnFocus=null;
  }
- function open(dialog,{push=false,opener=null}={}){
+ async function open(dialog,{push=false,opener=null}={}){
+  if(dialog.dataset.ready!=='true'){
+   try{
+    const response=await fetch(dialog.dataset.url+'reader.json',{credentials:'same-origin'});
+    if(!response.ok)throw Error('Reader unavailable');
+    const data=await response.json();if(typeof data.heading!=='string'||typeof data.body!=='string')throw Error('Invalid reader');
+    dialog.querySelector('.service-popup-title').textContent=data.heading;
+    // Same-origin authored build fragment, not patient or remotely submitted HTML.
+    dialog.querySelector('.service-popup-copy').innerHTML=data.body;dialog.dataset.ready='true';
+   }catch{location.assign(dialog.dataset.url);return;}
+  }
   clearTimeout(timer);if(active===dialog)return;
   if(active)closeNow();returnFocus=opener||document.activeElement;
   active=dialog;originalOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
@@ -24,7 +33,7 @@ export function initServicePopups(){
  }
  function requestClose(){
   if(!active||active.classList.contains('is-closing'))return;
-  const finish=()=>{if(history.state?.cabinetPopup&&history.state.base===base){history.back();}else{closeNow();history.replaceState(null,'',base);routeChanged();}};
+  const finish=()=>{if(history.state?.cabinetPopup&&history.state.base===base){history.back();}else{closeNow();if(hub.dataset.selected){location.assign(base);return;}history.replaceState(null,'',base);routeChanged();}};
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)finish();
   else{active.classList.add('is-closing');timer=setTimeout(finish,150);}
  }

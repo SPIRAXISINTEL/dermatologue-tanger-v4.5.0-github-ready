@@ -1,0 +1,5 @@
+
+> dr-chaibi-site@0.7.10 test:integration
+> node tests/agenda-integration.mjs
+
+PASS: API + actual in-memory SQLite: availability, pending coexistence, persisted hour, idempotency, Turnstile rejection, confirmed exclusion, 409 conflict, cancellation release, no public patient details.

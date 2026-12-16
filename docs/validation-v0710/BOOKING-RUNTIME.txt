@@ -1,0 +1,1 @@
+PASS: actual local Worker + migrated D1: flags true plus local dummy key presence => bookingEnabled=true; real agenda returns available slots. Missing keys => configuration_required and disabled. Admin diagnostics blocked unauthenticated. No request submitted; no real Turnstile verification or production access.

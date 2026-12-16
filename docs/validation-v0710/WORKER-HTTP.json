@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "runtime": "Wrangler local workerd — real HTTP, not static server or mocked ASSETS",
+  "publicPages": 82,
+  "checks": [
+    "public GET/HEAD: no noindex, canonical and H1, JSON-LD",
+    "all referenced JS/CSS return 200",
+    "Worker sitemap includes all public URLs",
+    "robots allows public crawl",
+    "API config responds but booking fail-closed",
+    "admin protected",
+    "legal drafts remain noindex",
+    "unknown routes return 404"
+  ],
+  "remoteDeploymentVerified": false
+}

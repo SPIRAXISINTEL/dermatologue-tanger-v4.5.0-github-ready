@@ -1,3 +1,7 @@
+# Livraison courante : v0.7.10
+
+**Lire LIRE-AVANT-DEPLOIEMENT-v0710.md en priorité.** Activation du formulaire selon votre confirmation ; isolation SEO des chapitres ; correction des cinq motifs CodeQL fournis. Les notices ci-dessous sont historiques.
+
 # Livraison courante : v0.7.9 — Worker testé en HTTP local
 
 Commencer par **LIRE-AVANT-DEPLOIEMENT-v079.md**. Les notes suivantes sont historiques.
