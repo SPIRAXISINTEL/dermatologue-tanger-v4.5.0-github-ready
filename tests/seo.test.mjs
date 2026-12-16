@@ -5,7 +5,7 @@ import {validateEntries, resolveEntries} from '../scripts/build-content.mjs';
 import {renderEntry, renderIndex, homeJsonLd} from '../shared/seo-layout.js';
 import {onRequestGet as sitemap} from '../functions/sitemap.xml.js';
 const origin = 'https://dermatologue-tanger.com';
-const ld = html => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+const ld = html => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)].map(m => JSON.parse(m[1]));
 
 test('Le registre ne contient aucune erreur bloquante', () => { const r = validateEntries(entries); assert.deepEqual(r.errors, []); });
 test('Un article publié sans description valide est refusé', () => {
@@ -40,7 +40,7 @@ test('Les liens #conseils des guides deviennent de vrais liens', async () => {
 });
 test('Index /conseils/ et JSON-LD d’accueil valides', () => {
   assert.equal(ld(renderIndex({origin, lang: 'fr', items: [{title: 'A', description: 'd', updated: '2026-12-05', path: '/conseils/a/'}], altPaths: null}))[0]['@graph'][0]['@type'], 'CollectionPage');
-  assert.ok(JSON.parse(homeJsonLd(origin, 'ar', {title: 't', description: 'd'}).replace(/^<script[^>]*>|<\/script>$/g, ''))['@graph'].length >= 4);
+  assert.ok(ld(homeJsonLd(origin, 'ar', {title: 't', description: 'd'}))[0]['@graph'].length >= 4);
 });
 test('Sitemap : hreflang et lastmod, repli sans manifeste', async () => {
   const manifest = {pages: [{alt: {fr: '/conseils/a/', ar: '/ar/conseils/a/'}, paths: {fr: '/conseils/a/', ar: '/ar/conseils/a/'}, lastmod: '2026-12-05'}]};
