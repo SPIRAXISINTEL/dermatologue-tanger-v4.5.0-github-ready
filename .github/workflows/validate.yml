@@ -13,6 +13,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build:production
+      - run: npm run verify:ranking
       - run: npm test
-      - run: npm run seo:check
       - run: npm run check:worker
