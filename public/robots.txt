@@ -1,7 +1,26 @@
+# dermatologue-tanger.com — robots.txt v1.1
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /admin
 Disallow: /api
+Disallow: /api/admin
+Disallow: /api/booking
+Disallow: /preview
+Disallow: /*?preview=*
 
-Sitemap: https://cms-cms.jkharchafi.workers.dev/sitemap.xml
+# AI crawlers — allowed for citation/visibility, training refused (see Content-Signal)
+User-agent: GPTBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://dermatologue-tanger.com/sitemap.xml
