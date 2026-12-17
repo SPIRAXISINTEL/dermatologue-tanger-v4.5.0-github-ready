@@ -6,7 +6,7 @@ h1,h2,h3,.content-page main h1,.content-page main h2,.content-page main h3{color
 .button:hover,.content-page main .practical-button:hover{background:#23466B}
 .button svg,.navigation-pill>a>svg,.practical-tab>svg,.practical-icon>svg,.practical-card-icon>svg{stroke:#C9A227}
 .floating-header .identity-pill>span{display:none}
-.floating-header .identity-pill>img{object-fit:contain;width:76px;height:48px}
+.floating-header .identity-pill>img{object-fit:contain;width:76px;height:auto}
 .floating-header .navigation-pill a.nav-active{background:#14304F;color:#fff}
 .content-page main .practical-tab[aria-selected=true]{background:#14304F;color:#fff}
 .practical-callout{border-inline-start:2px solid #C9A227!important}
@@ -25,7 +25,7 @@ footer.section .legal-links{border-color:#ffffff33}footer.section .legal-links s
 @media(min-width:1200px){
 .floating-header,.content-page .floating-header,.legal-page .floating-header{display:flex;flex-wrap:nowrap;width:max-content;max-width:calc(100% - 24px);height:64px;min-height:64px;margin:8px auto;padding:8px 16px;gap:18px;border-radius:999px;justify-content:center}
 .floating-header .identity-pill{flex:0 0 auto;gap:0;padding:0;margin:0}
-.floating-header .identity-pill>img{width:76px;height:48px}
+.floating-header .identity-pill>img{width:76px;height:auto}
 .floating-header .navigation-pill{position:static;flex:0 0 auto;width:auto;min-width:0;order:0;gap:0;justify-content:center;flex-wrap:nowrap;padding:0;margin:0}
 .floating-header .navigation-pill a,html[dir=rtl] .floating-header .navigation-pill a{font-size:10.5px;padding:9px 7px;gap:5px;white-space:nowrap}
 .floating-header .navigation-pill a svg{width:16px;height:16px}
@@ -34,7 +34,7 @@ footer.section .legal-links{border-color:#ffffff33}footer.section .legal-links s
 .floating-header .country-button>svg{width:25px;height:25px}.floating-header .country-button{padding:0;gap:3px}
 .floating-header .social-media-bar{gap:0;padding-inline-start:5px;margin-inline-start:3px}.floating-header .social-media-bar .social-link,.floating-header .social-media-bar summary{width:23px;height:28px;padding:3px}
 }
-@media(max-width:600px){.floating-header .identity-pill>img{width:76px;height:50px}.floating-header .identity-pill>span{display:none}.hero-copy{padding-inline-start:14px}.phone-booking{grid-template-columns:1fr}.phone-booking h2{font-size:32px}.phone-booking-actions{flex-direction:row;flex-wrap:wrap}.phone-booking-actions .button{font-size:12px;padding:14px 16px}}
+@media(max-width:600px){.floating-header .identity-pill>img{width:76px;height:auto}.floating-header .identity-pill>span{display:none}.hero-copy{padding-inline-start:14px}.phone-booking{grid-template-columns:1fr}.phone-booking h2{font-size:32px}.phone-booking-actions{flex-direction:row;flex-wrap:wrap}.phone-booking-actions .button{font-size:12px;padding:14px 16px}}
 .content-page .contact,.content-page footer.section{background:#14304F;color:#fff}
 .content-page .contact h2,.content-page .contact h3,.content-page .contact p,.content-page .contact a,.content-page .contact .eyebrow,.content-page .contact .hours{color:#fff}
 .content-page footer.section a,.content-page footer.section .footer-bottom{color:#fff}

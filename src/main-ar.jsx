@@ -3,7 +3,7 @@ import './readers-v074.js';
 import {initFlowBackground} from './flow-background.js';
 import {cabinetHome} from '../content/cabinet-release.mjs';
 const homeContent=cabinetHome.ar;
-import {doctor480,doctor768,logo,doctor,guide0,guide1,guide2,guide3,guide4,guide5,expertise0,expertise1,expertise2,expertise3,expertise4,expertise5} from './image-assets.js';
+import {doctor480,doctor768,doctor,guide0,guide1,guide2,guide3,guide4,guide5,expertise0,expertise1,expertise2,expertise3,expertise4,expertise5} from './image-assets.js';
 import {patientArticles} from './patient-articles.js';
 import {guideSlugs} from '../content/guide-slugs.mjs';
 import React, { useEffect, useRef, useState } from 'react';
