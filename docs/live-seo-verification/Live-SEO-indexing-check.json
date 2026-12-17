@@ -1,0 +1,857 @@
+{
+  "publicChapters": 52,
+  "passed": 52,
+  "sitemapStatus": 200,
+  "sitemapURLs": 82,
+  "sitemapProductionOnly": true,
+  "pages": [
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/biopsies-exereses/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/deroulement-suivi/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/evaluation-lesion/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/gestes-cibles/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/preparer-intervention/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/questions-chirurgie/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/adolescent-acne/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/consultation-enfant/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/enfant-peau/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/enfant-peau/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/enfant-peau/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/preparer-consultation/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/dermatologie-pediatrique-tanger/questions-parents/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/questions-parents/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/questions-parents/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/epilation-diode/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/epilation-diode/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/epilation-diode/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/evaluation-laser/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/evaluation-laser/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/evaluation-laser/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/laser-co2-fractionne/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/led-medicale/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/led-medicale/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/led-medicale/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/parcours-laser/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/parcours-laser/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/parcours-laser/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/lasers-medicaux-tanger/questions-laser/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/evaluation-esthetique/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/evaluation-esthetique/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/evaluation-esthetique/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/injections-esthetiques/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/injections-esthetiques/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/injections-esthetiques/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/parcours-precautions/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/parcours-precautions/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/parcours-precautions/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/questions-esthetique/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/questions-esthetique/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/questions-esthetique/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/soins-peelings-microneedling/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/biopsies-exereses/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/deroulement-suivi/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/evaluation-lesion/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/gestes-cibles/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/preparer-intervention/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/questions-chirurgie/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/adolescent-acne/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/consultation-enfant/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/enfant-peau/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/enfant-peau/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/enfant-peau/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/nourrisson-eczema/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/preparer-consultation/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/dermatologie-pediatrique-tanger/questions-parents/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/questions-parents/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/questions-parents/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/lasers-medicaux-tanger/epilation-diode/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/lasers-medicaux-tanger/epilation-diode/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/lasers-medicaux-tanger/epilation-diode/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/lasers-medicaux-tanger/evaluation-laser/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/lasers-medicaux-tanger/evaluation-laser/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/lasers-medicaux-tanger/evaluation-laser/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/lasers-medicaux-tanger/laser-co2-fractionne/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/lasers-medicaux-tanger/led-medicale/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/lasers-medicaux-tanger/led-medicale/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/lasers-medicaux-tanger/led-medicale/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/lasers-medicaux-tanger/parcours-laser/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/lasers-medicaux-tanger/parcours-laser/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/lasers-medicaux-tanger/parcours-laser/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/lasers-medicaux-tanger/questions-laser/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/medecine-esthetique-tanger/cheveux-cuir-chevelu/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/medecine-esthetique-tanger/evaluation-esthetique/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/medecine-esthetique-tanger/evaluation-esthetique/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/medecine-esthetique-tanger/evaluation-esthetique/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/medecine-esthetique-tanger/injections-esthetiques/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/medecine-esthetique-tanger/injections-esthetiques/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/medecine-esthetique-tanger/injections-esthetiques/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/medecine-esthetique-tanger/parcours-precautions/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/medecine-esthetique-tanger/parcours-precautions/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/medecine-esthetique-tanger/parcours-precautions/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/medecine-esthetique-tanger/questions-esthetique/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/medecine-esthetique-tanger/questions-esthetique/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/medecine-esthetique-tanger/questions-esthetique/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    },
+    {
+      "path": "/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "status": 200,
+      "final": "https://dermatologue-tanger.com/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "hops": 0,
+      "robots": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "canonical": [
+        "<link rel=\"canonical\" href=\"https://dermatologue-tanger.com/medecine-esthetique-tanger/soins-peelings-microneedling/\">"
+      ],
+      "xRobots": null,
+      "inSitemap": true,
+      "passed": true
+    }
+  ],
+  "legalRedirects": [
+    {
+      "url": "https://dermatologue-tanger.com/mentions-legales.html",
+      "chain": [
+        {
+          "status": 301,
+          "location": "https://dermatologue-tanger.com/mentions-legales"
+        }
+      ],
+      "final": "https://dermatologue-tanger.com/mentions-legales",
+      "status": 200
+    },
+    {
+      "url": "https://dermatologue-tanger.com/cookies.html",
+      "chain": [
+        {
+          "status": 308,
+          "location": "/cookies"
+        }
+      ],
+      "final": "https://dermatologue-tanger.com/cookies",
+      "status": 200
+    },
+    {
+      "url": "https://dermatologue-tanger.com/confidentialite.html",
+      "chain": [
+        {
+          "status": 308,
+          "location": "/confidentialite"
+        }
+      ],
+      "final": "https://dermatologue-tanger.com/confidentialite",
+      "status": 200
+    },
+    {
+      "url": "https://dermatologue-tanger.com/ar/mentions-legales.html",
+      "chain": [
+        {
+          "status": 308,
+          "location": "/ar/mentions-legales"
+        }
+      ],
+      "final": "https://dermatologue-tanger.com/ar/mentions-legales",
+      "status": 200
+    },
+    {
+      "url": "https://dermatologue-tanger.com/ar/cookies.html",
+      "chain": [
+        {
+          "status": 308,
+          "location": "/ar/cookies"
+        }
+      ],
+      "final": "https://dermatologue-tanger.com/ar/cookies",
+      "status": 200
+    },
+    {
+      "url": "https://dermatologue-tanger.com/ar/confidentialite.html",
+      "chain": [
+        {
+          "status": 308,
+          "location": "/ar/confidentialite"
+        }
+      ],
+      "final": "https://dermatologue-tanger.com/ar/confidentialite",
+      "status": 200
+    }
+  ]
+}
