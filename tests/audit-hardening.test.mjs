@@ -27,7 +27,7 @@ test('all explicit noreferrer links also explicitly use noopener',()=>{
 test('security contact is real existing cabinet phone and is not expired',()=>{
  const s=fs.readFileSync('public/.well-known/security.txt','utf8');assert.match(s,/Contact: tel:\+212539320407/);const expiry=s.match(/Expires: (.+)/)[1];assert.ok(Date.parse(expiry)>Date.parse('2026-12-02'));assert.ok(Date.parse(expiry)<=Date.parse('2027-12-02'));
 });
-test('patient search is sent in POST body and bilingual cookie settings stay noindex',()=>{
+test('patient search is sent in POST body and bilingual public cookie pages allow indexing',()=>{
  const s=fs.readFileSync('src/ClinicalWorkspace.jsx','utf8');assert.ok(s.includes("call('patients/search','POST',{q})"));assert.ok(!s.includes('patients?q='));
- for(const prefix of ['','ar/']){const h=fs.readFileSync('public/'+prefix+'cookies.html','utf8');assert.ok(h.includes('id="parametres"'));assert.ok(h.includes('content="noindex, follow"'));assert.ok(h.includes('name="color-scheme"'));}
+ for(const prefix of ['','ar/']){const h=fs.readFileSync('public/'+prefix+'cookies.html','utf8');assert.ok(h.includes('id="parametres"'));assert.ok(h.includes('content="index, follow, max-image-preview:large"'));assert.ok(h.includes('name="color-scheme"'));}
 });

@@ -4,4 +4,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 
-Sitemap: https://cms-cms.jkharchafi.workers.dev/sitemap.xml
+Sitemap: https://dermatologue-tanger.com/sitemap.xml

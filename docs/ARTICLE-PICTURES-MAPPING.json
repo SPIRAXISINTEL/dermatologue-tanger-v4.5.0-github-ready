@@ -1,0 +1,363 @@
+{
+  "baseCommit": "56b60a3876976123a28f06ddd26e83a753a6f4fc",
+  "sourceDriveId": "1qUVYlnbwY9HMzaHkHnnSjHt8oVDDti5R",
+  "images": [
+    {
+      "asset": "src/assets/expertise-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.42 (3).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        630
+      ]
+    },
+    {
+      "asset": "src/assets/expertise-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46 (4).jpeg",
+      "crop": [
+        60,
+        394,
+        839,
+        905
+      ],
+      "size": [
+        779,
+        511
+      ]
+    },
+    {
+      "asset": "src/assets/expertise-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46 (5).jpeg",
+      "crop": [
+        60,
+        389,
+        839,
+        904
+      ],
+      "size": [
+        779,
+        515
+      ]
+    },
+    {
+      "asset": "src/assets/expertise-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46 (6).jpeg",
+      "crop": [
+        60,
+        456,
+        839,
+        973
+      ],
+      "size": [
+        779,
+        517
+      ]
+    },
+    {
+      "asset": "src/assets/expertise-4.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (7).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/expertise-5.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (6).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/guide-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.42.jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/guide-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.42 (2).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/guide-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.42 (4).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/guide-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.42 (6).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/guide-4.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.43 (1).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/guide-5.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.43 (3).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-child-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.43 (6).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-child-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.43 (7).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-child-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44.jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-child-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (2).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-laser-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (4).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-laser-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (5).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-laser-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (6).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-laser-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (7).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-surgery-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (1).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-surgery-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (2).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-surgery-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (3).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-surgery-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (4).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-aesthetic-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (7).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-aesthetic-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (8).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-aesthetic-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45 (5).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-aesthetic-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46.jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-faq-0.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46 (2).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-faq-1.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.43 (4).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        631
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-faq-2.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (2).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/illustration-faq-3.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (3).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/photo-consultation-enfant.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (1).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/photo-questions-parents.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (3).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/photo-parcours-laser.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.44 (8).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/photo-questions-laser.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.45.jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/photo-questions-esthetique.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46 (2).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    },
+    {
+      "asset": "src/assets/photo-questions-chirurgie.webp",
+      "original": "WhatsApp Image 2026-12-22 at 02.33.46 (1).jpeg",
+      "crop": null,
+      "size": [
+        1400,
+        933
+      ]
+    }
+  ]
+}

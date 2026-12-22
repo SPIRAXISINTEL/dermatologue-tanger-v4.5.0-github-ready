@@ -1,0 +1,13 @@
+
+> dr-chaibi-site@0.7.10 seo:check
+> node scripts/seo-check.mjs
+
+Sitemap : 88 adresses (hors articles D1).
+88 pages contrôlées.
+⚠ /ar/confidentialite: aucune donnée structurée
+⚠ /ar/cookies: aucune donnée structurée
+⚠ /ar/mentions-legales: aucune donnée structurée
+⚠ /confidentialite: aucune donnée structurée
+⚠ /cookies: aucune donnée structurée
+⚠ /mentions-legales: aucune donnée structurée
+✓ Aucun problème bloquant.

@@ -5,7 +5,7 @@ export const site = {
   clinicName: { fr: 'Cabinet du Dr Yassir Chaibi', ar: 'عيادة د. ياسر شعيبي' },
   tagline: { fr: 'Dermatologie & esthétique · Tanger', ar: 'طب الجلد والتجميل · طنجة' },
   phone: '+212539320407', phoneDisplay: '05 39 32 04 07',
-  whatsapp: '+212639320407', // distinct du fixe : à indiquer comme tel partout
+  whatsapp: '+212661712484', // distinct du fixe : à indiquer comme tel partout
   address: { street: '39, avenue Prince Moulay Abdellah', city: 'Tanger', postalCode: '90000', country: 'MA' },
   geo: null, // repris du guide ; à vérifier sur Google Maps
   mapUrl: 'https://maps.app.goo.gl/NuFWofurxiVVA5K78',

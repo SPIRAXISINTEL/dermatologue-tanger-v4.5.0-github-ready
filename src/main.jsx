@@ -19,7 +19,7 @@ const guideImages = [guide0,guide1,guide2,guide3,guide4,guide5];
 
 const PHONE = '+212539320407';
 const MAP = 'https://maps.app.goo.gl/NuFWofurxiVVA5K78';
-const WHATSAPP = 'https://wa.me/212639320407';
+const WHATSAPP = 'https://wa.me/212661712484';
 const treatments = [
   { title: 'Grains de beauté & dermoscopie', category: 'EXAMEN DERMATOLOGIQUE', icon: ScanLine, text: 'Un examen permet d’évaluer les lésions cutanées et de discuter de leur surveillance.' },
   { title: 'Acné & cicatrices', category: 'PEAU', icon: Sparkles, text: 'Comprendre les questions à aborder lors d’une consultation.' },

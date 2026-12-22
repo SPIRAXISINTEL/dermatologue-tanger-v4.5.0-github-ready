@@ -28,11 +28,11 @@ test('Pages static admin fails closed without Access identity; no asset access',
  const r=await pages({request:new Request('https://example.com/admin/'),env:{CF_ACCESS_ISSUER:'https://test-team.cloudflareaccess.com',CF_ACCESS_AUD:'test-audience'},next:async()=>{reached=true;return new Response('PRIVATE');}});
  assert.equal(r.status,401);assert.equal(reached,false);assert.match(r.headers.get('X-Robots-Tag'),/noindex/);assert.match(r.headers.get('Cache-Control'),/no-store/);
 });
-test('Six preparatory legal pages stay noindex without canonical/alternate hints',()=>{
+test('Six public legal pages allow indexing with canonical',()=>{
  for(const prefix of ['', 'ar/'])for(const slug of ['mentions-legales','confidentialite','cookies']){
   const h=fs.readFileSync(new URL('../public/'+prefix+slug+'.html',import.meta.url),'utf8');
-  assert.match(h,/<meta name="robots" content="noindex, follow">/);
-  assert.ok(!/<link rel="(?:canonical|alternate)"/.test(h));
+  assert.match(h,/<meta name="robots" content="index, follow, max-image-preview:large">/);
+  assert.ok(/<link rel="canonical"/.test(h));
  }
 });
 test('Portrait variants are smaller than the original; header uses thumbnail',()=>{

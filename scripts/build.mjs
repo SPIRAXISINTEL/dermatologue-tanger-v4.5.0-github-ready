@@ -79,6 +79,13 @@ await fs.writeFile('dist/robots.txt',`User-agent: *\nContent-Signal: search=yes,
 console.log('Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.');
 
 await (await import('./finalize-v074.mjs')).finalizeReaders(domain);
+// Public legal pages are indexable by owner request; keep sitemap and canonical URLs consistent.
+const legalManifest=JSON.parse(await fs.readFile('dist/seo-manifest.json','utf8'));
+for(const slug of ['mentions-legales','confidentialite','cookies']){
+ const paths={fr:'/'+slug,ar:'/ar/'+slug};
+ if(!legalManifest.pages.some(p=>p.paths?.fr===paths.fr))legalManifest.pages.push({paths,alt:paths});
+}
+await fs.writeFile('dist/seo-manifest.json',JSON.stringify(legalManifest,null,2));
 // Use the finalized manifest for the downloadable static sitemap as well as the Worker.
 const sitemapResponse=await (await import('../functions/sitemap.xml.js')).onRequestGet({request:new Request(domain+'/sitemap.xml'),env:{SITE_URL:domain,ASSETS:{fetch:async()=>new Response(await fs.readFile('dist/seo-manifest.json','utf8'),{headers:{'Content-Type':'application/json'}})}}});
 await fs.writeFile('dist/sitemap.xml',await sitemapResponse.text());

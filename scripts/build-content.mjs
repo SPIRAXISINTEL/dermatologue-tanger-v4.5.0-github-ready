@@ -92,7 +92,7 @@ export async function buildContentPages({domain, dist = 'dist', strict = process
       if(serviceChapters[e.slug])for(const chapter of splitServiceHtml(r.html,e.slug,lang).chapters){
         const chapterUrl=entryPath(e,lang)+chapter.id+'/';
         await write(chapterUrl,renderEntry({origin:domain,lang,e:{...r,alternateTitle:titleOf(e,lang==='ar'?'fr':'ar'),related:relatedFor(e,lang)},altPaths:{fr:entryPath(e,'fr')+chapter.id+'/',ar:entryPath(e,'ar')+chapter.id+'/'},popupChapter:chapter}));
-        await fs.writeFile(path.join(dist,chapterUrl,'reader.json'),JSON.stringify({heading:chapter.headingText,body:chapter.body}));
+        await fs.writeFile(path.join(dist,chapterUrl,'reader.json'),JSON.stringify({heading:chapter.headingText,body:`<img src="${chapter.src}" alt="" width="1200" height="800" style="display:block;width:100%;height:auto;border-radius:12px;margin:0 0 24px" decoding="async">`+chapter.body}));
       }
     }
     if(serviceChapters[e.slug])for(const c of serviceChapters[e.slug])manifest.push({alt:{fr:entryPath(e,'fr')+c.id+'/',ar:entryPath(e,'ar')+c.id+'/'},paths:Object.fromEntries(e.langs.map(l=>[l,entryPath(e,l)+c.id+'/'])),lastmod:e.updated});

@@ -6,7 +6,7 @@ import * as images from '../src/image-assets.js';
 import worker from '../worker/index.js';
 import {site} from '../shared/site-config.js';
 test('Image URLs are external, fingerprinted and point to the original bytes',()=>{
- assert.equal(Object.keys(images).length,38);
+ assert.equal(Object.keys(images).length,fs.readdirSync('src/assets').filter(n=>/\.(png|webp)$/.test(n)).length);
  for(const [key,url] of Object.entries(images)){
   assert.match(url,/^\/img\/content\/[a-z0-9-]+\.[a-f0-9]{12}\.(png|webp)$/);
   const file=fs.readFileSync(new URL('../public'+url,import.meta.url));
