@@ -6,10 +6,10 @@
     {
       "url": "/",
       "status": 200,
-      "title": "Dermatologue à Tanger | Dr Yassir Chaibi",
+      "title": "Dermatologie à Tanger | Dermatologue Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Dr Yassir Chaibi, dermatologue à Tanger",
-      "sha256": "df993e0a8e89f20adba23b33fe6d62030bddefa03138643f85fa6ab13e3ce008"
+      "sha256": "a28aa66516e4fded6a3756c1a40101cd7ad25e60b8b22c437ad7538670ef3e5d"
     },
     {
       "url": "/ar/",
@@ -17,7 +17,7 @@
       "title": "طبيب الأمراض الجلدية بطنجة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "د. ياسر شعيبي، طبيب الأمراض الجلدية بطنجة",
-      "sha256": "c2749d42eb834e3af676779a7a2885280bae63deef50f8897553c416f49e3f27"
+      "sha256": "a7dc5b6c1b30f678359af1ad343f8c9ac6301a0631a2f9e51ec3416d12bfe32b"
     },
     {
       "url": "/dermatologie-medicale-tanger/",
@@ -25,7 +25,7 @@
       "title": "Dermatologie médicale à Tanger | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Dermatologie médicale à Tanger",
-      "sha256": "6debadf80abb86a9a75bec8d302ad9b6072f641402ab2a468301140a85844503"
+      "sha256": "855e14663501eaa04f756a55d7a626757465d4116101797d6ea634a58df30264"
     },
     {
       "url": "/ar/dermatologie-medicale-tanger/",
@@ -33,7 +33,7 @@
       "title": "طب الأمراض الجلدية بطنجة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "استشارات الأمراض الجلدية بطنجة",
-      "sha256": "adc2a1fb4eef2bcb5a29623d7a9edb52ae8a81f6661eff2eb58a90f27ee87ae4"
+      "sha256": "476f0a7770ef05c760a99adc643bb0b3abf8b905a7416b416c2e9b686919fef1"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/",
@@ -41,7 +41,7 @@
       "title": "Chirurgie dermatologique à Tanger | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Chirurgie dermatologique à Tanger",
-      "sha256": "2e0011c182e1a2a1d2033460c067fa39c66a8368b826089ba2f5f727cb8c43d0"
+      "sha256": "50f160209bd86842dadfd14ae7085eb7c4361c0f229f58c710f49434bbb69e1b"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/",
@@ -49,7 +49,7 @@
       "title": "الجراحة الجلدية بطنجة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الجراحة الجلدية بطنجة",
-      "sha256": "55e4998defbd182c27dd894dbe921a4fe6cc55462d8d47bcdfb9c12874b0a5d3"
+      "sha256": "fdb6a9d9a0836a9c8ad45fcc4b76448d26aaa704618d5001d599062c5b3c0b5c"
     },
     {
       "url": "/medecine-esthetique-tanger/",
@@ -57,7 +57,7 @@
       "title": "Médecine esthétique à Tanger | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Médecine esthétique à Tanger : une approche médicale et personnalisée",
-      "sha256": "2f100493f66c23cc14924df750dd922f5d78e321b41a56d18e542602322ae08a"
+      "sha256": "2257f59bc9ff84eab6d948c8a1400f7db4efdc8f4cbd129f10c0ba84d0befaa4"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/",
@@ -65,7 +65,7 @@
       "title": "الطب التجميلي بطنجة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الطب التجميلي بطنجة: مقاربة طبية وشخصية",
-      "sha256": "df8077537ab11c5a63b38b7b21a7b5867cc360cc7140db83473a82ca2bfa85d0"
+      "sha256": "388a9e82403078b2139f99f648c6fc37e819ff23a442ec241b2246a22c779e83"
     },
     {
       "url": "/lasers-medicaux-tanger/",
@@ -73,7 +73,7 @@
       "title": "Laser à Tanger : épilation diode & CO₂ | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Lasers médicaux à Tanger : diode, CO₂ fractionné et LED",
-      "sha256": "309dea8db8d236727881810767e9e125436ae6ab0c7e6e5a3b0ffbf9a56ef921"
+      "sha256": "582d212599b78e10ad39f66e132bf25b64caf618a8e1ebd284cfd00f2f5b27f0"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/",
@@ -81,7 +81,7 @@
       "title": "الليزر الطبي بطنجة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الليزر الطبي بطنجة: الدايود وCO₂ الجزئي والعلاج الضوئي LED",
-      "sha256": "6719ed442d921b05fcccd99746a800d162c1b1547fb055bc23d3c2833c60d336"
+      "sha256": "da28ce8de2dc30955279b7c28c14e416f4d305a7fbc42214022fb8d9f3f750ef"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/",
@@ -89,7 +89,7 @@
       "title": "Dermatologie de l'enfant à Tanger | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Dermatologie de l&#39;enfant à Tanger",
-      "sha256": "72bd45719e94d5fda8c66d48794c8c338936cb154ebc5ff6c522d4dfd9e18b6c"
+      "sha256": "0e95a74db92ae11e9fe3debce4c35c9bcb2dc305e93974aa9cb2d7f82642f6b5"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/",
@@ -97,7 +97,7 @@
       "title": "الأمراض الجلدية عند الأطفال بطنجة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الأمراض الجلدية عند الأطفال بطنجة",
-      "sha256": "7f1c4f9eb6f6639658c6fbccc16c510b697c9caa324c2271db92092a52c933b6"
+      "sha256": "094f14266057c191e937b13919586376a35d3792ed8e4a8b1b12bd12fed931a9"
     },
     {
       "url": "/faq-preparer-consultation/",
@@ -105,7 +105,7 @@
       "title": "FAQ consultation dermatologue à Tanger | Dr Chaibi",
       "lang": "fr-MA",
       "h1": "FAQ et préparation de votre consultation dermatologique à Tanger",
-      "sha256": "bda018b69e9eb301c3bfaf379ad2e7ca4bd3aae18ced81db78c0acbbfaa09950"
+      "sha256": "bdbbd75c5092f8da4f6b34233a93343d1e0dd1c125c2e569e46a6fbb93c255f3"
     },
     {
       "url": "/ar/faq-preparer-consultation/",
@@ -113,7 +113,7 @@
       "title": "الأسئلة الشائعة والاستعداد للاستشارة | طبيب جلد بطنجة",
       "lang": "ar-MA",
       "h1": "الأسئلة المتكررة والاستعداد لاستشارتكم الجلدية في طنجة",
-      "sha256": "940f6e4628ee551e21e2e283118a1b33b23cc72a87d93eaf4cd99c45c9db5fe4"
+      "sha256": "a803f22901dcd4f0f7f4d7ccbca1a1103fb49ccddf10a58ea264e2d98669959e"
     },
     {
       "url": "/contact/",
@@ -121,7 +121,7 @@
       "title": "Contact et rendez-vous | Dermatologue à Tanger",
       "lang": "fr-MA",
       "h1": "Contact, accès et rendez-vous au cabinet à Tanger",
-      "sha256": "6aee7979071fffe3477a4c3fd7920c1ae810f15a2a377b1f684a3f16404929c9"
+      "sha256": "8c8c3df12c52c7b4da1c57f896bdb1670c2995e7f5b474dec75379cf857f7c0e"
     },
     {
       "url": "/ar/contact/",
@@ -129,7 +129,7 @@
       "title": "الاتصال وحجز موعد | طبيب جلدية بطنجة",
       "lang": "ar-MA",
       "h1": "الاتصال والوصول وحجز موعد بالعيادة في طنجة",
-      "sha256": "31fed6582a8986915556588551ee898c3c024dd1e1544c29793dcaba10261435"
+      "sha256": "fa14b64e9c6f75ec71daefb3c0ba562159200fa8e91136100782495c47e41f7d"
     },
     {
       "url": "/ar/conseils/",
@@ -137,7 +137,7 @@
       "title": "نصائح للعناية بالبشرة | عيادة د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "نصائح للعناية بالبشرة",
-      "sha256": "736acc64e97ac6757c72fb340d735f28b0865f238b0ddde5751b6fdc86da0287"
+      "sha256": "37bfac2a801388e827443d7a3f4bd22128e104a7df924b2c45b54cfd4f9037c0"
     },
     {
       "url": "/conseils/",
@@ -145,7 +145,7 @@
       "title": "Conseils dermatologiques à Tanger | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Conseils dermatologiques à Tanger",
-      "sha256": "eeb95ead896048a0d915341bae0d4934af215b503c2b72dc963360b1d21bf9bf"
+      "sha256": "641fe76582c1c2c2441a13e9ee1c23f5e67072258ba8af0b24fcdff3dec8d6c6"
     },
     {
       "url": "/conseils/acne-adulte/",
@@ -153,7 +153,7 @@
       "title": "Acné : mieux comprendre sa peau | Dr Yassir Chaibi, Tanger",
       "lang": "fr-MA",
       "h1": "Acné : mieux comprendre sa peau",
-      "sha256": "7625aa73d3d74155e6a7173ba9c74255e931cf91d794ef476aa61704ec7c6521"
+      "sha256": "a647b53cd1325f8a65c5033e9036653932cfdadf9fcdd76bcaff1f3a18acc716"
     },
     {
       "url": "/ar/conseils/acne-adulte/",
@@ -161,7 +161,7 @@
       "title": "حب الشباب: فهم أفضل لبشرتكم | د. ياسر شعيبي, طنجة",
       "lang": "ar-MA",
       "h1": "حب الشباب: فهم أفضل لبشرتكم",
-      "sha256": "250f6117c8f80d9b04ed266a28fd27c30b3711b70d4368a5a82d4643dd1f6556"
+      "sha256": "e23cd56b91e0b5f8112a77dfb72980d2c6f779d51ebaaf0f01a2f64afce7fb31"
     },
     {
       "url": "/conseils/chute-de-cheveux/",
@@ -169,7 +169,7 @@
       "title": "Chute de cheveux : quand consulter ? | Dr Yassir Chaibi, Tanger",
       "lang": "fr-MA",
       "h1": "Chute de cheveux : quand consulter ?",
-      "sha256": "c6247b43f905682e7d3cda960425d630519bcc331ffcb21a5dc79051d061b510"
+      "sha256": "c2affdf8a1d27bab22902cea4020bf687e15bda5afee98ba7b1ea0509c6bf56f"
     },
     {
       "url": "/ar/conseils/chute-de-cheveux/",
@@ -177,7 +177,7 @@
       "title": "تساقط الشعر: متى تجب استشارة الطبيب؟ | د. ياسر شعيبي, طنجة",
       "lang": "ar-MA",
       "h1": "تساقط الشعر: متى تجب استشارة الطبيب؟",
-      "sha256": "b4cc2016815b4fe870626ff80d81e5f3374abc7f2af9cb0b1153a73031c74561"
+      "sha256": "25fec8efb62684436ab3177fc424174504ba6b2c23d8341828e190d9a3f6f085"
     },
     {
       "url": "/conseils/taches-pigmentaires/",
@@ -185,7 +185,7 @@
       "title": "Taches pigmentaires | Dr Yassir Chaibi, Tanger",
       "lang": "fr-MA",
       "h1": "Taches pigmentaires : comprendre sa peau",
-      "sha256": "0cb5cfe5d8b1279fb6533b3407c356ade28c353c1acb0053debe3d2d38a403e4"
+      "sha256": "9d7349d4be8cf36140003b6366efc8d7006d52ba670f0816d8d29665d92cb6c4"
     },
     {
       "url": "/ar/conseils/taches-pigmentaires/",
@@ -193,7 +193,7 @@
       "title": "البقع الصبغية وتغيرات لون البشرة | د. ياسر شعيبي, طنجة",
       "lang": "ar-MA",
       "h1": "البقع الصبغية وتغيرات لون البشرة",
-      "sha256": "055ffa68b061f0a298fb7d41082dffc19b2f1f25287993856be859e1f3d1303b"
+      "sha256": "7143c9fcb494d9197b3aafafb82db1453a8a080a9e661a197683a5b6a260b377"
     },
     {
       "url": "/conseils/protection-solaire/",
@@ -201,7 +201,7 @@
       "title": "Le soleil et votre peau | Dr Yassir Chaibi, Tanger",
       "lang": "fr-MA",
       "h1": "Le soleil et votre peau",
-      "sha256": "3eff0b31ace563975caa44778881c7be93985ea0ec59d5fdb8e4bdbc7d2a78af"
+      "sha256": "2c8c4a34fcffba58978630226b1d31f37fded534faab713d199102be94a28606"
     },
     {
       "url": "/ar/conseils/protection-solaire/",
@@ -209,7 +209,7 @@
       "title": "الشمس وحماية البشرة في الحياة اليومية | د. ياسر شعيبي, طنجة",
       "lang": "ar-MA",
       "h1": "الشمس وحماية البشرة في الحياة اليومية",
-      "sha256": "b0c7699e30d36f8b1eb6df6f48a0da7a9066bae534ceea11ef9059342785b272"
+      "sha256": "8df8e105146b780a419dafd10172ea425e53c4f69aa1f8c9e27bc5ff724fa078"
     },
     {
       "url": "/conseils/cicatrices-acne/",
@@ -217,7 +217,7 @@
       "title": "Cicatrices d’acné | Dr Yassir Chaibi, Tanger",
       "lang": "fr-MA",
       "h1": "Comprendre les cicatrices",
-      "sha256": "dbbd20c484ad65b7c1e22703891b98851dcedc13a49dbe7e9188329a3d35aa45"
+      "sha256": "467dd9cc72011748c9f535931815eb70764f427b3469713c692d8854e7911852"
     },
     {
       "url": "/ar/conseils/cicatrices-acne/",
@@ -225,7 +225,7 @@
       "title": "فهم ندوب البشرة وآثار حب الشباب | د. ياسر شعيبي, طنجة",
       "lang": "ar-MA",
       "h1": "فهم ندوب البشرة وآثار حب الشباب",
-      "sha256": "37b747d16079f5c2d5cb74d3cb3ef62eb3bb247fab7ee92b2bc16ed5bccbb7e4"
+      "sha256": "c513d52bf4f4755603e41697cd36b5190c2d5d47e36947a9dd247637e26d1846"
     },
     {
       "url": "/conseils/preparer-rendez-vous-dermatologue/",
@@ -233,7 +233,7 @@
       "title": "Préparer votre rendez-vous | Dr Yassir Chaibi, Tanger",
       "lang": "fr-MA",
       "h1": "Préparer votre rendez-vous",
-      "sha256": "dce867eba9b2db22774bebe57466119011f5002afa4400fcde6b828001c1513b"
+      "sha256": "6ff117335ce449c9de0515e05d4fc32e89ee9f20500384ece9c8a8be279a2bd7"
     },
     {
       "url": "/ar/conseils/preparer-rendez-vous-dermatologue/",
@@ -241,7 +241,7 @@
       "title": "الاستعداد لموعدكم عند طبيب الجلد | د. ياسر شعيبي, طنجة",
       "lang": "ar-MA",
       "h1": "الاستعداد لموعدكم عند طبيب الجلد",
-      "sha256": "1788fc0e5632913b2aa015d63878a48448c8ba10689fe0bb16bee49340793c2d"
+      "sha256": "36091bc0f5b425b4219c66cf2f875b50bcf1fa187ceffc8d45a1584c3e8230b8"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/evaluation-lesion/",
@@ -249,7 +249,7 @@
       "title": "Évaluer une lésion cutanée | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Évaluer une lésion cutanée",
-      "sha256": "7b2da7d90ae1b9fb9407b83f37f6ad6be96fe95864e39d184b54a1f0ff16c328"
+      "sha256": "b2c417a024375e3562ae44b7e2cf6bf1e6f911a64ef147db8e711eb15b8ddd4f"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/biopsies-exereses/",
@@ -257,7 +257,7 @@
       "title": "Biopsies et exérèses | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Biopsies et exérèses — informations aux patients",
-      "sha256": "85b9e097dc9469820d089fb9495cc88938650151a4f84f4a2aee560498ab878a"
+      "sha256": "ae544bec21e88cdc8923db751759a3b342efa79cad59bb77d9a65c24111aa440"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/gestes-cibles/",
@@ -265,7 +265,7 @@
       "title": "Ongles, verrues et gestes ciblés | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Ongles, verrues et gestes ciblés",
-      "sha256": "64085903a03cde4dde90efa2541aaf5d626be794347e445a2c81b8e44d911475"
+      "sha256": "f34aabd145cc494d0b7fd2c6f8156c3bd64e8f771b712f11e780cbccbd45012a"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/deroulement-suivi/",
@@ -273,7 +273,7 @@
       "title": "Déroulement et suivi | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Déroulement et suivi — informations aux patients",
-      "sha256": "2e9ddd2422d499bd837ab0a9617ee92a7d7909d02b0b10f457563a22364ae60b"
+      "sha256": "f401815dc03a0249d5b02cd4d2c55e27fec03f9f3b76b522712f1534f32afdbe"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/preparer-intervention/",
@@ -281,7 +281,7 @@
       "title": "Préparer votre intervention | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Préparer votre intervention",
-      "sha256": "7b207bf5fcfc35369e64c952d7834b434f840b55cc215f2ad0a425d0e771be3e"
+      "sha256": "107245b57613b0c929dbf4acd9856d3fbcc4de8dd5a675043c084b5ffec2ba1a"
     },
     {
       "url": "/chirurgie-dermatologique-tanger/questions-chirurgie/",
@@ -289,7 +289,7 @@
       "title": "Questions sur la chirurgie | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Questions sur la chirurgie",
-      "sha256": "cb61b47de06c50ae6bf0b340a7bf3a407ed828efd6fdd692c965b6f340598d17"
+      "sha256": "b80fce82c46e0c3ef2d2f87b2ecf3ebe4f0f3d3901317c418e8530adf2a83b60"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
@@ -297,7 +297,7 @@
       "title": "تقييم آفة جلدية | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "تقييم آفة جلدية — معلومات للمرضى",
-      "sha256": "c3c6e574d4f6421e50273d1be1a2a4436a1f7327a2a98e7e3ca2270d4cd7afcb"
+      "sha256": "fbddfe48e038f00aee7f3cd7214d638d82a98af221ddbcce3eb4f6589ac371de"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
@@ -305,7 +305,7 @@
       "title": "الخزعات والاستئصال | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الخزعات والاستئصال — معلومات للمرضى",
-      "sha256": "899b9c9b10a7728dbb0781380fd805e4de792ecb25a8333d57db1ce2bc9f9bec"
+      "sha256": "391d8d1925d1f3a0e7fcf2c2993aadcfc0173716d73c0850c36a0d46936ec23b"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
@@ -313,7 +313,7 @@
       "title": "الأظافر والثآليل والتدخلات الموجهة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الأظافر والثآليل والتدخلات الموجهة",
-      "sha256": "483a6d6bcc67f09ae523efc3fdabb012afff628b281639e18f99c0a00877147b"
+      "sha256": "6a0f8725e56787fcbf00643ef90425ce6a82f396581107c9d34a0765fca3d779"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
@@ -321,7 +321,7 @@
       "title": "مراحل التدخل والمتابعة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "مراحل التدخل والمتابعة — معلومات للمرضى",
-      "sha256": "e1794c118b3a14f4f134a8bfdb85125ba3f4e92a1eb6af22ba9b7f37b0f76e16"
+      "sha256": "d6cf93ea08220693cd64cb02b1bfd471ddf90487e21ea44daf54079e80aa6de7"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
@@ -329,7 +329,7 @@
       "title": "الاستعداد للتدخل | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الاستعداد للتدخل — معلومات للمرضى",
-      "sha256": "f46e1ec4a251e13577320766e85e5ec2e25686ac149be8f8df2f460d82265547"
+      "sha256": "27f04e00f76ef8ebf787d28093dfad13810592f7c4ab32b7ad0ea2052ca0e51e"
     },
     {
       "url": "/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
@@ -337,7 +337,7 @@
       "title": "أسئلة حول الجراحة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "أسئلة حول الجراحة — معلومات للمرضى",
-      "sha256": "46c3d7f109816d4f5be84f6378d4a82c9bd8fca6cb5ece3dbd3b177676f163a6"
+      "sha256": "b4e91a50853bab354f4816ebc7641320cc42933e020d13bffd7ab87ec48e2ee1"
     },
     {
       "url": "/medecine-esthetique-tanger/evaluation-esthetique/",
@@ -345,7 +345,7 @@
       "title": "Votre évaluation esthétique | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Votre évaluation esthétique",
-      "sha256": "a50da3f697ce98b5208c1bb27043fdde5e52cb193ee09be6b756897f9f278c06"
+      "sha256": "e6a199af157ea36267a339150830ee0b6580cba13f34e06a159f1953c982b643"
     },
     {
       "url": "/medecine-esthetique-tanger/soins-peelings-microneedling/",
@@ -353,7 +353,7 @@
       "title": "Soins, peelings et microneedling | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Soins, peelings et microneedling",
-      "sha256": "f6eb1f69960594ab2c34b6c01a72ff385d945cad92f625a843587f2a3b124472"
+      "sha256": "62c275fe2ca8042e9d6b64b86edcfcc7e4eff9768edaf202deaa568cfb9878cb"
     },
     {
       "url": "/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
@@ -361,7 +361,7 @@
       "title": "Cheveux et cuir chevelu | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Cheveux et cuir chevelu — informations aux patients",
-      "sha256": "4f68724378c022b49f80ff84510df988b3ac194a36008ac7b01bd5f3a06265e2"
+      "sha256": "871f6b2135efbdf6e3ec2e071537c1e4e361f2efdd968f2f3221a30b561cebde"
     },
     {
       "url": "/medecine-esthetique-tanger/injections-esthetiques/",
@@ -369,7 +369,7 @@
       "title": "Les injections esthétiques | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Les injections esthétiques",
-      "sha256": "a4e9e160bfa3f6d1c9e4f3e8effaf7a4fa565a2d2324fb4dcaf0373b14399fa2"
+      "sha256": "01e89687ef95d15a61522f0be129f81cdb2cab0314be9fb10efa825f40b82a32"
     },
     {
       "url": "/medecine-esthetique-tanger/parcours-precautions/",
@@ -377,7 +377,7 @@
       "title": "Votre parcours et les précautions | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Votre parcours et les précautions",
-      "sha256": "8283f8755bd85bacc60d0239743cefa8cb31fd89e711fde8e23f57a6dc2baab8"
+      "sha256": "cc5e759ddc94505252a087b5283c0abd7726e557c35514b9113b357a17e1c0c9"
     },
     {
       "url": "/medecine-esthetique-tanger/questions-esthetique/",
@@ -385,7 +385,7 @@
       "title": "Questions sur la médecine esthétique | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Questions sur la médecine esthétique",
-      "sha256": "9f919ee3764ebd6c429748e0c6ca9842454a9199f11b60b01461f01108b28b16"
+      "sha256": "d45be75083202d6eb3735a4d7a071f9428c4a4a8fd523e73a52525e1a488d8fb"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/evaluation-esthetique/",
@@ -393,7 +393,7 @@
       "title": "التقييم التجميلي | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "التقييم التجميلي — معلومات للمرضى",
-      "sha256": "762ae10d28846250c35ec95cf1f7fe8b3b001ab4504aa3f81619af398568576f"
+      "sha256": "c7d87fe831691bce00a765473821ed2f6f27ecfe6a4f557c45091160db4bc2db"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
@@ -401,7 +401,7 @@
       "title": "العناية والتقشير والوخز الدقيق | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "العناية والتقشير والوخز الدقيق",
-      "sha256": "401b6e4b4871ac382908f2aa55a15d3e13f0d68766905e701745678eb3bb782c"
+      "sha256": "77f9e8957f5d325e9faad31901938c7c1939ad99cf55391bd8cedd5ab7c123e0"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
@@ -409,7 +409,7 @@
       "title": "الشعر وفروة الرأس | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الشعر وفروة الرأس — معلومات للمرضى",
-      "sha256": "ace520449d1751d8ce92f49731341c34cfe478f8669bc5f418c2d5d5b261786c"
+      "sha256": "e1198b67c579b9e6be6e200daae4b61b3e1b189b90cfd51d015cd5f08df5a14b"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/injections-esthetiques/",
@@ -417,7 +417,7 @@
       "title": "الحقن التجميلي | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الحقن التجميلي — معلومات للمرضى",
-      "sha256": "00e8d3bb8ee48660642623c97c9b5323c48d206b884fc281c1344b3c97034290"
+      "sha256": "50f7c93c8dc346e72ff9c281cbb024572a1a913ea207f8198822e4f9b77a49f1"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/parcours-precautions/",
@@ -425,7 +425,7 @@
       "title": "مسار العلاج والاحتياطات | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "مسار العلاج والاحتياطات — معلومات للمرضى",
-      "sha256": "8602b228daa99bc30b0286e214c3cd7b49733e62e29e9dad0d8a36e7355c45d2"
+      "sha256": "2ffde7bcdb2067d85791bff4549eed327fe9fe600fb2997c86d3768f0a9b8bbd"
     },
     {
       "url": "/ar/medecine-esthetique-tanger/questions-esthetique/",
@@ -433,7 +433,7 @@
       "title": "أسئلة حول الطب التجميلي | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "أسئلة حول الطب التجميلي — معلومات للمرضى",
-      "sha256": "9e07918ab92de2a659f520b6104271504cdc9b346e5cceaaa06b43461f8af3cf"
+      "sha256": "2fbdcf0a48e5c433a93cecda9f2dee0466971fea1baff548eadb6a942cb2bcf8"
     },
     {
       "url": "/lasers-medicaux-tanger/evaluation-laser/",
@@ -441,7 +441,7 @@
       "title": "Évaluation avant un laser | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Évaluation avant un laser",
-      "sha256": "649a2405d6dbaebc3b627edd41df7d7091a75371b11f68edde509a24631bd7f1"
+      "sha256": "5f1e71fc9f38c5bea4a852b708cb48108a88907a6c41442f581b0de8f11fc1e3"
     },
     {
       "url": "/lasers-medicaux-tanger/epilation-diode/",
@@ -449,7 +449,7 @@
       "title": "Épilation laser diode | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Épilation laser diode — informations aux patients",
-      "sha256": "5711ecf8e18fa023a4b85146335a9a7212e8e6d3f2cbc771f8caa46de9aae8b3"
+      "sha256": "332c3808d2a0d539eda9873fdaf829f762cefaf3e0e7307334429d47e9f82503"
     },
     {
       "url": "/lasers-medicaux-tanger/laser-co2-fractionne/",
@@ -457,7 +457,7 @@
       "title": "Laser CO₂ fractionné | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Laser CO₂ fractionné — informations aux patients",
-      "sha256": "e391bf89a7d1306bf3b072a7a3fdfe7d50ce64ee3ab16806e8c79f8a11e2167c"
+      "sha256": "db170aa13839414245b1ac88efb24a2468affa2a7d60909b0789e4b076098639"
     },
     {
       "url": "/lasers-medicaux-tanger/led-medicale/",
@@ -465,7 +465,7 @@
       "title": "LED médicale | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "LED médicale — informations aux patients",
-      "sha256": "0d85dea02a97d9e16d3d6a7e7bb552c44ba55090512e3646b139d329bfea31e7"
+      "sha256": "4df858f413eebbbdb7c541915f2394a7a4eb9a334b6ca6f1c6e4db6a70b19832"
     },
     {
       "url": "/lasers-medicaux-tanger/parcours-laser/",
@@ -473,7 +473,7 @@
       "title": "Votre parcours laser | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Votre parcours laser — informations aux patients",
-      "sha256": "c4319e4ab05c9d5fd7e13c6d631224556dc5dbca1289c64d3300eb96534e2f7c"
+      "sha256": "3f87a10b78ac19fb23b245e5c146a5279dda2ef5ce5a63e9e255a73d6e2a0c7e"
     },
     {
       "url": "/lasers-medicaux-tanger/questions-laser/",
@@ -481,7 +481,7 @@
       "title": "Questions sur les lasers | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Questions sur les lasers",
-      "sha256": "d609d28a01cf1f2623df9368079bdf9068afa81cdfcf77c972c7410132154a9c"
+      "sha256": "74a4b496c31eee5728cb7df5f8ecfae84e79b536374dd206117f72f1eb48d430"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/evaluation-laser/",
@@ -489,7 +489,7 @@
       "title": "التقييم قبل الليزر | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "التقييم قبل الليزر — معلومات للمرضى",
-      "sha256": "f9249bd5d6d0add76a89cc1370cc3cc29c7fbdbca8432c99890795e4c342f0b6"
+      "sha256": "c49f6e60eee58ee7af6888b8e6a743d87dab4f6885cd08eda851c47986fda989"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/epilation-diode/",
@@ -497,7 +497,7 @@
       "title": "إزالة الشعر بليزر الدايود | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "إزالة الشعر بليزر الدايود",
-      "sha256": "e48d377f29e496d317ff48e0169e6a6e027e6e60e410d1b958ebc77e9e5e323d"
+      "sha256": "564b553ef7eb53cfde257ce4e7a01dc4eb85275bdc4d9fa8781c65a87bfcf3b4"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
@@ -505,7 +505,7 @@
       "title": "ليزر CO₂ الجزئي | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "ليزر CO₂ الجزئي — معلومات للمرضى",
-      "sha256": "5588cd0bc0872c8f440f73e25c61442f9e67747a7ba5392b68783beb406acd95"
+      "sha256": "c62b1247f616cc2842e098210dd0942374c8d25c7e12f18e779627081c9d306d"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/led-medicale/",
@@ -513,7 +513,7 @@
       "title": "العلاج الضوئي LED | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "العلاج الضوئي LED — معلومات للمرضى",
-      "sha256": "f22c0d7c42df708cf82f3f9afe9d9208aea58ed65ae0f25681be2cea2a164d82"
+      "sha256": "2793e6ee6cf68592ef7a4f7ce2c2641980c6a687fabf3fb6b9f01b9c1ccb8af5"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/parcours-laser/",
@@ -521,7 +521,7 @@
       "title": "مسار العلاج بالليزر | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "مسار العلاج بالليزر — معلومات للمرضى",
-      "sha256": "ac8a3bc31865efbd270b37baff3eb915665c927c99d3068449571cbee4929f9d"
+      "sha256": "000f53abff0cf65d25b5a91ca151efc34562f121ef12b395deaeae2f1bb0191b"
     },
     {
       "url": "/ar/lasers-medicaux-tanger/questions-laser/",
@@ -529,7 +529,7 @@
       "title": "أسئلة حول الليزر | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "أسئلة حول الليزر — معلومات للمرضى",
-      "sha256": "240f64db09cb31c54e5b8be160ca22dfddf778bbecd48a0a56054e9ddbddf121"
+      "sha256": "663003d38df10d63f4334407f02941f37057ddc2acf110812c25a2fff61cc39f"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/nourrisson-eczema/",
@@ -537,7 +537,7 @@
       "title": "Nourrisson : eczéma et soins de la peau | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Nourrisson : eczéma et soins de la peau",
-      "sha256": "fddde3e4cd7a86c84a50b7ef7d19cf70bdcb760228078c29c7aad20bc3d5bc6a"
+      "sha256": "f26a56ca5ed56f5b9caebec22698a122d45d8fc72c51b8c1a7b88130e1699b7a"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/enfant-peau/",
@@ -545,7 +545,7 @@
       "title": "Enfant : eczéma, verrues et infections | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Enfant : eczéma, verrues et infections",
-      "sha256": "e55c1c486451270bf42f9f0dfc69d90f1f726c16592fb528f47f10db90fe617a"
+      "sha256": "459e7d3269480711d85337da56b23cd0ef12ef2865af060ebbd4539886e1d4d7"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/adolescent-acne/",
@@ -553,7 +553,7 @@
       "title": "Adolescent : acné, peau et cheveux | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Adolescent : acné, peau et cheveux",
-      "sha256": "c7c134c70032cef43bcb582d00f02142a37d6f98806491955c267f554786c01b"
+      "sha256": "5d48e738a46197d4ea1245d244a0a369c4c49330ca2a601ccda997921e8ecc4a"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/consultation-enfant/",
@@ -561,7 +561,7 @@
       "title": "La consultation de votre enfant | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "La consultation de votre enfant",
-      "sha256": "70e4d82477e4184a31037b6aafcf563f0680b6dc151e0527c233b19b92a00760"
+      "sha256": "76e30e4a968d1cdd9ba795e612b76402c9b4f352b2d6a39b03e6cef1290065e9"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/preparer-consultation/",
@@ -569,7 +569,7 @@
       "title": "Préparer la consultation | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Préparer la consultation",
-      "sha256": "cd9871716d073805d91ab33fbf01292ee255ebbb383f3355598ee1153fac0f8e"
+      "sha256": "127675f95bd262655ce2e760d55caa4a0d0073fcc1124017c047cb0b355d24f9"
     },
     {
       "url": "/dermatologie-pediatrique-tanger/questions-parents/",
@@ -577,7 +577,7 @@
       "title": "Questions des parents et rendez-vous | Dr Yassir Chaibi",
       "lang": "fr-MA",
       "h1": "Questions des parents et rendez-vous",
-      "sha256": "765aebc6a6a62f18067cf2c5cc225c873e4aaaa911a5dc44d73293ef43641a4f"
+      "sha256": "f312088eec0d9669b89d8218baa43cfaa2be2da4245056a114c72b0e2f865b07"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
@@ -585,7 +585,7 @@
       "title": "الرضيع: الأكزيما والعناية بالجلد | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الرضيع: الأكزيما والعناية بالجلد",
-      "sha256": "18026544630f81d66c680e9302f89312234edb7e6aa188123cb19ea91837255b"
+      "sha256": "c11662226f2f943f7a5fdbb2d610363298d3cefdc6b717749f53aef0fd65fab1"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/enfant-peau/",
@@ -593,7 +593,7 @@
       "title": "الطفل: الأكزيما والثآليل والعدوى | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "الطفل: الأكزيما والثآليل والعدوى",
-      "sha256": "c01b512768f38d61b3bbc069a912bdbf0e285dda1708bf169d762641c2cf3d1c"
+      "sha256": "26c4744d8c5c2a2106f6e8687cfd71f3c310bf459d414cccf2462f53333c1886"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
@@ -601,7 +601,7 @@
       "title": "المراهق: حب الشباب والجلد والشعر | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "المراهق: حب الشباب والجلد والشعر",
-      "sha256": "792d859fedc6e7d07deb669eb572abfca936d853e1b71d8f86b0510aa45f44ab"
+      "sha256": "d506f761f3ac1485ad8389232411ccc85ac5d712bd5c41d629f27b128725046e"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
@@ -609,7 +609,7 @@
       "title": "استشارة الطفل | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "استشارة الطفل — معلومات للمرضى",
-      "sha256": "43001f6dc2e9f92653920a68b9e2fe325a7dfbac17d61bdac9fd148995a4368c"
+      "sha256": "aa5df473d63c5da70fa6c6bfb911ca6906055604039b0fa748ce6113537c68c2"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
@@ -617,7 +617,7 @@
       "title": "التحضير للاستشارة | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "التحضير للاستشارة — معلومات للمرضى",
-      "sha256": "0e5bf5d7e84b1ac38f483e9262c4c4156f494008d6dfcea48cd1805b470588d4"
+      "sha256": "27cdc160ac5e7fb25c7d882fb6d178861394db896fb83c4c79c8d0a9c8123d54"
     },
     {
       "url": "/ar/dermatologie-pediatrique-tanger/questions-parents/",
@@ -625,7 +625,7 @@
       "title": "أسئلة الوالدين والموعد | د. ياسر شعيبي",
       "lang": "ar-MA",
       "h1": "أسئلة الوالدين والموعد — معلومات للمرضى",
-      "sha256": "387362d7f6bf3f76c6c41d1247d70a1b8fb0432624add1c87e696a0a8fd0544e"
+      "sha256": "55e835694365ea035410204f8a7fccac8363fb5a6e81c4cb139a20ffe021e5bb"
     }
   ]
 }

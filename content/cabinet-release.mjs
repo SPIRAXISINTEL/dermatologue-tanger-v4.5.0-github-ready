@@ -88,8 +88,8 @@ export const cabinetMetadata={
 export const cabinetHome={
   "fr": {
     "title": "Dr Yassir Chaibi, dermatologue à Tanger",
-    "seoTitle": "Dermatologue à Tanger | Dr Yassir Chaibi",
-    "description": "Dr Yassir Chaibi, dermatologue à Tanger : dermatologie médicale et pédiatrique, chirurgie, lasers médicaux et médecine esthétique. Sur rendez-vous.",
+    "seoTitle": "Dermatologie à Tanger | Dermatologue Dr Yassir Chaibi",
+    "description": "Dermatologie à Tanger avec le Dr Yassir Chaibi : soins médicaux et pédiatriques, chirurgie cutanée, lasers et médecine esthétique. Sur rendez-vous.",
     "heroDescription": "Votre peau mérite une attention médicale personnalisée. Qu’il s’agisse d’une maladie de la peau, des cheveux ou des ongles, d’une lésion à examiner ou d’un projet de laser ou de médecine esthétique, chaque prise en charge commence par l’écoute, un examen adapté et des explications claires. Le cabinet reçoit les nourrissons, les enfants, les adolescents et les adultes. Il propose la dermatologie médicale et pédiatrique, la chirurgie dermatologique, les lasers médicaux et la médecine esthétique, selon l’indication et après une évaluation personnalisée.",
     "subtitle": "Peau • cheveux • ongles • muqueuses",
     "cards": [

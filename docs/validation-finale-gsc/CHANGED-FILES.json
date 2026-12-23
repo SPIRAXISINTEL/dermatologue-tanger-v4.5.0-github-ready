@@ -1,0 +1,7 @@
+[
+  "shared/legacy-public-routes.js",
+  "functions/_middleware.js",
+  "worker/index.js",
+  "public/_redirects",
+  "tests/legacy-public-routes.test.mjs"
+]

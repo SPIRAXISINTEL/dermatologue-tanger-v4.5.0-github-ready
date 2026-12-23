@@ -6,7 +6,8 @@ import {ArrowRight,Phone,ShieldCheck,RefreshCw,LockKeyhole,CheckCircle2,Info} fr
 import {loadTurnstile,turnstileHint} from './turnstile.js';
 const preview=import.meta.env.VITE_UI_PREVIEW==='true';
 export default function AppointmentRequest({lang='fr'}){
- const [step,setStep]=useState(1),[date,setDate]=useState(today),[slot,setSlot]=useState(null);
+ const [step,setStep]=useState(1),[date,setDate]=useState(''),[slot,setSlot]=useState(null);
+ useEffect(()=>{setDate(today());},[]);
  const form=useRef(null);
  const ar=lang==='ar',tr=(fr,arabic)=>ar?arabic:fr;
  const [configAttempt,setConfigAttempt]=useState(0),[configStatus,setConfigStatus]=useState('loading');

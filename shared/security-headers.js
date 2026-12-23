@@ -1,7 +1,7 @@
 import {inlineScripts} from './html-scripts.js';
 // The stricter policy is diagnostic ONLY. Do not promote it without browser tests.
 export const enforcedCSP = "object-src 'none'; base-uri 'self'; frame-ancestors 'self'";
-export const reportOnlyCSP = "default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'";
+export const reportOnlyCSP = "default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'";
 // No report collector is configured: violations appear in the browser console.
 // This avoids sending URLs or potentially private context to an external collector.
 export function securityHeaders(response,request){
@@ -18,7 +18,7 @@ export function securityHeaders(response,request){
  if(/^\/(?:admin|api)(?:\/|$)/.test(url.pathname)){
   headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');headers.set('Referrer-Policy','no-referrer');
  }
- if(response.status===200&&url.pathname.startsWith('/img/content/'))headers.set('Cache-Control','public, max-age=31536000, immutable');
+ if(response.status===200&&/^\/(?:img\/(?:content|responsive)|assets)\//.test(url.pathname))headers.set('Cache-Control','public, max-age=31536000, immutable');
  return headers;
 }
 

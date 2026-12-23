@@ -1,0 +1,43 @@
+{
+  "aliases": [
+    {
+      "path": "/sitemap-cms.xml",
+      "redirect": 301,
+      "final": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/articles/",
+      "redirect": 301,
+      "final": "/conseils/",
+      "status": 200
+    },
+    {
+      "path": "/Dermatologue",
+      "redirect": 301,
+      "final": "/docteur/",
+      "status": 200
+    },
+    {
+      "path": "/index.html",
+      "redirect": 301,
+      "final": "/",
+      "status": 200
+    },
+    {
+      "path": "/ar/index.html",
+      "redirect": 301,
+      "final": "/ar/",
+      "status": 200
+    },
+    {
+      "path": "/ar",
+      "redirect": 301,
+      "final": "/ar/",
+      "status": 200
+    }
+  ],
+  "publicRoutesChecked": 88,
+  "retiredVideos": 410,
+  "unknownURLs": 404
+}

@@ -1,0 +1,11 @@
+# Fixed legacy aliases for Pages static handling. Functions also enforce these routes.
+/index.html / 301
+/ar/index.html /ar/ 301
+/ar /ar/ 301
+/sitemap-cms.xml /sitemap.xml 301
+/articles /conseils/ 301
+/articles/ /conseils/ 301
+/ar/articles /ar/conseils/ 301
+/ar/articles/ /ar/conseils/ 301
+/Dermatologue /docteur/ 301
+/Dermatologue/ /docteur/ 301

@@ -1,3 +1,4 @@
+import {responsiveHTML,inlinePublicCSS} from './optimize-public-html.mjs';
 import {publicChrome} from '../shared/public-chrome.generated.js';
 import {scriptHashPolicy} from '../shared/security-headers.js';
 import {build} from 'vite';
@@ -75,7 +76,7 @@ await fs.mkdir('dist/admin',{recursive:true});await fs.rename('dist/admin.html',
 // Prevent Pages' default SPA fallback returning the homepage for deleted URLs.
 await fs.copyFile('seo/404.html','dist/404.html');
 // Worker routing lives in worker/index.js and wrangler.jsonc.
-await fs.writeFile('dist/robots.txt',`User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: ${domain}/sitemap.xml\n`);
+await fs.writeFile('dist/robots.txt',`User-agent: *\n# Content-Signal policy: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: ${domain}/sitemap.xml\n`);
 console.log('Bilingual pages prerendered. Runtime booking/notifications are controlled by Worker variables and bindings.');
 
 await (await import('./finalize-v074.mjs')).finalizeReaders(domain);
@@ -95,6 +96,7 @@ async function htmlFiles(dir){let out=[];for(const entry of await fs.readdir(dir
 let hashRules='\n# Generated CSP hashes: diagnostic only. Rebuild after editing inline scripts.\n';
 for(const file of await htmlFiles('dist')){
  let html=await fs.readFile(file,'utf8');
+ if(!file.includes('/admin/')&&!file.endsWith('/404.html')&&!file.endsWith('/analytics-frame.html'))html=await inlinePublicCSS(responsiveHTML(html));
  if(!file.includes('/admin/')&&!file.endsWith('/404.html')){
   if(!/name="theme-color"/.test(html))html=html.replace('</head>','<meta name="theme-color" content="#14304F"></head>');
   if(!/rel="icon"/.test(html))html=html.replace('</head>','<link rel="icon" type="image/png" href="/img/favicon.png"></head>');
@@ -108,6 +110,9 @@ for(const file of await htmlFiles('dist')){
  for(const route of routes)hashRules+=route+'\n  Content-Security-Policy-Report-Only: '+policy+'\n';
 }
 await fs.appendFile('dist/_headers',hashRules);
+// Lazy chapter payloads receive the same responsive image markup as direct HTML routes.
+async function optimizeReaderPayloads(dir){for(const e of await fs.readdir(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory())await optimizeReaderPayloads(f);else if(e.name==='reader.json'){const r=JSON.parse(await fs.readFile(f,'utf8'));r.body=responsiveHTML(r.body);await fs.writeFile(f,JSON.stringify(r));}}}
+await optimizeReaderPayloads('dist');
 
 // Final artefact verification is mandatory for every successful build.
 await import('./verify-release.mjs');

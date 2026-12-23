@@ -1,0 +1,23 @@
+[
+  "src/AppointmentRequest.jsx",
+  "src/analytics-consent.js",
+  "src/deferred-flow.js",
+  "src/legal.jsx",
+  "src/main-ar.jsx",
+  "src/main.jsx",
+  "src/responsive-images.js",
+  "src/styles.css",
+  "shared/public-chrome.generated.js",
+  "shared/security-headers.js",
+  "scripts/build.mjs",
+  "scripts/optimize-public-html.mjs",
+  "seo/head-fr.html",
+  "content/cabinet-release.mjs",
+  "public/analytics-frame.html",
+  "public/analytics-frame.js",
+  "public/ar/cookies.html",
+  "public/cookies.html",
+  "public/robots.txt",
+  "tests/agent-discovery.test.mjs",
+  "tests/performance-release.test.mjs"
+]

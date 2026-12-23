@@ -1,0 +1,1030 @@
+[
+  {
+    "width": 390,
+    "errors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ],
+    "consoleErrors": [],
+    "failed": [],
+    "images": [
+      {
+        "src": "logo-90.a0595a1231af.webp",
+        "natural": [
+          90,
+          60
+        ],
+        "rendered": [
+          76,
+          51
+        ],
+        "fit": "contain",
+        "attributes": [
+          76,
+          51
+        ],
+        "srcset": "/img/content/logo-90.a0595a1231af.webp 90w, /img/content/logo-180.ed98a1e7608a.webp 180w, /img/content/logo-270.a7ab84c1f1f4.webp 270w"
+      },
+      {
+        "src": "doctor-480.1059841db793.webp",
+        "natural": [
+          343,
+          257
+        ],
+        "rendered": [
+          343,
+          430
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          430
+        ],
+        "srcset": "/img/content/doctor-480.1059841db793.webp 480w, /img/content/doctor-768.4c3a58377882.webp 768w, /img/content/doctor.1c8ade1569a0.webp 1000w"
+      },
+      {
+        "src": "expertise-0.d7f290293e3d.webp",
+        "natural": [
+          1400,
+          630
+        ],
+        "rendered": [
+          343,
+          179
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          179
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-1.8874c1752685.webp",
+        "natural": [
+          779,
+          511
+        ],
+        "rendered": [
+          343,
+          179
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          179
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-2.55652f7b7185.webp",
+        "natural": [
+          779,
+          515
+        ],
+        "rendered": [
+          343,
+          179
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          179
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-3.67429707753c.webp",
+        "natural": [
+          779,
+          517
+        ],
+        "rendered": [
+          343,
+          179
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          179
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-4.34992c9ed51c.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          343,
+          179
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          179
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-5.2ea21074eaf9.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          343,
+          179
+        ],
+        "fit": "cover",
+        "attributes": [
+          343,
+          179
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-0.8aa533e49632.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          163,
+          108
+        ],
+        "fit": "cover",
+        "attributes": [
+          163,
+          108
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-1.e5e0cdafed92.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          163,
+          108
+        ],
+        "fit": "cover",
+        "attributes": [
+          163,
+          108
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-2.479ad4e6a5b0.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          163,
+          108
+        ],
+        "fit": "cover",
+        "attributes": [
+          163,
+          108
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-3.917db2958501.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          163,
+          108
+        ],
+        "fit": "cover",
+        "attributes": [
+          163,
+          108
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-4.b8959a0b2a43.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          163,
+          108
+        ],
+        "fit": "cover",
+        "attributes": [
+          163,
+          108
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-5.c2761b4df370.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          163,
+          108
+        ],
+        "fit": "cover",
+        "attributes": [
+          163,
+          108
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "",
+        "natural": [
+          0,
+          0
+        ],
+        "rendered": [
+          0,
+          0
+        ],
+        "fit": "cover",
+        "attributes": [
+          185,
+          105
+        ],
+        "srcset": ""
+      }
+    ],
+    "scripts": [
+      {
+        "src": "https://dermatologue-tanger.com/assets/main-CbAW5ylM.js",
+        "type": "module"
+      },
+      {
+        "src": "https://dermatologue-tanger.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6eafb894f43e73a",
+        "type": ""
+      },
+      {
+        "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "type": "module"
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/speculation",
+        "bytes": 451,
+        "duration": 212.70000000006985,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/main-CbAW5ylM.js",
+        "bytes": 5006,
+        "duration": 213.19999999995343,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/client-C-Vm6rwM.js",
+        "bytes": 71118,
+        "duration": 223.40000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/appointment-fields-ChylAEPP.js",
+        "bytes": 1328,
+        "duration": 215.40000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/SiteHeader-Dp1LcaTl.js",
+        "bytes": 51073,
+        "duration": 223.5,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/AppointmentRequest-Y4gGuWpd.js",
+        "bytes": 20660,
+        "duration": 214.80000000004657,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/SiteHeader-BByLv0i3.css",
+        "bytes": 15968,
+        "duration": 221.59999999997672,
+        "blocking": "blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/logo-90.a0595a1231af.webp",
+        "bytes": 4688,
+        "duration": 219.40000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/doctor-480.1059841db793.webp",
+        "bytes": 21024,
+        "duration": 217.30000000004657,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "bytes": 0,
+        "duration": 299.0999999999767,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-0.d7f290293e3d.webp",
+        "bytes": 37936,
+        "duration": 88.09999999997672,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-1.8874c1752685.webp",
+        "bytes": 33818,
+        "duration": 84.90000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-2.55652f7b7185.webp",
+        "bytes": 35740,
+        "duration": 89.70000000006985,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-3.67429707753c.webp",
+        "bytes": 32416,
+        "duration": 79.70000000006985,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-4.34992c9ed51c.webp",
+        "bytes": 91144,
+        "duration": 93.70000000006985,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-5.2ea21074eaf9.webp",
+        "bytes": 51148,
+        "duration": 87.30000000004657,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6eafb894f43e73a",
+        "bytes": 25381,
+        "duration": 224.29999999993015,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/flow-background.3b5506381d8a.webp",
+        "bytes": 78710,
+        "duration": 66.40000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/api/config",
+        "bytes": 396,
+        "duration": 46.40000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.06184272073269603:1798063831:vGbioJegGcn9Uv_pH1hJBRNCDZITm-xw3uMCeqLINbs/a6eafb894f43e73a",
+        "bytes": 318,
+        "duration": 31.70000000006985,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/rum?",
+        "bytes": 300,
+        "duration": 15.600000000093132,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-0.8aa533e49632.webp",
+        "bytes": 80622,
+        "duration": 27.400000000023283,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-1.e5e0cdafed92.webp",
+        "bytes": 187686,
+        "duration": 24.29999999993015,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-2.479ad4e6a5b0.webp",
+        "bytes": 87612,
+        "duration": 27.5,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-3.917db2958501.webp",
+        "bytes": 159440,
+        "duration": 26.199999999953434,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-4.b8959a0b2a43.webp",
+        "bytes": 144660,
+        "duration": 34.39999999990687,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-5.c2761b4df370.webp",
+        "bytes": 115070,
+        "duration": 42,
+        "blocking": "non-blocking"
+      }
+    ],
+    "navigation": {
+      "name": "https://dermatologue-tanger.com/",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 2713.9000000000233,
+      "navigationId": 8956,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "h2",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "br",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 0.30000000004656613,
+      "domainLookupStart": 462.80000000004657,
+      "domainLookupEnd": 575.6000000000931,
+      "connectStart": 575.6000000000931,
+      "secureConnectionStart": 576.7000000000698,
+      "connectEnd": 727.8000000000466,
+      "requestStart": 728.1000000000931,
+      "responseStart": 915.6000000000931,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 915.6000000000931,
+      "responseEnd": 1051.5,
+      "transferSize": 11331,
+      "encodedBodySize": 11031,
+      "decodedBodySize": 48584,
+      "responseStatus": 200,
+      "serverTiming": [
+        {
+          "name": "cfCacheStatus",
+          "duration": 0,
+          "description": "DYNAMIC"
+        },
+        {
+          "name": "cfEdge",
+          "duration": 29,
+          "description": ""
+        },
+        {
+          "name": "cfOrigin",
+          "duration": 141,
+          "description": ""
+        }
+      ],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 1645.3000000000466,
+      "domContentLoadedEventStart": 1875.8000000000466,
+      "domContentLoadedEventEnd": 1875.9000000000233,
+      "domComplete": 2713.100000000093,
+      "loadEventStart": 2713.8000000000466,
+      "loadEventEnd": 2713.9000000000233,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "high"
+      }
+    }
+  },
+  {
+    "width": 1440,
+    "errors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ],
+    "consoleErrors": [],
+    "failed": [],
+    "images": [
+      {
+        "src": "logo-90.a0595a1231af.webp",
+        "natural": [
+          90,
+          60
+        ],
+        "rendered": [
+          76,
+          51
+        ],
+        "fit": "contain",
+        "attributes": [
+          76,
+          51
+        ],
+        "srcset": "/img/content/logo-90.a0595a1231af.webp 90w, /img/content/logo-180.ed98a1e7608a.webp 180w, /img/content/logo-270.a7ab84c1f1f4.webp 270w"
+      },
+      {
+        "src": "doctor-768.4c3a58377882.webp",
+        "natural": [
+          604,
+          453
+        ],
+        "rendered": [
+          580,
+          510
+        ],
+        "fit": "cover",
+        "attributes": [
+          580,
+          510
+        ],
+        "srcset": "/img/content/doctor-480.1059841db793.webp 480w, /img/content/doctor-768.4c3a58377882.webp 768w, /img/content/doctor.1c8ade1569a0.webp 1000w"
+      },
+      {
+        "src": "expertise-0.d7f290293e3d.webp",
+        "natural": [
+          1400,
+          630
+        ],
+        "rendered": [
+          402,
+          209
+        ],
+        "fit": "cover",
+        "attributes": [
+          402,
+          209
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-1.8874c1752685.webp",
+        "natural": [
+          779,
+          511
+        ],
+        "rendered": [
+          402,
+          209
+        ],
+        "fit": "cover",
+        "attributes": [
+          402,
+          209
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-2.55652f7b7185.webp",
+        "natural": [
+          779,
+          515
+        ],
+        "rendered": [
+          402,
+          209
+        ],
+        "fit": "cover",
+        "attributes": [
+          402,
+          209
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-3.67429707753c.webp",
+        "natural": [
+          779,
+          517
+        ],
+        "rendered": [
+          402,
+          209
+        ],
+        "fit": "cover",
+        "attributes": [
+          402,
+          209
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-4.34992c9ed51c.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          402,
+          209
+        ],
+        "fit": "cover",
+        "attributes": [
+          402,
+          209
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "expertise-5.2ea21074eaf9.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          402,
+          209
+        ],
+        "fit": "cover",
+        "attributes": [
+          402,
+          209
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-0.8aa533e49632.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          400,
+          267
+        ],
+        "fit": "cover",
+        "attributes": [
+          400,
+          267
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-1.e5e0cdafed92.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          400,
+          267
+        ],
+        "fit": "cover",
+        "attributes": [
+          400,
+          267
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-2.479ad4e6a5b0.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          401,
+          267
+        ],
+        "fit": "cover",
+        "attributes": [
+          401,
+          267
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-3.917db2958501.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          400,
+          267
+        ],
+        "fit": "cover",
+        "attributes": [
+          400,
+          267
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-4.b8959a0b2a43.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          400,
+          267
+        ],
+        "fit": "cover",
+        "attributes": [
+          400,
+          267
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "guide-5.c2761b4df370.webp",
+        "natural": [
+          1400,
+          933
+        ],
+        "rendered": [
+          401,
+          267
+        ],
+        "fit": "cover",
+        "attributes": [
+          401,
+          267
+        ],
+        "srcset": ""
+      },
+      {
+        "src": "",
+        "natural": [
+          0,
+          0
+        ],
+        "rendered": [
+          0,
+          0
+        ],
+        "fit": "cover",
+        "attributes": [
+          185,
+          105
+        ],
+        "srcset": ""
+      }
+    ],
+    "scripts": [
+      {
+        "src": "https://dermatologue-tanger.com/assets/main-CbAW5ylM.js",
+        "type": "module"
+      },
+      {
+        "src": "https://dermatologue-tanger.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6eafbaa79f15e46",
+        "type": ""
+      },
+      {
+        "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "type": "module"
+      }
+    ],
+    "resources": [
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/speculation",
+        "bytes": 451,
+        "duration": 28.099999999976717,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/main-CbAW5ylM.js",
+        "bytes": 5006,
+        "duration": 30.5,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/client-C-Vm6rwM.js",
+        "bytes": 71118,
+        "duration": 57,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/appointment-fields-ChylAEPP.js",
+        "bytes": 1328,
+        "duration": 54.09999999997672,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/SiteHeader-Dp1LcaTl.js",
+        "bytes": 51073,
+        "duration": 66.30000000004657,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/AppointmentRequest-Y4gGuWpd.js",
+        "bytes": 20660,
+        "duration": 36,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/assets/SiteHeader-BByLv0i3.css",
+        "bytes": 15968,
+        "duration": 60.699999999953434,
+        "blocking": "blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/logo-90.a0595a1231af.webp",
+        "bytes": 4688,
+        "duration": 43.800000000046566,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/doctor-768.4c3a58377882.webp",
+        "bytes": 39378,
+        "duration": 47,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "bytes": 0,
+        "duration": 65,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-0.d7f290293e3d.webp",
+        "bytes": 37936,
+        "duration": 32.5,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-1.8874c1752685.webp",
+        "bytes": 33818,
+        "duration": 18.400000000023283,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-2.55652f7b7185.webp",
+        "bytes": 35740,
+        "duration": 32.199999999953434,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-3.67429707753c.webp",
+        "bytes": 32416,
+        "duration": 32.09999999997672,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-4.34992c9ed51c.webp",
+        "bytes": 91144,
+        "duration": 56,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/expertise-5.2ea21074eaf9.webp",
+        "bytes": 51148,
+        "duration": 52.09999999997672,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-0.8aa533e49632.webp",
+        "bytes": 80622,
+        "duration": 50.40000000002328,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-1.e5e0cdafed92.webp",
+        "bytes": 187686,
+        "duration": 61.59999999997672,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-2.479ad4e6a5b0.webp",
+        "bytes": 87612,
+        "duration": 56.300000000046566,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-3.917db2958501.webp",
+        "bytes": 159440,
+        "duration": 62.699999999953434,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-4.b8959a0b2a43.webp",
+        "bytes": 144660,
+        "duration": 57.20000000006985,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/guide-5.c2761b4df370.webp",
+        "bytes": 115070,
+        "duration": 58.10000000009313,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6eafbaa79f15e46",
+        "bytes": 25324,
+        "duration": 137.69999999995343,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/img/content/flow-background.3b5506381d8a.webp",
+        "bytes": 78710,
+        "duration": 19.5,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/api/config",
+        "bytes": 396,
+        "duration": 42.699999999953434,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.06184272073269603:1798063831:vGbioJegGcn9Uv_pH1hJBRNCDZITm-xw3uMCeqLINbs/a6eafbaa79f15e46",
+        "bytes": 318,
+        "duration": 26.900000000023283,
+        "blocking": "non-blocking"
+      },
+      {
+        "name": "https://dermatologue-tanger.com/cdn-cgi/rum?",
+        "bytes": 300,
+        "duration": 26.199999999953434,
+        "blocking": "non-blocking"
+      }
+    ],
+    "navigation": {
+      "name": "https://dermatologue-tanger.com/",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 504.60000000009313,
+      "navigationId": 2748,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "h2",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "br",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 0.10000000009313226,
+      "domainLookupStart": 0.9000000000232831,
+      "domainLookupEnd": 3.900000000023283,
+      "connectStart": 3.900000000023283,
+      "secureConnectionStart": 4.800000000046566,
+      "connectEnd": 26.5,
+      "requestStart": 26.70000000006985,
+      "responseStart": 131,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 131,
+      "responseEnd": 132.20000000006985,
+      "transferSize": 11330,
+      "encodedBodySize": 11030,
+      "decodedBodySize": 48584,
+      "responseStatus": 200,
+      "serverTiming": [
+        {
+          "name": "cfCacheStatus",
+          "duration": 0,
+          "description": "DYNAMIC"
+        },
+        {
+          "name": "cfEdge",
+          "duration": 21,
+          "description": ""
+        },
+        {
+          "name": "cfOrigin",
+          "duration": 69,
+          "description": ""
+        }
+      ],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 248.70000000006985,
+      "domContentLoadedEventStart": 325.9000000000233,
+      "domContentLoadedEventEnd": 326,
+      "domComplete": 504,
+      "loadEventStart": 504.5,
+      "loadEventEnd": 504.60000000009313,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "high"
+      }
+    }
+  }
+]

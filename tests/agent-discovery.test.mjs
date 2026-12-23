@@ -32,7 +32,7 @@ test('Robots generation and source declare content policy and private prefixes',
  const script=fs.readFileSync(new URL('../scripts/build.mjs',import.meta.url),'utf8');
  const source=fs.readFileSync(new URL('../public/robots.txt',import.meta.url),'utf8');
  for(const text of [script,source]){
-  assert.ok(text.includes('Content-Signal: search=yes, ai-input=yes, ai-train=no'));
+  assert.ok(text.includes('# Content-Signal policy: search=yes, ai-input=yes, ai-train=no'));
   assert.ok(text.includes('Disallow: /admin'));assert.ok(text.includes('Disallow: /api'));
  }
 });

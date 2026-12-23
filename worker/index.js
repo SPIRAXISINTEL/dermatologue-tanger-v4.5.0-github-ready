@@ -1,3 +1,4 @@
+import {legacyPublicResponse} from '../shared/legacy-public-routes.js';
 import {securityHeaders,addScriptHashes} from '../shared/security-headers.js';
 import {onRequest as api} from '../functions/api/[[path]].js';
 import {onRequestGet as article} from '../functions/conseils/[[path]].js';
@@ -9,7 +10,9 @@ export default {
   const context={request,env,waitUntil:promise=>execution.waitUntil(promise)};
   let response;
   try {
-   if(path==='/api'||path.startsWith('/api/'))response=await api(context);
+   const legacy=await legacyPublicResponse(request,env.ASSETS);
+   if(legacy)response=legacy;
+   else if(path==='/api'||path.startsWith('/api/'))response=await api(context);
    else if(path==='/admin'||path.startsWith('/admin/')){
     await authenticate(request,env);
     response=await env.ASSETS.fetch(request);

@@ -1,3 +1,4 @@
+import {legacyPublicResponse} from '../shared/legacy-public-routes.js';
 import {authenticate,json} from './_lib/security.js';
 import {securityHeaders,addScriptHashes} from '../shared/security-headers.js';
 // Cloudflare Pages parity: headers and fail-closed protection for static admin HTML.
@@ -7,7 +8,7 @@ export async function onRequest(context){
  let response;
  try{
   if(path==='/admin'||path.startsWith('/admin/'))await authenticate(request,env);
-  response=await context.next();
+  response=await legacyPublicResponse(request,env.ASSETS)||await context.next();
  }catch(e){response=json({error:e.status?e.message:'Service indisponible.'},e.status||503);}
  const headers=securityHeaders(response,request);
   await addScriptHashes(response,headers);

@@ -1,7 +1,7 @@
 import './readers-v074.js';
 import '../shared/brand-v073.css';
 import {initPracticalTabs} from './practical-tabs.js';
-import {initFlowBackground} from './flow-background.js';
+import {initFlowBackground} from './deferred-flow.js';
 import {initServicePopups} from './service-popups.js';
 import React from 'react';
 import {hydrateRoot} from 'react-dom/client';
@@ -16,3 +16,6 @@ initServicePopups();
 initFlowBackground();
 
 initPracticalTabs();
+
+import {initAnalyticsConsent} from './analytics-consent.js';
+initAnalyticsConsent();

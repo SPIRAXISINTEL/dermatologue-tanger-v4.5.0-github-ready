@@ -1,0 +1,252 @@
+[
+  {
+    "width": 390,
+    "images": [
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-0-400.61d5272ab76f.webp",
+        "display": 343.21875,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "630"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-1-400.6d94dc09094b.webp",
+        "display": 343.21875,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "779",
+          "511"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-2-400.6b8dc1ad0341.webp",
+        "display": 343.21875,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "779",
+          "515"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-3-400.c7c66d071be4.webp",
+        "display": 347.2381591796875,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "779",
+          "517"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-4-400.4f2bf5c67d08.webp",
+        "display": 343.21875,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-5-400.d38a8c8746d8.webp",
+        "display": 343.21875,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-0-200.a3d86947cd3a.webp",
+        "display": 162.609375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-1-200.90ae34cebe5b.webp",
+        "display": 162.609375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-2-200.021c5dcd30dd.webp",
+        "display": 162.609375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-3-200.3ea8e048d992.webp",
+        "display": 162.609375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-4-200.72c93f1d8b53.webp",
+        "display": 162.609375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-5-200.38e282fe8483.webp",
+        "display": 162.609375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "images": [
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-0-640.ad77b453e83f.webp",
+        "display": 401.8125,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "630"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-1-640.e6dbd91e4ff6.webp",
+        "display": 401.828125,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "779",
+          "511"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-2-640.7f1b624a6fd0.webp",
+        "display": 401.8125,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "779",
+          "515"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-3-640.6c37dd950d32.webp",
+        "display": 401.8125,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "779",
+          "517"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-4-640.51bb59caecc6.webp",
+        "display": 401.828125,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/expertise-5-640.4b86d001c001.webp",
+        "display": 401.8125,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-0-640.682ca4970998.webp",
+        "display": 400.484375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-1-640.4262c96349fb.webp",
+        "display": 400.484375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-2-640.fd31d6e3c3e0.webp",
+        "display": 400.5,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-3-640.67ef9b98f1c5.webp",
+        "display": 400.484375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-4-640.97362c17ae67.webp",
+        "display": 400.484375,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      },
+      {
+        "src": "http://127.0.0.1:8775/img/responsive/guide-5-640.9a0e3d449be5.webp",
+        "display": 400.5,
+        "fit": "cover",
+        "loaded": true,
+        "attributes": [
+          "1400",
+          "933"
+        ]
+      }
+    ]
+  }
+]
