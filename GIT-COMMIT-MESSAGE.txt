@@ -1,11 +1,6 @@
-fix(seo): align canonical and sitemap discovery on Cloudflare Pages
+fix(seo): add reciprocal hreflang to all public legal pages
 
-- Add HTTP canonical links matching existing public HTML canonicals
-- Share sitemap, robots and llms discovery headers across Pages and Worker
-- Support GET and HEAD without changing page content
-- Exclude private, error and noindex pages from canonical hints
-- Retain patched parse5 8.1.1 and existing GA4 consent protections
-- Add discovery regression tests and runtime verification reports
-
-Validation: 149 tests passed, 176 Pages GET/HEAD checks passed,
-88 sitemap URLs verified, npm audit reports zero known vulnerabilities.
+- preserve fr-MA, ar-MA and French x-default URL pairs
+- retain canonical URLs, indexability and legal draft notices
+- add six regression tests and live 88-page crawl evidence
+- retain canonical/sitemap discovery headers and parse5 8.1.1

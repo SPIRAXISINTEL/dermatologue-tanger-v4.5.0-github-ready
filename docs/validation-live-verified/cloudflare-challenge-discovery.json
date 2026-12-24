@@ -1,0 +1,310 @@
+[
+  {
+    "url": "http://dermatologue-tanger.com/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/",
+    "redirects": [
+      {
+        "status": 301,
+        "location": "https://dermatologue-tanger.com/"
+      }
+    ],
+    "bytes": 120870,
+    "cfMitigated": null,
+    "cfRay": "a6ec157c6a4f2403-SEA",
+    "contentType": "text/html; charset=utf-8",
+    "title": "Dermatologie à Tanger | Dermatologue Dr Yassir Chaibi",
+    "canonical": [
+      "https://dermatologue-tanger.com/"
+    ],
+    "alternates": [
+      {
+        "lang": "fr-MA",
+        "url": "https://dermatologue-tanger.com/"
+      },
+      {
+        "lang": "ar-MA",
+        "url": "https://dermatologue-tanger.com/ar/"
+      },
+      {
+        "lang": "x-default",
+        "url": "https://dermatologue-tanger.com/"
+      }
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ],
+    "h1": [
+      "Dr Yassir Chaibi, dermatologue à Tanger"
+    ],
+    "jsonld": [
+      {
+        "context": "https://schema.org",
+        "rootType": null,
+        "graphTypes": [
+          "WebPage",
+          "WebSite",
+          "Physician",
+          "Person"
+        ]
+      }
+    ],
+    "unlabelledLinks": []
+  },
+  {
+    "url": "https://dermatologue-tanger.com/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/",
+    "redirects": [],
+    "bytes": 120870,
+    "cfMitigated": null,
+    "cfRay": "a6ec157f4f5969e8-SEA",
+    "contentType": "text/html; charset=utf-8",
+    "title": "Dermatologie à Tanger | Dermatologue Dr Yassir Chaibi",
+    "canonical": [
+      "https://dermatologue-tanger.com/"
+    ],
+    "alternates": [
+      {
+        "lang": "fr-MA",
+        "url": "https://dermatologue-tanger.com/"
+      },
+      {
+        "lang": "ar-MA",
+        "url": "https://dermatologue-tanger.com/ar/"
+      },
+      {
+        "lang": "x-default",
+        "url": "https://dermatologue-tanger.com/"
+      }
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ],
+    "h1": [
+      "Dr Yassir Chaibi, dermatologue à Tanger"
+    ],
+    "jsonld": [
+      {
+        "context": "https://schema.org",
+        "rootType": null,
+        "graphTypes": [
+          "WebPage",
+          "WebSite",
+          "Physician",
+          "Person"
+        ]
+      }
+    ],
+    "unlabelledLinks": []
+  },
+  {
+    "url": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/",
+    "redirects": [],
+    "bytes": 129927,
+    "cfMitigated": null,
+    "cfRay": "a6ec15806fb9b8ec-SEA",
+    "contentType": "text/html; charset=utf-8",
+    "title": "أسئلة حول الليزر | د. ياسر شعيبي",
+    "canonical": [
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/"
+    ],
+    "alternates": [
+      {
+        "lang": "fr-MA",
+        "url": "https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/"
+      },
+      {
+        "lang": "ar-MA",
+        "url": "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/"
+      },
+      {
+        "lang": "x-default",
+        "url": "https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/"
+      }
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ],
+    "h1": [
+      "أسئلة حول الليزر — معلومات للمرضى"
+    ],
+    "jsonld": [
+      {
+        "context": "https://schema.org",
+        "rootType": null,
+        "graphTypes": [
+          "MedicalWebPage",
+          "BreadcrumbList",
+          "WebSite",
+          "Physician",
+          "Person"
+        ]
+      }
+    ],
+    "unlabelledLinks": []
+  },
+  {
+    "url": "https://dermatologue-tanger.com/conseils/chute-de-cheveux/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/conseils/chute-de-cheveux/",
+    "redirects": [],
+    "bytes": 128284,
+    "cfMitigated": null,
+    "cfRay": "a6ec1581bcfae681-SEA",
+    "contentType": "text/html; charset=utf-8",
+    "title": "Chute de cheveux : quand consulter ? | Dr Yassir Chaibi, Tanger",
+    "canonical": [
+      "https://dermatologue-tanger.com/conseils/chute-de-cheveux/"
+    ],
+    "alternates": [
+      {
+        "lang": "fr-MA",
+        "url": "https://dermatologue-tanger.com/conseils/chute-de-cheveux/"
+      },
+      {
+        "lang": "ar-MA",
+        "url": "https://dermatologue-tanger.com/ar/conseils/chute-de-cheveux/"
+      },
+      {
+        "lang": "x-default",
+        "url": "https://dermatologue-tanger.com/conseils/chute-de-cheveux/"
+      }
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ],
+    "h1": [
+      "Chute de cheveux : quand consulter ?"
+    ],
+    "jsonld": [
+      {
+        "context": "https://schema.org",
+        "rootType": null,
+        "graphTypes": [
+          [
+            "Article",
+            "MedicalWebPage"
+          ],
+          "BreadcrumbList",
+          "WebSite",
+          "Physician",
+          "Person"
+        ]
+      }
+    ],
+    "unlabelledLinks": []
+  },
+  {
+    "url": "https://dermatologue-tanger.com/favicon.ico",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/favicon.ico",
+    "redirects": [],
+    "bytes": 3974,
+    "cfMitigated": null,
+    "cfRay": "a6ec15836f66ec2b-SEA",
+    "contentType": "image/vnd.microsoft.icon"
+  },
+  {
+    "url": "https://dermatologue-tanger.com/sitemap.xml",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/sitemap.xml",
+    "redirects": [],
+    "bytes": 41196,
+    "cfMitigated": null,
+    "cfRay": "a6ec1584ba30a362-SEA",
+    "contentType": "application/xml; charset=utf-8",
+    "locs": [
+      "https://dermatologue-tanger.com/",
+      "https://dermatologue-tanger.com/ar/",
+      "https://dermatologue-tanger.com/conseils/acne-adulte/",
+      "https://dermatologue-tanger.com/ar/conseils/acne-adulte/",
+      "https://dermatologue-tanger.com/conseils/chute-de-cheveux/",
+      "https://dermatologue-tanger.com/ar/conseils/chute-de-cheveux/",
+      "https://dermatologue-tanger.com/conseils/taches-pigmentaires/",
+      "https://dermatologue-tanger.com/ar/conseils/taches-pigmentaires/",
+      "https://dermatologue-tanger.com/conseils/protection-solaire/",
+      "https://dermatologue-tanger.com/ar/conseils/protection-solaire/",
+      "https://dermatologue-tanger.com/conseils/cicatrices-acne/",
+      "https://dermatologue-tanger.com/ar/conseils/cicatrices-acne/",
+      "https://dermatologue-tanger.com/conseils/preparer-rendez-vous-dermatologue/",
+      "https://dermatologue-tanger.com/ar/conseils/preparer-rendez-vous-dermatologue/",
+      "https://dermatologue-tanger.com/docteur/",
+      "https://dermatologue-tanger.com/ar/docteur/",
+      "https://dermatologue-tanger.com/contact/",
+      "https://dermatologue-tanger.com/ar/contact/",
+      "https://dermatologue-tanger.com/dermatologie-medicale-tanger/",
+      "https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/",
+      "https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/evaluation-esthetique/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/evaluation-esthetique/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/injections-esthetiques/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/injections-esthetiques/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/parcours-precautions/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/parcours-precautions/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/questions-esthetique/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/questions-esthetique/",
+      "https://dermatologue-tanger.com/medecine-esthetique-tanger/",
+      "https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/evaluation-laser/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/evaluation-laser/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/epilation-diode/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/epilation-diode/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/led-medicale/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/led-medicale/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/parcours-laser/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/parcours-laser/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/",
+      "https://dermatologue-tanger.com/lasers-medicaux-tanger/",
+      "https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/enfant-peau/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/enfant-peau/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/questions-parents/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/questions-parents/",
+      "https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/",
+      "https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/",
+      "https://dermatologue-tanger.com/faq-preparer-consultation/",
+      "https://dermatologue-tanger.com/ar/faq-preparer-consultation/",
+      "https://dermatologue-tanger.com/conseils/",
+      "https://dermatologue-tanger.com/ar/conseils/",
+      "https://dermatologue-tanger.com/dermatologie-medicale-tanger/surveillance-grains-de-beaute/",
+      "https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/surveillance-grains-de-beaute/",
+      "https://dermatologue-tanger.com/mentions-legales",
+      "https://dermatologue-tanger.com/ar/mentions-legales",
+      "https://dermatologue-tanger.com/confidentialite",
+      "https://dermatologue-tanger.com/ar/confidentialite",
+      "https://dermatologue-tanger.com/cookies",
+      "https://dermatologue-tanger.com/ar/cookies"
+    ]
+  }
+]
