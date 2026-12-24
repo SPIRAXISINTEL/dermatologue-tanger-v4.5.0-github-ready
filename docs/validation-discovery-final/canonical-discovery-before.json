@@ -1,0 +1,176 @@
+[
+  {
+    "url": "https://dermatologue-tanger.com/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/",
+    "headers": {
+      "Date": "Thu, 24 Dec 2026 01:02:24 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-frame-options": "SAMEORIGIN",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AL3AFH9DCtNuyCIXdh11%2B6jTnSTZB1f7VnTSnUjbHgyevLkNg%2FiKmMr279kRB8onUDDUyszDPJqq78izSg3%2FKfyXqYI38fxNmu7tBX70mGOwwIgip5dPOwDuS%2BbKhGFhOyNRcMGqFZY9EXA%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "x-content-type-options": "nosniff",
+      "Link": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"",
+      "content-security-policy": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'sha256-vSqmCtibLKJULsTdtgR3acgQawsJPkvpzvHJq/pFcwY=' https://challenges.cloudflare.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a6ebae29af550627-SEA",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "history": [],
+    "canonical": [
+      "<link href=\"https://dermatologue-tanger.com/\" rel=\"canonical\"/>"
+    ],
+    "robots": [
+      "<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>"
+    ]
+  },
+  {
+    "url": "https://www.dermatologue-tanger.com/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/",
+    "headers": {
+      "Date": "Thu, 24 Dec 2026 01:02:25 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-frame-options": "SAMEORIGIN",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3A5%2BYhU4k7apYaL2Pb%2FJP%2Flag6rHuwrE1E6FFIBZ%2Bs62mxgp9huNJLIYNtR8Ts85BExOJPcO5VHAKkHU3TmxZPvgRGxBk%2B38xPWV1KFZYpTyC%2FPCQZTQdeXxmXHD2FLbytvDMZDPcUvwxGJQ%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "x-content-type-options": "nosniff",
+      "Link": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"",
+      "content-security-policy": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'sha256-vSqmCtibLKJULsTdtgR3acgQawsJPkvpzvHJq/pFcwY=' https://challenges.cloudflare.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a6ebae2d3e1cdf23-SEA",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "history": [
+      {
+        "status": 301,
+        "location": "https://dermatologue-tanger.com/"
+      }
+    ],
+    "canonical": [
+      "<link href=\"https://dermatologue-tanger.com/\" rel=\"canonical\"/>"
+    ],
+    "robots": [
+      "<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>"
+    ]
+  },
+  {
+    "url": "https://dermatologue-tanger.com/ar/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/ar/",
+    "headers": {
+      "Date": "Thu, 24 Dec 2026 01:02:25 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-frame-options": "SAMEORIGIN",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AZcvM6JhrJS12UNDUrz3nOMuwP1p0pybhErqdbm2NNL0ZvkuJ1csr3v0RnjBuqesljx%2BQD67M%2B9NiNaqkedMD%2F6NYLdcucvm2Cnfu4ttTvzlbNX7JcHDo9dhW4SkCTpAaJmjai9s7QmOhpA%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "x-content-type-options": "nosniff",
+      "Link": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\"",
+      "content-security-policy": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'sha256-XuvTrc1FK+Gx1TIAWUVfQNfRzrF8nvlAQHRYitsremg=' https://challenges.cloudflare.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a6ebae2f2a3d4d81-SEA",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "history": [],
+    "canonical": [
+      "<link href=\"https://dermatologue-tanger.com/ar/\" rel=\"canonical\"/>"
+    ],
+    "robots": [
+      "<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>"
+    ]
+  },
+  {
+    "url": "https://dermatologue-tanger.com/robots.txt",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/robots.txt",
+    "headers": {
+      "Date": "Thu, 24 Dec 2026 01:02:25 GMT",
+      "Content-Type": "text/plain; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-frame-options": "SAMEORIGIN",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3ARWIgywdNTdK4xxo0cvHN%2FBA5e8qlHl%2F1UBDLAlLzh0UFY99lmPykKIswHCC7SnPGSKgouswZPnU3w%2B4R3dT%2BAhY99fXyHlpEIqfEdZyS96wQ%2BoBUfquexzFg%2Fb1S9Se6uuascUL8nKecDQ%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Cache-Control": "public, max-age=14400, must-revalidate",
+      "x-content-type-options": "nosniff",
+      "content-security-policy": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "ETag": "W/\"295052440c558c85628e5ce6e5857ec5\"",
+      "Content-Encoding": "gzip",
+      "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+      "Server": "cloudflare",
+      "cf-cache-status": "REVALIDATED",
+      "vary": "accept-encoding",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "CF-RAY": "a6ebae306e1aad46-SEA",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "history": [],
+    "bodyStart": "User-agent: *\n# Content-Signal policy: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: https://dermatologue-tanger.com/sitemap.xml\n"
+  },
+  {
+    "url": "https://dermatologue-tanger.com/sitemap.xml",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/sitemap.xml",
+    "headers": {
+      "Date": "Thu, 24 Dec 2026 01:02:25 GMT",
+      "Content-Type": "application/xml; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "X-Frame-Options": "SAMEORIGIN",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3A%2BCLNnerj9rzvNvy38PgCqJ60sUj%2BHniJtGHZPr7uJSV5oWyX9xAbwbvgAauWLQruS4FXy06m3WyucWbBb5lH%2FAdvheO6o%2Fy43CNSS7lL0MNQv6KhPkkxfuU6Csv%2B9Lu4Kicax%2BND1yfeig%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Cache-Control": "public, max-age=300, s-maxage=3600",
+      "Content-Security-Policy": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+      "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://www.googletagmanager.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Encoding": "gzip",
+      "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "CF-RAY": "a6ebae315bb5f4e1-SEA",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "history": [],
+    "bodyStart": "<?xml version=\"1.0\" encoding=\"utf-8\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\"><url><loc>https://dermatologue-tanger.com/</loc><lastmod>2026-12-02</lastmod><xhtml:link rel=\"alternate\" hreflang=\"fr-MA\" href=\"https://dermatologue-tanger.com/\"/><xhtml:link rel=\"alternate\" hreflang=\"ar-MA\" href=\"https://dermatologue-tanger.com/ar/\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dermatologue-tanger.com/\"/></url><url><loc>https://dermatologue-tanger.com/ar/</loc><lastmod>2026-12-02</lastmod><xhtml:link rel=\"alternate\" hreflang=\"fr-MA\" href=\"https://dermatologue-tanger.com/\"/><xhtml:link rel=\"alternate\" hreflang=\"ar-MA\" href=\"https://dermatologue-tanger.com/ar/\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://dermatologue-tanger.com/\"/></url><url><loc>https://dermatologue-tanger.com/conseils/acne-adulte/</loc><xhtml:link rel=\"alternate\" hreflang=\"fr-MA\" href=\"https://dermatologue-tanger.com/conseils"
+  }
+]

@@ -35,5 +35,7 @@ export async function scriptHashPolicy(html){
 }
 export async function addScriptHashes(response,headers){
  if(!/^text\/html(?:;|$)/i.test(headers.get('Content-Type')||''))return;
- headers.set('Content-Security-Policy-Report-Only',await scriptHashPolicy(await response.clone().text()));
+ const html=await response.clone().text();
+ headers.set('Content-Security-Policy-Report-Only',await scriptHashPolicy(html));
+ return html;
 }

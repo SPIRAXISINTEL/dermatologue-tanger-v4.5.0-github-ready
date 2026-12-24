@@ -1,3 +1,4 @@
+import {addPublicDiscovery} from '../shared/public-discovery.js';
 import {legacyPublicResponse} from '../shared/legacy-public-routes.js';
 import {securityHeaders,addScriptHashes} from '../shared/security-headers.js';
 import {onRequest as api} from '../functions/api/[[path]].js';
@@ -31,17 +32,8 @@ export default {
    }else response=await env.ASSETS.fetch(request);
   }catch(e){response=json({error:e.status?e.message:'Service indisponible.'},e.status||503);}
   const headers=securityHeaders(response,request);
-  await addScriptHashes(response,headers);
-  // RFC 8288 syntax; sitemap/robots are discovery conventions, not API claims.
-  const publicHtml = ['GET','HEAD'].includes(request.method)
-   && response.status === 200
-   && /^text\/html(?:;|$)/i.test(headers.get('Content-Type') || '')
-   && !/^\/(?:admin|api)(?:\/|$)/.test(path);
-  if(publicHtml){
-   headers.append('Link',`<${requestUrl.origin}/sitemap.xml>; rel="sitemap"; type="application/xml"`);
-   headers.append('Link',`<${requestUrl.origin}/robots.txt>; rel="robots"; type="text/plain"`);
-   headers.append('Link',`<${requestUrl.origin}/llms.txt>; rel="describedby"; type="text/plain"`);
-  }
+  const html=await addScriptHashes(response,headers);
+  await addPublicDiscovery(response,headers,request,env,html);
   return new Response(request.method==='HEAD'?null:response.body,{status:response.status,statusText:response.statusText,headers});
  }
 };

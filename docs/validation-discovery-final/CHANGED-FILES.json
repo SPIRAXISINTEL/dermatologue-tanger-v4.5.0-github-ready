@@ -1,0 +1,7 @@
+[
+  "shared/public-discovery.js",
+  "shared/security-headers.js",
+  "functions/_middleware.js",
+  "worker/index.js",
+  "tests/public-discovery-parity.test.mjs"
+]

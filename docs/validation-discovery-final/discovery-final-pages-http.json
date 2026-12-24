@@ -1,0 +1,1063 @@
+{
+  "runtime": "Cloudflare Pages local",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/acne-adulte/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/acne-adulte/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/acne-adulte/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/acne-adulte/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/acne-adulte/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/acne-adulte/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/acne-adulte/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/acne-adulte/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/chute-de-cheveux/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/chute-de-cheveux/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/chute-de-cheveux/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/chute-de-cheveux/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/chute-de-cheveux/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/chute-de-cheveux/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/chute-de-cheveux/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/chute-de-cheveux/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/taches-pigmentaires/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/taches-pigmentaires/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/taches-pigmentaires/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/taches-pigmentaires/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/taches-pigmentaires/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/taches-pigmentaires/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/taches-pigmentaires/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/taches-pigmentaires/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/protection-solaire/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/protection-solaire/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/protection-solaire/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/protection-solaire/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/protection-solaire/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/protection-solaire/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/protection-solaire/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/protection-solaire/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/cicatrices-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/cicatrices-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/cicatrices-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/cicatrices-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/cicatrices-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/cicatrices-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/cicatrices-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/cicatrices-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/preparer-rendez-vous-dermatologue/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/preparer-rendez-vous-dermatologue/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/preparer-rendez-vous-dermatologue/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/preparer-rendez-vous-dermatologue/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/preparer-rendez-vous-dermatologue/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/preparer-rendez-vous-dermatologue/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/preparer-rendez-vous-dermatologue/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/preparer-rendez-vous-dermatologue/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/docteur/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/docteur/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/docteur/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/docteur/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/docteur/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/docteur/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/docteur/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/docteur/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/contact/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/contact/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/contact/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/contact/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/contact/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/contact/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/contact/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/contact/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-medicale-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-medicale-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-medicale-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-medicale-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-medicale-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-medicale-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/evaluation-lesion/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/evaluation-lesion/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/evaluation-lesion/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/evaluation-lesion/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/evaluation-lesion/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/biopsies-exereses/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/biopsies-exereses/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/biopsies-exereses/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/biopsies-exereses/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/biopsies-exereses/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/gestes-cibles/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/gestes-cibles/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/gestes-cibles/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/gestes-cibles/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/gestes-cibles/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/deroulement-suivi/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/deroulement-suivi/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/deroulement-suivi/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/deroulement-suivi/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/deroulement-suivi/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/preparer-intervention/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/preparer-intervention/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/preparer-intervention/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/preparer-intervention/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/preparer-intervention/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/questions-chirurgie/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/questions-chirurgie/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/questions-chirurgie/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/questions-chirurgie/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/questions-chirurgie/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/chirurgie-dermatologique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/chirurgie-dermatologique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/chirurgie-dermatologique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/evaluation-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/evaluation-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/evaluation-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/evaluation-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/evaluation-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/evaluation-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/evaluation-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/evaluation-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/soins-peelings-microneedling/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/soins-peelings-microneedling/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/soins-peelings-microneedling/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/soins-peelings-microneedling/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/soins-peelings-microneedling/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/cheveux-cuir-chevelu/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/cheveux-cuir-chevelu/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/injections-esthetiques/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/injections-esthetiques/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/injections-esthetiques/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/injections-esthetiques/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/injections-esthetiques/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/injections-esthetiques/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/injections-esthetiques/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/injections-esthetiques/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/parcours-precautions/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/parcours-precautions/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/parcours-precautions/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/parcours-precautions/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/parcours-precautions/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/parcours-precautions/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/parcours-precautions/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/parcours-precautions/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/questions-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/questions-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/questions-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/questions-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/questions-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/questions-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/questions-esthetique/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/questions-esthetique/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/medecine-esthetique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/medecine-esthetique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/medecine-esthetique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/medecine-esthetique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/medecine-esthetique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/medecine-esthetique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/evaluation-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/evaluation-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/evaluation-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/evaluation-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/evaluation-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/evaluation-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/evaluation-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/evaluation-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/epilation-diode/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/epilation-diode/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/epilation-diode/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/epilation-diode/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/epilation-diode/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/epilation-diode/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/epilation-diode/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/epilation-diode/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/laser-co2-fractionne/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/laser-co2-fractionne/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/laser-co2-fractionne/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/laser-co2-fractionne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/laser-co2-fractionne/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/led-medicale/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/led-medicale/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/led-medicale/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/led-medicale/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/led-medicale/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/led-medicale/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/led-medicale/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/led-medicale/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/parcours-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/parcours-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/parcours-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/parcours-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/parcours-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/parcours-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/parcours-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/parcours-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/questions-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/questions-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/questions-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/questions-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/questions-laser/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/questions-laser/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/lasers-medicaux-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/lasers-medicaux-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/lasers-medicaux-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/lasers-medicaux-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/lasers-medicaux-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/lasers-medicaux-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/nourrisson-eczema/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/nourrisson-eczema/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/enfant-peau/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/enfant-peau/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/enfant-peau/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/enfant-peau/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/enfant-peau/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/enfant-peau/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/enfant-peau/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/enfant-peau/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/adolescent-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/adolescent-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/adolescent-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/adolescent-acne/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/adolescent-acne/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/consultation-enfant/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/consultation-enfant/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/consultation-enfant/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/consultation-enfant/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/consultation-enfant/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/questions-parents/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/questions-parents/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/questions-parents/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/questions-parents/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/questions-parents/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/questions-parents/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/questions-parents/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/questions-parents/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-pediatrique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-pediatrique-tanger/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-pediatrique-tanger/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/faq-preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/faq-preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/faq-preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/faq-preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/faq-preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/faq-preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/faq-preparer-consultation/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/faq-preparer-consultation/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/conseils/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/conseils/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/conseils/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/conseils/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/conseils/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/conseils/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/dermatologie-medicale-tanger/surveillance-grains-de-beaute/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-medicale-tanger/surveillance-grains-de-beaute/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/dermatologie-medicale-tanger/surveillance-grains-de-beaute/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/dermatologie-medicale-tanger/surveillance-grains-de-beaute/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/dermatologie-medicale-tanger/surveillance-grains-de-beaute/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/surveillance-grains-de-beaute/>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/dermatologie-medicale-tanger/surveillance-grains-de-beaute/",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/dermatologie-medicale-tanger/surveillance-grains-de-beaute/>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/mentions-legales",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/mentions-legales>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/mentions-legales",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/mentions-legales>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/mentions-legales",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/mentions-legales>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/mentions-legales",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/mentions-legales>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/confidentialite",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/confidentialite>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/confidentialite",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/confidentialite>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/confidentialite",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/confidentialite>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/confidentialite",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/confidentialite>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/cookies",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/cookies>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/cookies",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/cookies>; rel=\"canonical\""
+    },
+    {
+      "method": "GET",
+      "path": "/ar/cookies",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/cookies>; rel=\"canonical\""
+    },
+    {
+      "method": "HEAD",
+      "path": "/ar/cookies",
+      "status": 200,
+      "link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/cookies>; rel=\"canonical\""
+    }
+  ],
+  "sitemapStatus": 200,
+  "sitemapURLs": 88
+}
