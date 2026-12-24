@@ -1,0 +1,128 @@
+[
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "canonical": [
+      "https://dermatologue-tanger.com/"
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/ar/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "canonical": [
+      "https://dermatologue-tanger.com/ar/"
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/robots.txt",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "xRobotsTag": null,
+    "body": "User-agent: *\n# Content-Signal policy: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: https://dermatologue-tanger.com/sitemap.xml\n"
+  },
+  {
+    "agent": "Mozilla/5.0",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "contentType": "application/xml; charset=utf-8",
+    "xRobotsTag": null,
+    "sitemapURLs": 88
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "canonical": [
+      "https://dermatologue-tanger.com/"
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/ar/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "canonical": [
+      "https://dermatologue-tanger.com/ar/"
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/robots.txt",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "xRobotsTag": null,
+    "body": "User-agent: *\n# Content-Signal policy: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: https://dermatologue-tanger.com/sitemap.xml\n"
+  },
+  {
+    "agent": "Googlebot",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "contentType": "application/xml; charset=utf-8",
+    "xRobotsTag": null,
+    "sitemapURLs": 88
+  },
+  {
+    "agent": "SemrushBot",
+    "path": "/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "canonical": [
+      "https://dermatologue-tanger.com/"
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "agent": "SemrushBot",
+    "path": "/ar/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "xRobotsTag": null,
+    "canonical": [
+      "https://dermatologue-tanger.com/ar/"
+    ],
+    "robots": [
+      "index, follow, max-image-preview:large"
+    ]
+  },
+  {
+    "agent": "SemrushBot",
+    "path": "/robots.txt",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "xRobotsTag": null,
+    "body": "User-agent: *\n# Content-Signal policy: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /admin\nDisallow: /api\n\nSitemap: https://dermatologue-tanger.com/sitemap.xml\n"
+  },
+  {
+    "agent": "SemrushBot",
+    "path": "/sitemap.xml",
+    "status": 200,
+    "contentType": "application/xml; charset=utf-8",
+    "xRobotsTag": null,
+    "sitemapURLs": 88
+  }
+]
