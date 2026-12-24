@@ -1,0 +1,22 @@
+
+> dr-chaibi-site@0.7.10 check:worker
+> wrangler deploy --dry-run --outdir .worker-check
+
+
+ ⛅️ wrangler 4.170.0 (update available 4.177.0)
+───────────────────────────────────────────────
+✨ Read 521 files from the assets directory /home/user/dr-chaibi-seo-complete-final/dist
+Total Upload: 585.42 KiB / gzip: 124.84 KiB
+Your Worker has access to the following bindings:
+Binding                                                              Resource                  
+env.DB (dermatologue-tanger-cms)                                     D1 Database               
+env.ASSETS                                                           Assets                    
+env.SITE_URL ("https://dermatologue-tanger.com")                     Environment Variable      
+env.BOOKING_ENABLED ("true")                                         Environment Variable      
+env.AGENDA_ENABLED ("true")                                          Environment Variable      
+env.CLINICAL_ENABLED ("true")                                        Environment Variable      
+env.LEGAL_READY ("true")                                             Environment Variable      
+env.NOTIFICATIONS_ENABLED ("false")                                  Environment Variable      
+env.PUBLIC_BOOKING_REVIEWED ("true")                                 Environment Variable      
+
+--dry-run: exiting now.

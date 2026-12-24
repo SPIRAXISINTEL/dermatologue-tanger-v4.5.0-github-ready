@@ -1,0 +1,2465 @@
+{
+  "/ar/chirurgie-dermatologique-tanger/biopsies-exereses/": {
+    "words": 233,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-1.deb1a2f0eb35.webp",
+        "alt": "الخزعات والاستئصال",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-1.deb1a2f0eb35.webp",
+        "alt": "رسم توضيحي: الخزعات والاستئصال",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-3.d1556f548435.webp",
+        "alt": "رسم توضيحي: التحليل النسيجي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/chirurgie-dermatologique-tanger/deroulement-suivi/": {
+    "words": 202,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-3.d1556f548435.webp",
+        "alt": "مراحل التدخل والمتابعة",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/chirurgie-dermatologique-tanger/evaluation-lesion/": {
+    "words": 302,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-0.41faa7cfac9e.webp",
+        "alt": "تقييم آفة جلدية",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-0.41faa7cfac9e.webp",
+        "alt": "رسم توضيحي: أهم أسباب الاستشارة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/chirurgie-dermatologique-tanger/gestes-cibles/": {
+    "words": 296,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-2.aea0652653f5.webp",
+        "alt": "الأظافر والثآليل والتدخلات الموجهة",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/chirurgie-dermatologique-tanger/": {
+    "words": 340,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-2.55652f7b7185.webp",
+        "alt": "الجراحة الجلدية بطنجة",
+        "loading": "",
+        "width": "779",
+        "height": "515"
+      },
+      {
+        "src": "/img/content/illustration-surgery-0.41faa7cfac9e.webp",
+        "alt": "تقييم آفة جلدية",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-1.deb1a2f0eb35.webp",
+        "alt": "الخزعات والاستئصال",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-2.aea0652653f5.webp",
+        "alt": "الأظافر والثآليل والتدخلات الموجهة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-3.d1556f548435.webp",
+        "alt": "مراحل التدخل والمتابعة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "الاستعداد للتدخل",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-chirurgie.4c1754bc0f4e.webp",
+        "alt": "أسئلة حول الجراحة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/chirurgie-dermatologique-tanger/preparer-intervention/": {
+    "words": 202,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "الاستعداد للتدخل",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-2.aea0652653f5.webp",
+        "alt": "رسم توضيحي: الاستعداد للتدخل",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/chirurgie-dermatologique-tanger/questions-chirurgie/": {
+    "words": 287,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-chirurgie.4c1754bc0f4e.webp",
+        "alt": "أسئلة حول الجراحة",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/confidentialite": {
+    "words": 433,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/ar/conseils/acne-adulte/": {
+    "words": 365,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-0.8aa533e49632.webp",
+        "alt": "حب الشباب: فهم أفضل لبشرتكم",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/conseils/chute-de-cheveux/": {
+    "words": 391,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "تساقط الشعر: متى تجب استشارة الطبيب؟",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/conseils/cicatrices-acne/": {
+    "words": 345,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-4.b8959a0b2a43.webp",
+        "alt": "فهم ندوب البشرة وآثار حب الشباب",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/conseils/": {
+    "words": 248,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-0.8aa533e49632.webp",
+        "alt": "حب الشباب: فهم أفضل لبشرتكم",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "تساقط الشعر: متى تجب استشارة الطبيب؟",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-2.479ad4e6a5b0.webp",
+        "alt": "البقع الصبغية وتغيرات لون البشرة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-3.917db2958501.webp",
+        "alt": "الشمس وحماية البشرة في الحياة اليومية",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-4.b8959a0b2a43.webp",
+        "alt": "فهم ندوب البشرة وآثار حب الشباب",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-5.c2761b4df370.webp",
+        "alt": "الاستعداد لموعدكم عند طبيب الجلد",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/conseils/preparer-rendez-vous-dermatologue/": {
+    "words": 473,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-5.c2761b4df370.webp",
+        "alt": "الاستعداد لموعدكم عند طبيب الجلد",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/conseils/protection-solaire/": {
+    "words": 323,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-3.917db2958501.webp",
+        "alt": "الشمس وحماية البشرة في الحياة اليومية",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/conseils/taches-pigmentaires/": {
+    "words": 338,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-2.479ad4e6a5b0.webp",
+        "alt": "البقع الصبغية وتغيرات لون البشرة",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/contact/": {
+    "words": 552,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-faq-1.41576b76e0e3.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "631"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-3.6e1fdb4cf87c.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/cookies": {
+    "words": 358,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/ar/dermatologie-medicale-tanger/": {
+    "words": 1043,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/ar/dermatologie-medicale-tanger/surveillance-grains-de-beaute/": {
+    "words": 275,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-3.67429707753c.webp",
+        "alt": "مراقبة الشامات والآفات الجلدية",
+        "loading": "",
+        "width": "779",
+        "height": "517"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/adolescent-acne/": {
+    "words": 272,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-2.2dec65428b2a.webp",
+        "alt": "المراهق: حب الشباب والجلد والشعر",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-2.2dec65428b2a.webp",
+        "alt": "رسم توضيحي: المراهق:",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/consultation-enfant/": {
+    "words": 221,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-consultation-enfant.4e3bc0bccf36.webp",
+        "alt": "استشارة الطفل",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/enfant-peau/": {
+    "words": 306,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-1.5ed8108e2e85.webp",
+        "alt": "الطفل: الأكزيما والثآليل والعدوى",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-1.5ed8108e2e85.webp",
+        "alt": "رسم توضيحي: الطفل:",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/": {
+    "words": 339,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-1.8874c1752685.webp",
+        "alt": "الأمراض الجلدية عند الأطفال بطنجة",
+        "loading": "",
+        "width": "779",
+        "height": "511"
+      },
+      {
+        "src": "/img/content/illustration-child-0.cb0653f9af2a.webp",
+        "alt": "الرضيع: الأكزيما والعناية بالجلد",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-1.5ed8108e2e85.webp",
+        "alt": "الطفل: الأكزيما والثآليل والعدوى",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-2.2dec65428b2a.webp",
+        "alt": "المراهق: حب الشباب والجلد والشعر",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-consultation-enfant.4e3bc0bccf36.webp",
+        "alt": "استشارة الطفل",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-3.e122893efa61.webp",
+        "alt": "التحضير للاستشارة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-parents.6e1fdb4cf87c.webp",
+        "alt": "أسئلة الوالدين والموعد",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/nourrisson-eczema/": {
+    "words": 318,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-0.cb0653f9af2a.webp",
+        "alt": "الرضيع: الأكزيما والعناية بالجلد",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-0.cb0653f9af2a.webp",
+        "alt": "رسم توضيحي: الرضيع:",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/preparer-consultation/": {
+    "words": 188,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-3.e122893efa61.webp",
+        "alt": "التحضير للاستشارة",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-3.e122893efa61.webp",
+        "alt": "رسم توضيحي: التحضير للاستشارة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/dermatologie-pediatrique-tanger/questions-parents/": {
+    "words": 326,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-parents.6e1fdb4cf87c.webp",
+        "alt": "أسئلة الوالدين والموعد",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/docteur/": {
+    "words": 241,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/ar/faq-preparer-consultation/": {
+    "words": 939,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-0.3fd45c1509f8.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-3.6e1fdb4cf87c.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/": {
+    "words": 807,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/doctor-768.4c3a58377882.webp",
+        "alt": "د. ياسر شعيبي في عيادته للأمراض الجلدية",
+        "loading": "eager",
+        "width": "1000",
+        "height": "750"
+      },
+      {
+        "src": "/img/content/expertise-0.d7f290293e3d.webp",
+        "alt": "رسم توضيحي: طب الأمراض الجلدية",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "630"
+      },
+      {
+        "src": "/img/content/expertise-1.8874c1752685.webp",
+        "alt": "رسم توضيحي: الأمراض الجلدية عند الأطفال",
+        "loading": "lazy",
+        "width": "779",
+        "height": "511"
+      },
+      {
+        "src": "/img/content/expertise-2.55652f7b7185.webp",
+        "alt": "رسم توضيحي: الجراحة الجلدية",
+        "loading": "lazy",
+        "width": "779",
+        "height": "515"
+      },
+      {
+        "src": "/img/content/expertise-3.67429707753c.webp",
+        "alt": "رسم توضيحي: مراقبة الشامات والآفات الجلدية",
+        "loading": "lazy",
+        "width": "779",
+        "height": "517"
+      },
+      {
+        "src": "/img/content/expertise-4.34992c9ed51c.webp",
+        "alt": "رسم توضيحي: الطب التجميلي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/expertise-5.2ea21074eaf9.webp",
+        "alt": "رسم توضيحي: الليزر الطبي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-0.8aa533e49632.webp",
+        "alt": "رسم توضيحي: حب الشباب: فهم بشرتك بشكل أفضل",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "رسم توضيحي: تساقط الشعر: متى تستشير الطبيب؟",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-2.479ad4e6a5b0.webp",
+        "alt": "رسم توضيحي: البقع الصبغية",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-3.917db2958501.webp",
+        "alt": "رسم توضيحي: الشمس وبشرتك",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-4.b8959a0b2a43.webp",
+        "alt": "رسم توضيحي: فهم الندبات",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-5.c2761b4df370.webp",
+        "alt": "رسم توضيحي: الاستعداد لموعدك",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/epilation-diode/": {
+    "words": 375,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-1.a894400ac127.webp",
+        "alt": "إزالة الشعر بليزر الدايود",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-1.a894400ac127.webp",
+        "alt": "رسم توضيحي: إزالة الشعر بليزر",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/evaluation-laser/": {
+    "words": 305,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-0.b0ce0a91577d.webp",
+        "alt": "التقييم قبل الليزر",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-0.b0ce0a91577d.webp",
+        "alt": "رسم توضيحي: لماذا نحتاج",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/": {
+    "words": 321,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-5.2ea21074eaf9.webp",
+        "alt": "الليزر الطبي بطنجة: الدايود وCO₂ الجزئي والعلاج الضوئي LED",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-0.b0ce0a91577d.webp",
+        "alt": "التقييم قبل الليزر",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-1.a894400ac127.webp",
+        "alt": "إزالة الشعر بليزر الدايود",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-2.2ea21074eaf9.webp",
+        "alt": "ليزر CO₂ الجزئي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-3.d15feb843efa.webp",
+        "alt": "العلاج الضوئي LED",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-parcours-laser.1dcfd9a9e8e6.webp",
+        "alt": "مسار العلاج بالليزر",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-laser.dda49ce4dc10.webp",
+        "alt": "أسئلة حول الليزر",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/laser-co2-fractionne/": {
+    "words": 269,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-2.2ea21074eaf9.webp",
+        "alt": "ليزر CO₂ الجزئي",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-2.2ea21074eaf9.webp",
+        "alt": "رسم توضيحي: ليزر CO₂",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/led-medicale/": {
+    "words": 261,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-3.d15feb843efa.webp",
+        "alt": "العلاج الضوئي LED",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-3.d15feb843efa.webp",
+        "alt": "رسم توضيحي: العلاج الضوئي LED",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/parcours-laser/": {
+    "words": 203,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-parcours-laser.1dcfd9a9e8e6.webp",
+        "alt": "مسار العلاج بالليزر",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/lasers-medicaux-tanger/questions-laser/": {
+    "words": 323,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-laser.dda49ce4dc10.webp",
+        "alt": "أسئلة حول الليزر",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/cheveux-cuir-chevelu/": {
+    "words": 176,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "الشعر وفروة الرأس",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/evaluation-esthetique/": {
+    "words": 255,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-0.34992c9ed51c.webp",
+        "alt": "التقييم التجميلي",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-0.34992c9ed51c.webp",
+        "alt": "رسم توضيحي: أهم دواعي الاستشارة",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/": {
+    "words": 363,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-4.34992c9ed51c.webp",
+        "alt": "الطب التجميلي بطنجة: مقاربة طبية وشخصية",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-0.34992c9ed51c.webp",
+        "alt": "التقييم التجميلي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-1.a5e6fed9c500.webp",
+        "alt": "العناية والتقشير والوخز الدقيق",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "الشعر وفروة الرأس",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-3.2e5ca3bb6fec.webp",
+        "alt": "الحقن التجميلي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-2.304dd0a4fc9a.webp",
+        "alt": "مسار العلاج والاحتياطات",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-esthetique.3fd45c1509f8.webp",
+        "alt": "أسئلة حول الطب التجميلي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/injections-esthetiques/": {
+    "words": 363,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-3.2e5ca3bb6fec.webp",
+        "alt": "الحقن التجميلي",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-3.2e5ca3bb6fec.webp",
+        "alt": "رسم توضيحي: تصحيح معتدل",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/parcours-precautions/": {
+    "words": 207,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-2.304dd0a4fc9a.webp",
+        "alt": "مسار العلاج والاحتياطات",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/questions-esthetique/": {
+    "words": 313,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-esthetique.3fd45c1509f8.webp",
+        "alt": "أسئلة حول الطب التجميلي",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/medecine-esthetique-tanger/soins-peelings-microneedling/": {
+    "words": 322,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-1.a5e6fed9c500.webp",
+        "alt": "العناية والتقشير والوخز الدقيق",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-2.304dd0a4fc9a.webp",
+        "alt": "رسم توضيحي: الميزوثيرابي",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-1.a5e6fed9c500.webp",
+        "alt": "رسم توضيحي: الوخز الدقيق بالإبر",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/ar/mentions-legales": {
+    "words": 327,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "شعار عيادة د. ياسر شعيبي",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/biopsies-exereses/": {
+    "words": 275,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-1.deb1a2f0eb35.webp",
+        "alt": "Biopsies et exérèses",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-1.deb1a2f0eb35.webp",
+        "alt": "Illustration : Biopsies et exérèses",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-3.d1556f548435.webp",
+        "alt": "Illustration : Analyse anatomopathologique",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/deroulement-suivi/": {
+    "words": 226,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-3.d1556f548435.webp",
+        "alt": "Déroulement et suivi",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/evaluation-lesion/": {
+    "words": 307,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-0.41faa7cfac9e.webp",
+        "alt": "Évaluer une lésion cutanée",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-0.41faa7cfac9e.webp",
+        "alt": "Illustration : Principaux motifs de consultation",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/gestes-cibles/": {
+    "words": 361,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-surgery-2.aea0652653f5.webp",
+        "alt": "Ongles, verrues et gestes ciblés",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/": {
+    "words": 392,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-2.55652f7b7185.webp",
+        "alt": "Chirurgie dermatologique à Tanger",
+        "loading": "",
+        "width": "779",
+        "height": "515"
+      },
+      {
+        "src": "/img/content/illustration-surgery-0.41faa7cfac9e.webp",
+        "alt": "Évaluer une lésion cutanée",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-1.deb1a2f0eb35.webp",
+        "alt": "Biopsies et exérèses",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-2.aea0652653f5.webp",
+        "alt": "Ongles, verrues et gestes ciblés",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-3.d1556f548435.webp",
+        "alt": "Déroulement et suivi",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "Préparer votre intervention",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-chirurgie.4c1754bc0f4e.webp",
+        "alt": "Questions sur la chirurgie",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/preparer-intervention/": {
+    "words": 226,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "Préparer votre intervention",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-surgery-2.aea0652653f5.webp",
+        "alt": "Illustration : Préparer l",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/chirurgie-dermatologique-tanger/questions-chirurgie/": {
+    "words": 312,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-chirurgie.4c1754bc0f4e.webp",
+        "alt": "Questions sur la chirurgie",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/confidentialite": {
+    "words": 549,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/conseils/acne-adulte/": {
+    "words": 411,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-0.8aa533e49632.webp",
+        "alt": "Acné : mieux comprendre sa peau",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/conseils/chute-de-cheveux/": {
+    "words": 441,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "Chute de cheveux : quand consulter ?",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/conseils/cicatrices-acne/": {
+    "words": 391,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-4.b8959a0b2a43.webp",
+        "alt": "Comprendre les cicatrices",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/conseils/": {
+    "words": 263,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-0.8aa533e49632.webp",
+        "alt": "Acné : mieux comprendre sa peau",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "Chute de cheveux : quand consulter ?",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-2.479ad4e6a5b0.webp",
+        "alt": "Taches pigmentaires : comprendre sa peau",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-3.917db2958501.webp",
+        "alt": "Le soleil et votre peau",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-4.b8959a0b2a43.webp",
+        "alt": "Comprendre les cicatrices",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-5.c2761b4df370.webp",
+        "alt": "Préparer votre rendez-vous",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/conseils/preparer-rendez-vous-dermatologue/": {
+    "words": 566,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-5.c2761b4df370.webp",
+        "alt": "Préparer votre rendez-vous",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/conseils/protection-solaire/": {
+    "words": 377,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-3.917db2958501.webp",
+        "alt": "Le soleil et votre peau",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/conseils/taches-pigmentaires/": {
+    "words": 389,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-2.479ad4e6a5b0.webp",
+        "alt": "Taches pigmentaires : comprendre sa peau",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/contact/": {
+    "words": 611,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-faq-1.41576b76e0e3.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "631"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-3.6e1fdb4cf87c.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/cookies": {
+    "words": 462,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/dermatologie-medicale-tanger/": {
+    "words": 1183,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-0.d7f290293e3d.webp",
+        "alt": "Dermatologie médicale",
+        "loading": "",
+        "width": "1400",
+        "height": "630"
+      }
+    ]
+  },
+  "/dermatologie-medicale-tanger/surveillance-grains-de-beaute/": {
+    "words": 325,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-3.67429707753c.webp",
+        "alt": "Surveillance des lésions et grains de beauté",
+        "loading": "",
+        "width": "779",
+        "height": "517"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/adolescent-acne/": {
+    "words": 279,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-2.2dec65428b2a.webp",
+        "alt": "Adolescent : acné, peau et cheveux",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-2.2dec65428b2a.webp",
+        "alt": "Illustration : Adolescent :",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/consultation-enfant/": {
+    "words": 247,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-consultation-enfant.4e3bc0bccf36.webp",
+        "alt": "La consultation de votre enfant",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/enfant-peau/": {
+    "words": 362,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-1.5ed8108e2e85.webp",
+        "alt": "Enfant : eczéma, verrues et infections",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-1.5ed8108e2e85.webp",
+        "alt": "Illustration : Enfant :",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/": {
+    "words": 394,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-1.8874c1752685.webp",
+        "alt": "Dermatologie de l'enfant à Tanger",
+        "loading": "",
+        "width": "779",
+        "height": "511"
+      },
+      {
+        "src": "/img/content/illustration-child-0.cb0653f9af2a.webp",
+        "alt": "Nourrisson : eczéma et soins de la peau",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-1.5ed8108e2e85.webp",
+        "alt": "Enfant : eczéma, verrues et infections",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-2.2dec65428b2a.webp",
+        "alt": "Adolescent : acné, peau et cheveux",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-consultation-enfant.4e3bc0bccf36.webp",
+        "alt": "La consultation de votre enfant",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-3.e122893efa61.webp",
+        "alt": "Préparer la consultation",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-parents.6e1fdb4cf87c.webp",
+        "alt": "Questions des parents et rendez-vous",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/nourrisson-eczema/": {
+    "words": 353,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-0.cb0653f9af2a.webp",
+        "alt": "Nourrisson : eczéma et soins de la peau",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-0.cb0653f9af2a.webp",
+        "alt": "Illustration : Nourrisson :",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/preparer-consultation/": {
+    "words": 209,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-child-3.e122893efa61.webp",
+        "alt": "Préparer la consultation",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-child-3.e122893efa61.webp",
+        "alt": "Illustration : Préparer la consultation",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/dermatologie-pediatrique-tanger/questions-parents/": {
+    "words": 381,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-parents.6e1fdb4cf87c.webp",
+        "alt": "Questions des parents et rendez-vous",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/docteur/": {
+    "words": 272,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  },
+  "/faq-preparer-consultation/": {
+    "words": 1504,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-faq-2.e122893efa61.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-0.3fd45c1509f8.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-faq-3.6e1fdb4cf87c.webp",
+        "alt": "",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/": {
+    "words": 992,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/doctor-768.4c3a58377882.webp",
+        "alt": "Dr Yassir Chaibi dans son cabinet de dermatologie",
+        "loading": "eager",
+        "width": "1000",
+        "height": "750"
+      },
+      {
+        "src": "/img/content/expertise-0.d7f290293e3d.webp",
+        "alt": "Illustration : Dermatologie médicale",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "630"
+      },
+      {
+        "src": "/img/content/expertise-1.8874c1752685.webp",
+        "alt": "Illustration : Dermatologie pédiatrique",
+        "loading": "lazy",
+        "width": "779",
+        "height": "511"
+      },
+      {
+        "src": "/img/content/expertise-2.55652f7b7185.webp",
+        "alt": "Illustration : Chirurgie dermatologique",
+        "loading": "lazy",
+        "width": "779",
+        "height": "515"
+      },
+      {
+        "src": "/img/content/expertise-3.67429707753c.webp",
+        "alt": "Illustration : Surveillance des lésions et grains de beauté",
+        "loading": "lazy",
+        "width": "779",
+        "height": "517"
+      },
+      {
+        "src": "/img/content/expertise-4.34992c9ed51c.webp",
+        "alt": "Illustration : Médecine esthétique",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/expertise-5.2ea21074eaf9.webp",
+        "alt": "Illustration : Lasers médicaux",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-0.8aa533e49632.webp",
+        "alt": "Illustration : Acné : mieux comprendre sa peau",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "Illustration : Chute de cheveux : quand consulter ?",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-2.479ad4e6a5b0.webp",
+        "alt": "Illustration : Taches pigmentaires",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-3.917db2958501.webp",
+        "alt": "Illustration : Le soleil et votre peau",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-4.b8959a0b2a43.webp",
+        "alt": "Illustration : Comprendre les cicatrices",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-5.c2761b4df370.webp",
+        "alt": "Illustration : Préparer votre rendez-vous",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/epilation-diode/": {
+    "words": 421,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-1.a894400ac127.webp",
+        "alt": "Épilation laser diode",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-1.a894400ac127.webp",
+        "alt": "Illustration : Épilation laser diode",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/evaluation-laser/": {
+    "words": 309,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-0.b0ce0a91577d.webp",
+        "alt": "Évaluation avant un laser",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-0.b0ce0a91577d.webp",
+        "alt": "Illustration : POURQUOI UNE ÉVALUATION",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/": {
+    "words": 348,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-5.2ea21074eaf9.webp",
+        "alt": "Lasers médicaux à Tanger : diode, CO₂ fractionné et LED",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-0.b0ce0a91577d.webp",
+        "alt": "Évaluation avant un laser",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-1.a894400ac127.webp",
+        "alt": "Épilation laser diode",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-2.2ea21074eaf9.webp",
+        "alt": "Laser CO₂ fractionné",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-3.d15feb843efa.webp",
+        "alt": "LED médicale",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-parcours-laser.1dcfd9a9e8e6.webp",
+        "alt": "Votre parcours laser",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-laser.dda49ce4dc10.webp",
+        "alt": "Questions sur les lasers",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/laser-co2-fractionne/": {
+    "words": 407,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-2.2ea21074eaf9.webp",
+        "alt": "Laser CO₂ fractionné",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-2.2ea21074eaf9.webp",
+        "alt": "Illustration : Resurfacer de façon",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/led-medicale/": {
+    "words": 382,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-laser-3.d15feb843efa.webp",
+        "alt": "LED médicale",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-laser-3.d15feb843efa.webp",
+        "alt": "Illustration : LED médicale",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/parcours-laser/": {
+    "words": 226,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-parcours-laser.1dcfd9a9e8e6.webp",
+        "alt": "Votre parcours laser",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/lasers-medicaux-tanger/questions-laser/": {
+    "words": 367,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-laser.dda49ce4dc10.webp",
+        "alt": "Questions sur les lasers",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/cheveux-cuir-chevelu/": {
+    "words": 192,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "Cheveux et cuir chevelu",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/evaluation-esthetique/": {
+    "words": 262,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-0.34992c9ed51c.webp",
+        "alt": "Votre évaluation esthétique",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-0.34992c9ed51c.webp",
+        "alt": "Illustration : Principaux motifs de consultation",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/": {
+    "words": 400,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/expertise-4.34992c9ed51c.webp",
+        "alt": "Médecine esthétique à Tanger : une approche médicale et personnalisée",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-0.34992c9ed51c.webp",
+        "alt": "Votre évaluation esthétique",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-1.a5e6fed9c500.webp",
+        "alt": "Soins, peelings et microneedling",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/guide-1.e5e0cdafed92.webp",
+        "alt": "Cheveux et cuir chevelu",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-3.2e5ca3bb6fec.webp",
+        "alt": "Les injections esthétiques",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-2.304dd0a4fc9a.webp",
+        "alt": "Votre parcours et les précautions",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/photo-questions-esthetique.3fd45c1509f8.webp",
+        "alt": "Questions sur la médecine esthétique",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/injections-esthetiques/": {
+    "words": 429,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-3.2e5ca3bb6fec.webp",
+        "alt": "Les injections esthétiques",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-3.2e5ca3bb6fec.webp",
+        "alt": "Illustration : Corriger avec mesure",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/parcours-precautions/": {
+    "words": 390,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-2.304dd0a4fc9a.webp",
+        "alt": "Votre parcours et les précautions",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/questions-esthetique/": {
+    "words": 405,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/photo-questions-esthetique.3fd45c1509f8.webp",
+        "alt": "Questions sur la médecine esthétique",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/medecine-esthetique-tanger/soins-peelings-microneedling/": {
+    "words": 395,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-1.a5e6fed9c500.webp",
+        "alt": "Soins, peelings et microneedling",
+        "loading": "",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-2.304dd0a4fc9a.webp",
+        "alt": "Illustration : Mésothérapie",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      },
+      {
+        "src": "/img/content/illustration-aesthetic-1.a5e6fed9c500.webp",
+        "alt": "Illustration : Microneedling",
+        "loading": "lazy",
+        "width": "1400",
+        "height": "933"
+      }
+    ]
+  },
+  "/mentions-legales": {
+    "words": 394,
+    "images": [
+      {
+        "src": "/img/content/logo-90.a0595a1231af.webp",
+        "alt": "Logo du cabinet du Dr Yassir Chaibi",
+        "loading": "",
+        "width": "90",
+        "height": "60"
+      }
+    ]
+  }
+}

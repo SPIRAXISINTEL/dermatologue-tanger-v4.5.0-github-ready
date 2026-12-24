@@ -1,3 +1,7 @@
+# Current consolidated SEO release
+
+Read **REMEDIATION-COMPLETE-SEO.md** first. Historical instructions below are retained for context. Do not migrate Pages/Worker hosting based on audit assumptions.
+
 # Livraison courante : v0.7.10
 
 **Lire LIRE-AVANT-DEPLOIEMENT-v0710.md en priorité.** Activation du formulaire selon votre confirmation ; isolation SEO des chapitres ; correction des cinq motifs CodeQL fournis. Les notices ci-dessous sont historiques.

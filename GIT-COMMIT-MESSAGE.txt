@@ -1,6 +1,8 @@
-fix(seo): add reciprocal hreflang to all public legal pages
+fix(seo): harden bilingual SEO integrity and medical schema
 
-- preserve fr-MA, ar-MA and French x-default URL pairs
-- retain canonical URLs, indexability and legal draft notices
-- add six regression tests and live 88-page crawl evidence
-- retain canonical/sitemap discovery headers and parse5 8.1.1
+- use current Dermatology specialty URL
+- complete social metadata on six public legal pages
+- validate generated metadata, schema, initial content and challenge signatures
+- add regression fixtures and generated image inventory
+- preserve content, security, consent and Pages/Worker compatibility
+- document crawler-access blockers and optional agent protocol applicability

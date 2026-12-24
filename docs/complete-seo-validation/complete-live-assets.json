@@ -1,0 +1,317 @@
+[
+  {
+    "url": "https://dermatologue-tanger.com/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5b09eb7627-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/>; rel=\"canonical\""
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/ar/",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/ar/",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5aff38642c-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Link": "<https://dermatologue-tanger.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://dermatologue-tanger.com/robots.txt>; rel=\"robots\"; type=\"text/plain\", <https://dermatologue-tanger.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://dermatologue-tanger.com/ar/>; rel=\"canonical\""
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/assets/arabic-7HV6GCe5.js",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/assets/arabic-7HV6GCe5.js",
+    "headers": {
+      "Content-Type": "application/javascript",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5aebf423f8-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/assets/main-CT1Tf-Jz.js",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/assets/main-CT1Tf-Jz.js",
+    "headers": {
+      "Content-Type": "application/javascript",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5afa19682f-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/doctor-768.4c3a58377882.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/doctor-768.4c3a58377882.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5b0b4a0d0f-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/expertise-0.d7f290293e3d.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/expertise-0.d7f290293e3d.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5afe31a0ed-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/expertise-1.8874c1752685.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/expertise-1.8874c1752685.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5b7cadd9ed-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/expertise-2.55652f7b7185.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/expertise-2.55652f7b7185.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5b7988cdf7-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/expertise-3.67429707753c.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/expertise-3.67429707753c.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5b9ef70627-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/expertise-4.34992c9ed51c.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/expertise-4.34992c9ed51c.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5bdd32ea78-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/expertise-5.2ea21074eaf9.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/expertise-5.2ea21074eaf9.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5bd8095824-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/guide-0.8aa533e49632.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/guide-0.8aa533e49632.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5bfb20e809-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/guide-1.e5e0cdafed92.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/guide-1.e5e0cdafed92.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5c4e3eec6c-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/guide-2.479ad4e6a5b0.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/guide-2.479ad4e6a5b0.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5c7cee87d4-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/guide-3.917db2958501.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/guide-3.917db2958501.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5c9fa72817-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/guide-4.b8959a0b2a43.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/guide-4.b8959a0b2a43.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5c9feb8b85-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/guide-5.c2761b4df370.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/guide-5.c2761b4df370.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5c9f788383-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/img/content/logo-90.a0595a1231af.webp",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/img/content/logo-90.a0595a1231af.webp",
+    "headers": {
+      "Content-Type": "image/webp",
+      "Content-Encoding": null,
+      "CF-Ray": "a6ec4a5cafaef492-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=31536000, immutable",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/llms.txt",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/llms.txt",
+    "headers": {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5ceaedc078-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/robots.txt",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/robots.txt",
+    "headers": {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5cfb3d73b3-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=14400, must-revalidate",
+      "Link": null
+    },
+    "challenge": false
+  },
+  {
+    "url": "https://dermatologue-tanger.com/sitemap.xml",
+    "status": 200,
+    "final": "https://dermatologue-tanger.com/sitemap.xml",
+    "headers": {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Content-Encoding": "gzip",
+      "CF-Ray": "a6ec4a5d1fa76c91-SEA",
+      "cf-mitigated": null,
+      "X-Robots-Tag": null,
+      "Cache-Control": "public, max-age=300, s-maxage=3600",
+      "Link": null
+    },
+    "challenge": false
+  }
+]

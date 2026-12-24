@@ -19,12 +19,12 @@ test('Static entry titles stay within the project 70-character limit',async()=>{
   assert.equal((html.match(/<h1>/g)||[]).length,1);
  }
 });
-test('Language switch has a contextual accessible name and schema uses Dermatologic',async()=>{
+test('Language switch has a contextual accessible name and schema uses Dermatology',async()=>{
  const e=(await resolveEntries()).find(e=>e.lang==='fr');
  const html=renderEntry({origin:'https://example.com',lang:e.lang,e,altPaths:{fr:'/conseils/acne-adulte/',ar:'/ar/conseils/acne-adulte/'}});
  assert.match(html,/aria-label="العربية — /);
- assert.match(html,/https:\/\/schema.org\/Dermatologic/);
- const graphs=inlineScripts(html).filter(s=>s.type==='application/ld+json').map(s=>JSON.parse(s.text));assert.ok(!graphs.some(g=>g['@graph']?.some(n=>n.medicalSpecialty==='https://schema.org/Dermatology')));
+ assert.match(html,/https:\/\/schema.org\/Dermatology/);
+ const graphs=inlineScripts(html).filter(s=>s.type==='application/ld+json').map(s=>JSON.parse(s.text));assert.ok(graphs.some(g=>g['@graph']?.some(n=>n.medicalSpecialty==='https://schema.org/Dermatology')));assert.ok(!graphs.some(g=>g['@graph']?.some(n=>n.medicalSpecialty==='https://schema.org/Dermatologic')));
 });
 test('Catalog repair is additive and never deletes clinical data',()=>{
  const sql=fs.readFileSync(new URL('../maintenance/reparer-catalogue-seulement.sql',import.meta.url),'utf8');

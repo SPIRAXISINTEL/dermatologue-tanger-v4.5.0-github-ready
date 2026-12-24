@@ -1,0 +1,13 @@
+[
+  "public/confidentialite.html",
+  "public/cookies.html",
+  "public/mentions-legales.html",
+  "scripts/seo-check.mjs",
+  "tests/seo-integrity.test.mjs",
+  "tests/seo-optimization.test.mjs",
+  "shared/seo-layout.js",
+  "shared/seo-integrity.js",
+  "public/ar/confidentialite.html",
+  "public/ar/cookies.html",
+  "public/ar/mentions-legales.html"
+]

@@ -36,7 +36,7 @@ export function entityNodes(origin, lang) {
   const profiles=[...new Set([...(site.sameAs||[]),...identityLinks])].filter(keepIdentityURL);
   const cabinet = {
     '@type': 'Physician', '@id': origin + '/#cabinet', name: site.clinicName[L], alternateName: site.clinicName[L==='ar'?'fr':'ar'], url: origin + '/', image: img,
-    telephone: site.phone, medicalSpecialty: 'https://schema.org/Dermatologic',
+    telephone: site.phone, medicalSpecialty: 'https://schema.org/Dermatology',
     address: {'@type': 'PostalAddress', streetAddress: L==='ar'?'39، شارع الأمير مولاي عبد الله':site.address.street, addressLocality: L==='ar'?'طنجة':site.address.city, postalCode: site.address.postalCode, addressCountry: site.address.country},
     ...(geo ? {geo: {'@type': 'GeoCoordinates', latitude: geo.latitude, longitude: geo.longitude}} : {}), hasMap: site.mapUrl,
     openingHoursSpecification: site.hours.map(h => ({'@type': 'OpeningHoursSpecification', dayOfWeek: h.days, opens: h.opens, closes: h.closes})),

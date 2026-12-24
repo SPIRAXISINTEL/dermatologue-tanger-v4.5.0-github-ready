@@ -2,6 +2,7 @@
 // Usage : npm run seo:check   |   SEO_STRICT=1 npm run seo:check
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {inspectSeo} from '../shared/seo-integrity.js';
 const dist = 'dist', strict = process.env.SEO_STRICT === '1';
 const errors = [], warnings = [];
 const walk = async d => (await Promise.all((await fs.readdir(d, {withFileTypes: true})).map(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))).flat();
@@ -10,10 +11,14 @@ const exists = async p => { for (const c of [p, p + '.html', path.join(p, 'index
 const pageUrl = f => '/' + path.relative(dist, f).replace(/index\.html$/, '').replace(/\.html$/, '');
 const attr = (h, re) => (h.match(re) || [])[1];
 const pages = {};
+const publicManifest=JSON.parse(await fs.readFile('dist/seo-manifest.json','utf8'));
+const publicPaths=new Set(publicManifest.pages.flatMap(p=>Object.values(p.paths)));
+const imageAudit={};
 for (const f of files) {
   const url = pageUrl(f); if (/^\/(admin|404)/.test(url)) continue;
   const h = await fs.readFile(f, 'utf8'); pages[url] = h;
   const e = m => errors.push(`${url}: ${m}`), w = m => (strict ? errors : warnings).push(`${url}: ${m}`);
+  if(publicPaths.has(url)){const audit=inspectSeo(h,{home:url==='/'||url==='/ar/'});audit.errors.forEach(e);imageAudit[url]={words:audit.words,images:audit.images};}
   const title = attr(h, /<title>([^<]*)<\/title>/), desc = attr(h, /<meta name="description" content="([^"]*)"/);
   if (!title) e('title manquant'); else if (title.length > 70) w(`title de ${title.length} caractères`);
   if (!desc) e('meta description manquante'); else if (desc.length < 70 || desc.length > 160) w(`description de ${desc.length} caractères`);
@@ -57,6 +62,7 @@ try {
 const robots = await fs.readFile(path.join(dist, 'robots.txt'), 'utf8').catch(() => '');
 if (!/Sitemap: https:\/\//.test(robots)) errors.push('robots.txt : ligne Sitemap manquante');
 if (/Disallow:\s*\/\s*$/m.test(robots)) errors.push('robots.txt bloque tout le site');
+await fs.writeFile('dist/seo-image-audit.json',JSON.stringify(imageAudit,null,2));
 console.log(`${Object.keys(pages).length} pages contrôlées.`);
 warnings.forEach(x => console.log('⚠', x)); errors.forEach(x => console.log('✗', x));
 if (errors.length) { console.log(`\n${errors.length} erreur(s).`); process.exit(1); } else console.log('✓ Aucun problème bloquant.');
