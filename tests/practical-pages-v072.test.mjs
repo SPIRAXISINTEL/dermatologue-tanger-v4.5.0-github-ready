@@ -13,7 +13,7 @@ test('v072 action cards point to correct phone, maps and WhatsApp in either lang
  for(const lang of ['fr','ar']){
   const html=renderPracticalPage(fs.readFileSync(`content/pages/contact.${lang}.html`,'utf8'),'contact',lang);
   const cards=[...html.matchAll(/<a class="practical-card" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];assert.equal(cards.length,3);
-  for(const [,href,card] of cards){if(href.startsWith('tel:'))assert.match(card,/05 39 32 04 07/);else if(href.includes('wa.me'))assert.match(card,/661 71 24 84/);else assert.match(card,/39/);}
+  for(const [,href,card] of cards){if(href.startsWith('tel:'))assert.match(card,/05 39 32 04 07/);else if(href.includes('wa.me'))assert.match(card,/639 32 04 07/);else assert.match(card,/39/);}
  }
 });
 test('v072 tab identifiers match across French and Arabic',()=>{

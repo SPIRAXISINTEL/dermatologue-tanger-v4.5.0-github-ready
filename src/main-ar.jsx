@@ -21,7 +21,7 @@ const guideImages = [guide0,guide1,guide2,guide3,guide4,guide5];
 
 const PHONE = '+212539320407';
 const MAP = 'https://maps.app.goo.gl/NuFWofurxiVVA5K78';
-const WHATSAPP = 'https://wa.me/212661712484';
+const WHATSAPP = 'https://wa.me/212639320407';
 const treatments = [
   { title: 'الشامات وفحصها بالمنظار الجلدي', category: 'فحص الجلد', icon: ScanLine, text: 'يسمح الفحص بتقييم التغيرات الجلدية ومناقشة كيفية متابعتها.' },
   { title: 'حب الشباب والندبات', category: 'البشرة', icon: Sparkles, text: 'تعرّف على الأسئلة التي يمكن مناقشتها خلال الاستشارة.' },

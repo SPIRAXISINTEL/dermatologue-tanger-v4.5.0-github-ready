@@ -2,7 +2,7 @@
 
 ## Configuration retenue
 GA4 direct : **G-294BWGM9W6**, uniquement après consentement. Aucun conteneur GTM installé et aucun secret Measurement Protocol inclus. Révoquer le secret communiqué dans la conversation ; aucune API Measurement Protocol n’est nécessaire à l’intégration navigateur.
-Les photos, variantes responsives, corrections performance, WhatsApp +212 661 71 24 84 et textes approuvés sont conservés. Aucun changement de dépendances ni de configuration Cloudflare distante.
+Les photos, variantes responsives, corrections performance, WhatsApp +212 639 32 04 07 et textes approuvés sont conservés. Aucun changement de dépendances ni de configuration Cloudflare distante.
 
 ## Corrections de routage de cette livraison
 | Ancienne URL | Réponse préparée |

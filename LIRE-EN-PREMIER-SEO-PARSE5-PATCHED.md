@@ -1,6 +1,6 @@
 # Livraison actuelle — correctif parse5 et vérification SEO
 
-Cette livraison remplace Dr-Chaibi-CLOUDFLARE-FINAL-GA4-GSC.zip. Elle conserve les photos, leurs variantes responsives, WhatsApp +212 661 71 24 84, GA4 direct G-294BWGM9W6 avec consentement et les corrections de routage précédentes.
+Cette livraison remplace Dr-Chaibi-CLOUDFLARE-FINAL-GA4-GSC.zip. Elle conserve les photos, leurs variantes responsives, WhatsApp +212 639 32 04 07, GA4 direct G-294BWGM9W6 avec consentement et les corrections de routage précédentes.
 
 ## Correctif de sécurité appliqué
 - parse5 : **7.3.0 → 8.1.1**, version exacte déclarée dans package.json et verrouillée dans package-lock.json.

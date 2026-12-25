@@ -1,6 +1,6 @@
 # Livraison actuelle : performance, SEO technique et Analytics facultatif
 
-Base : livraison PHOTOS-WHATSAPP-SEO, incluant les photos choisies et WhatsApp +212 661 71 24 84. Aucun commit, push, déploiement ou changement distant Cloudflare/DNS/GA4 effectué.
+Base : livraison PHOTOS-WHATSAPP-SEO, incluant les photos choisies et WhatsApp +212 639 32 04 07. Aucun commit, push, déploiement ou changement distant Cloudflare/DNS/GA4 effectué.
 
 ## Corrections vérifiées
 1. **Erreur React #418** reproduite sur le site public, mobile et bureau. Cause traitée : date courante rendue à la compilation et recalculée à l’ouverture. L’état initial est désormais identique côté serveur/client ; la date Casablanca est initialisée après montage. Les protections de rendez-vous, Turnstile et D1 restent inchangées.

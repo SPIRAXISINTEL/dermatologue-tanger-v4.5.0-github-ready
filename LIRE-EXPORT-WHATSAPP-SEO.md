@@ -1,7 +1,7 @@
 # Livraison actuelle — WhatsApp, indexation et photos conservées
 
 ## Modifications
-- WhatsApp : https://wa.me/212661712484 ; affichage +212 661 71 24 84 / 06 61 71 24 84. Le fixe 05 39 32 04 07 reste inchangé.
+- WhatsApp : https://wa.me/212639320407 ; affichage +212 639 32 04 07 / 06 39 32 04 07. Le fixe 05 39 32 04 07 reste inchangé.
 - Six pages légales FR/AR : remplacement de noindex par index, follow, max-image-preview:large ; canonical absolu sans .html ; ajout au manifeste et au sitemap, désormais 88 URLs.
 - robots.txt source : sitemap sur le domaine de production.
 - Aucune modification des images, de la mise en page, des textes hors numéro WhatsApp, des dépendances, secrets, bindings, migrations ou paramètres distants.
