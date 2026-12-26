@@ -4,6 +4,9 @@ import {reasonLabel} from '../shared/appointment-fields.js';
 import CalendarAdmin from './CalendarAdmin.jsx';
 import React,{useEffect,useState} from 'react';
 import {createRoot} from 'react-dom/client';
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/500.css';
+import '@fontsource/poppins/600.css';
 import './admin.css';
 async function api(path,method='GET',body){const r=await fetch('/api/admin/'+path,{method,cache:'no-store',referrerPolicy:'no-referrer',headers:method==='GET'?{}:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw Error(d.error||'Erreur de service');return d;}
 function App(){

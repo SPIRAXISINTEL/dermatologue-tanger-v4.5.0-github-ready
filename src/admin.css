@@ -10,3 +10,30 @@ header{background:#151222aa;backdrop-filter:blur(16px);padding:23px 4%;border-bo
 @media(max-width:850px){.clinical-layout{grid-template-columns:1fr}.patient-list{grid-template-columns:repeat(2,minmax(0,1fr))}.clinical-panel{padding:19px}.clinical-formgrid{grid-template-columns:1fr}.clinical-formgrid .full{grid-column:auto}main{padding:20px 14px}.cards{grid-template-columns:1fr}.line-editor{grid-template-columns:1fr}h1{font-size:26px}.pdf-preview{height:500px}header{padding:20px}header a{margin-left:10px}main>nav{gap:7px}main>nav button{font-size:11px;padding:10px 12px}}
 
 .reference-search{padding:18px;border:1px solid #776389;border-radius:12px;margin:18px 0}.reference-result{padding:14px 0;border-top:1px solid #776389}.reference-result pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;max-height:240px;overflow:auto}
+
+/* Habillage « cabinet » : remplace le thème sombre ci-dessus */
+:root{color-scheme:light;--k:#0d0e0f;--ink:#0d0e0f;--muted:#6f7075;--stroke:#e6e7ec;--nav:#fff780}
+body{background:#d9dce5;color:var(--k);font-family:Poppins,system-ui,sans-serif}
+header{background:var(--k);margin:10px 10px 0;border-radius:32px 32px 0 0;backdrop-filter:none;color:#fff}header small{color:#a5a6aa}header span,header a{color:#fff}
+main{background:#fff;max-width:none;margin:0 10px 10px;border:8px solid var(--k);border-radius:42px;min-height:calc(100vh - 110px)}
+h1,h2{font-family:inherit;font-weight:500}small,th{color:var(--muted)}
+button{background:#fff;color:var(--k);border:1.5px solid var(--k);font-family:inherit}button:hover{background:#f0effc}
+button.selected,button[type=submit]{background:var(--k);color:#fff;border-color:var(--k)}
+.calendar-slots button.selected,.month-picker button.selected{background:#2478b3;color:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7b61ff}
+.cards a,a{color:#175d8c}label{color:var(--k)}
+input,select,textarea{background:#fff;color:var(--k);border:1px solid #aaa;border-radius:12px;font-family:inherit}input::placeholder,textarea::placeholder{color:#777}
+form,.clinical-panel,.month-picker,.calendar-confirm,.calendar-admin article,.reference-search{background:#fafafc;border:1px solid var(--stroke);border-radius:28px;box-shadow:none}
+.patient-search{background:transparent;border:0}
+.cards article{background:#ffdf7e;border:0;border-radius:28px;box-shadow:none}.cards article:nth-child(4n+2){background:#b9dcff}.cards article:nth-child(4n+3){background:#d9c2ff}.cards article:nth-child(4n){background:#b8f7ff}
+.cards article small,.cards article a{color:var(--k)}
+.cards article b,.status-pill{background:var(--k);color:#fff}b{background:#ececf0}
+table{background:#fff}th{background:#fff}
+.warning{background:#fff7d6;border-color:#ead78a;color:#5c4400}.error{background:#ffe3e0;color:#8c1d18;border-color:#f3aaa3}.success{background:#dcfce7;color:#14532d;border-color:#86d9a5}
+.patient-message,.line-editor,.clinical-appointment{background:#fff;color:var(--k)}.eyebrow,.clinical-total{color:var(--k)}
+main>nav{background:var(--nav);border-radius:32px;padding:10px}
+@media(min-width:1100px){main:has(>nav){padding-right:190px}
+ main>nav{position:fixed;right:28px;top:50%;transform:translateY(-50%);width:148px;max-height:92vh;overflow:auto;flex-direction:column;flex-wrap:nowrap;align-items:stretch;margin:0;z-index:5}
+ main>nav button{border:0;background:transparent;justify-content:flex-start;text-align:left;flex-shrink:0;padding:10px}
+ main>nav button.selected{background:var(--k);color:var(--nav)}}
+@media print{header,main>nav{display:none}main{border:0;margin:0;padding:0}}
