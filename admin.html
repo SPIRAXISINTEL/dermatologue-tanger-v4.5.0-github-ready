@@ -6,13 +6,13 @@
           <h1 id="title"></h1>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
             <button class="badge-sync" id="syncBadge" title="Recharger les données (Worker D1 + R2)">Synchronisation…</button>
-            <a class="btn" href="/admin/avance/">Dossiers, PDF, articles</a>
+            
             <button class="btn p" id="new"></button>
           </div>
         </div>
         <div class="row"><input class="search" id="q" type="search" aria-label="Rechercher" placeholder="Rechercher un nom ou un téléphone…"></div>
       </header>
-      <div id="view"></div><div class="tool" id="tool"></div>
+      <div id="view"></div><iframe id="frame" title="Module" style="flex:1;border:0;width:100%;display:none"></iframe><div class="tool" id="tool"></div>
     </main>
     <div class="stats" id="stats"></div>
   </div>

@@ -87,3 +87,6 @@ form input:not([type=checkbox]),select,textarea{width:100%;border:1px solid #aaa
 @media(max-width:760px){body{padding:0 0 76px}.app{display:block;min-height:0;height:auto;border-radius:0;padding:8px 8px 82px}.left{display:block}.main{height:80vh;min-height:620px}.tabs{display:none}header{padding:18px 16px 10px}#view{padding:8px 16px 20px}.stats{grid-template-columns:1fr;margin:8px 0}.stat.tilt{transform:none}nav{position:fixed;z-index:5;bottom:0;left:0;right:0;height:64px;flex-direction:row;justify-content:space-around;gap:0;padding:5px;border-radius:22px 22px 0 0;border-bottom:0}nav button{min-width:0;width:calc((100vw - 20px)/7);height:48px;display:grid;place-items:center;padding:3px}nav .nav-icon{width:40px;height:40px;border:0}nav .nav-label{display:none}nav svg{width:21px}nav i{left:auto;right:0;top:0}}
 
 a.btn{text-decoration:none}
+nav{overflow-x:auto}
+nav button{flex:0 0 auto}
+.app nav{display:flex;justify-content:space-between;gap:4px}

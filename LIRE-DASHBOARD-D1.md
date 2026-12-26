@@ -1,7 +1,7 @@
 # Tableau de bord et D1
 
 Flux : formulaire `/#rendez-vous` → `POST /api/appointments` → table D1 `appointments` → `/admin/`.
-Ancien admin (dossiers, PDF, articles) : `/admin/avance/`.
+Les autres menus affichent les modules de `/admin/avance/` dans le tableau de bord.
 
     npm ci
     npm run db:remote

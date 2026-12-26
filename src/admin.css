@@ -37,3 +37,6 @@ main>nav{background:var(--nav);border-radius:32px;padding:10px}
  main>nav button{border:0;background:transparent;justify-content:flex-start;text-align:left;flex-shrink:0;padding:10px}
  main>nav button.selected{background:var(--k);color:var(--nav)}}
 @media print{header,main>nav{display:none}main{border:0;margin:0;padding:0}}
+
+.embed header,.embed main>nav,.embed .warning{display:none}
+.embed main{border:0;margin:0;padding:12px 20px;border-radius:0;min-height:100vh}
