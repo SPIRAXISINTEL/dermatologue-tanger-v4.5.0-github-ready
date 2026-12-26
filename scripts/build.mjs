@@ -72,7 +72,7 @@ for(const lang of ['fr','ar'])for(const slug of ['mentions-legales','confidentia
 await fs.rm('dist/legal-shell.html');
 const contentBuild = await buildContentPages({domain});
 await fs.writeFile('dist/llms.txt',buildLLMS(domain,contentBuild.resolved));
-await fs.mkdir('dist/admin',{recursive:true});await fs.rename('dist/admin.html','dist/admin/index.html');await fs.rm('dist/ar.html');
+await fs.mkdir('dist/admin',{recursive:true});await fs.rename('dist/admin.html','dist/admin/index.html');await fs.rm('dist/ar.html');await fs.mkdir('dist/admin/avance',{recursive:true});await fs.rename('dist/admin-avance.html','dist/admin/avance/index.html');
 // Prevent Pages' default SPA fallback returning the homepage for deleted URLs.
 await fs.copyFile('seo/404.html','dist/404.html');
 // Worker routing lives in worker/index.js and wrangler.jsonc.

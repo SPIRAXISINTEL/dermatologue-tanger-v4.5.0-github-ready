@@ -1,1 +1,23 @@
-<!doctype html><html lang="fr"><head><meta name="color-scheme" content="dark"><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Espace cabinet — Dr Yassir Chaibi</title></head><body><div id="admin-root"></div><script type="module" src="/src/admin.jsx"></script></body></html>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Espace cabinet — Dr Yassir Chaibi</title></head><body><div class="app">
+  <div class="left">
+    <main class="main">
+      <header>
+        <div class="row">
+          <h1 id="title"></h1>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+            <button class="badge-sync" id="syncBadge" title="Recharger les données (Worker D1 + R2)">Synchronisation…</button>
+            <a class="btn" href="/admin/avance/">Dossiers, PDF, articles</a>
+            <button class="btn p" id="new"></button>
+          </div>
+        </div>
+        <div class="row"><input class="search" id="q" type="search" aria-label="Rechercher" placeholder="Rechercher un nom ou un téléphone…"></div>
+      </header>
+      <div id="view"></div><div class="tool" id="tool"></div>
+    </main>
+    <div class="stats" id="stats"></div>
+  </div>
+  <aside id="side"></aside><nav id="nav" aria-label="Navigation principale"></nav>
+</div>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+
+<script type="module" src="/src/dashboard.js"></script></body></html>

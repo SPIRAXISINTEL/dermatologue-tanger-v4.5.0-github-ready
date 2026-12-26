@@ -45,11 +45,11 @@ export async function onRequest(context){
    await rateLimit(request,env);const d=await readBody(request);
    if(d.website)fail('Invalid request');
    const id=requireText(d.id,36);if(!uuid.test(id))fail('Invalid request ID');
-   const name=requireText(d.name,100),phone=normalizePhone(requireText(d.phone,28)),email=requireText(d.email,180),date=requireText(d.preferredDate,10);
+   const name=requireText(d.name,100),phone=normalizePhone(requireText(d.phone,28)),email=text(d.email,180),date=requireText(d.preferredDate,10);
    if(!/^\+[1-9]\d{7,14}$/.test(phone))fail('Téléphone au format international requis.');
-   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))fail('E-mail invalide.');
-   const reason=requireText(d.reason,30),message=d.message==null?'':d.message;
-   if(!reasons.some(r=>r[0]===reason)||typeof message!=='string'||message.length>1000)fail('Motif ou message invalide.');
+   if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))fail('E-mail invalide.');
+   const reason=text(d.reason,30),message=d.message==null?'':d.message;
+   if((reason&&!reasons.some(r=>r[0]===reason))||typeof message!=='string'||message.length>1000)fail('Motif ou message invalide.');
    if(!['fr','ar'].includes(d.language)||!['morning','afternoon'].includes(d.preferredPeriod)||d.acknowledged!==true||typeof d.whatsappOptIn!=='boolean')fail('Invalid fields');
    const chosen=new Date(date+'T12:00:00Z');const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Casablanca'});
    if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||isNaN(chosen)||chosen.toISOString().slice(0,10)!==date||date<today||chosen.getTime()>Date.now()+90*86400000||chosen.getUTCDay()===0)fail('Date souhaitée invalide.');
@@ -113,7 +113,7 @@ export async function onRequest(context){
     if(!(current.status==='pending'&&['confirmed','declined','cancelled'].includes(d.status))&&!(current.status==='confirmed'&&d.status==='cancelled'))fail('Transition not allowed',409);
     let confirmedAt=null;
     if(d.status==='confirmed'){
-     confirmedAt=requireText(d.confirmedAt,40);const dt=new Date(confirmedAt);
+     confirmedAt=d.date?toInstant(validateDay(d.date),requireText(d.time,5)):requireText(d.confirmedAt,40);const dt=new Date(confirmedAt);
      if(isNaN(dt)||dt.getTime()<Date.now()||!/(Z|[+-]\d{2}:\d{2})$/.test(confirmedAt))fail('Confirmation requires a future ISO date with timezone');confirmedAt=validateInstant(dt.toISOString());await assertFree(env.DB,confirmedAt,id);
     }
     const change=await env.DB.prepare('UPDATE appointments SET status=?,confirmed_at=COALESCE(?,confirmed_at),updated_at=?,version=version+1 WHERE id=? AND version=? AND status=?').bind(d.status,confirmedAt,stamp(),id,d.version,current.status).run();if(!change.meta.changes)fail('Demande modifiée par un autre utilisateur. Actualisez.',409);
