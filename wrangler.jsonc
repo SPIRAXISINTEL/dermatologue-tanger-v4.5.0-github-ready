@@ -21,6 +21,9 @@
       "migrations_dir": "migrations"
     }
   ],
+  "r2_buckets": [
+    { "binding": "DOSSIERS", "bucket_name": "cnss-dossiers" }
+  ],
   "vars": {
     "SITE_URL": "https://dermatologue-tanger.com",
     "BOOKING_ENABLED": "true",

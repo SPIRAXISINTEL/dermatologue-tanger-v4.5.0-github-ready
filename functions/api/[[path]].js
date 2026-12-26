@@ -1,4 +1,5 @@
 import {clinicalRoute} from '../_lib/clinical.js';
+import {cabinetRoute} from '../_lib/cabinet.js';
 import {reasons,normalizePhone} from '../../shared/appointment-fields.js';
 import {availability,assertFree,validateDay,validateInstant,toInstant,localParts,dayTimes} from '../_lib/agenda.js';
 import {json,fail,checkOrigin,readBody,text,requireText,authenticate,permit,audit} from '../_lib/security.js';
@@ -94,6 +95,7 @@ export async function onRequest(context){
     const name=requireText(d.name,100),phone=requireText(d.phone,16);if(!/^\+[1-9]\d{7,14}$/.test(phone))fail('Téléphone au format international requis.');await assertFree(env.DB,start);
     const id=crypto.randomUUID(),now=stamp();await env.DB.prepare("INSERT INTO appointments(id,name,phone,preferred_date,preferred_period,language,status,confirmed_at,created_at,updated_at,preferred_time) VALUES(?,?,?,?,?,?,'confirmed',?,?,?,?)").bind(id,name,phone,date,Number(d.time.slice(0,2))<12?'morning':'afternoon','fr',start,now,now,d.time).run();await audit(env.DB,user,'manual-booking','appointment',id);return json({ok:true},201);
    }
+   if(path.startsWith('admin/cabinet/'))return await cabinetRoute(context,user,path.slice(14));
    if(path.startsWith('admin/clinical/'))return await clinicalRoute(context,user,path.slice(6));
    if(path==='admin/me'&&method==='GET')return json(user);
    if(path==='admin/appointments'&&method==='GET'){

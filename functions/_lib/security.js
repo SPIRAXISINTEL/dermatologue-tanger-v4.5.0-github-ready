@@ -6,9 +6,9 @@ export function checkOrigin(request,env){
  if(!env.SITE_URL || origin!==new URL(env.SITE_URL).origin)fail('Origin not allowed',403);
  if(!request.headers.get('Content-Type')?.startsWith('application/json'))fail('JSON required',415);
 }
-export async function readBody(request){
+export async function readBody(request,max=65536){
  const reader=request.body?.getReader();if(!reader)fail('Body required');
- let size=0,parts=[];while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>65536){await reader.cancel();fail('Request too large',413);}parts.push(value);}
+ let size=0,parts=[];while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>max){await reader.cancel();fail('Request too large',413);}parts.push(value);}
  let bytes=new Uint8Array(size),offset=0;for(const p of parts){bytes.set(p,offset);offset+=p.length;}
  try{return JSON.parse(new TextDecoder().decode(bytes));}catch{fail('Invalid JSON');}
 }
